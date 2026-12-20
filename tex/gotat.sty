@@ -1,0 +1,307 @@
+%% =====================================================================
+%%  gotat.sty -- Cac lenh go tat cho soan thao de toan (v0.1)
+%%  Quy uoc:  ;  ngan cach cac phan cua lenh ngan (khoang, phan so...)
+%%            @  ngan cach cac dong cua he / ma tran (& ngan cot)
+%%            *  (sau ten lenh khoang/doan) = khong dung \left...\right
+%%  Tuy chon goi: override  (cho phep ghi de lenh da co thay vi bao loi)
+%% =====================================================================
+\ProvidesExplPackage {gotat} {2026/10/29} {0.1}
+  {Cac lenh go tat cho soan thao de toan}
+
+\RequirePackage { amsmath , amssymb }
+
+%% ---------------------------------------------------------------------
+%%  0. Khai bao lenh: bao loi neu trung ten (hoac ghi de voi [override])
+%% ---------------------------------------------------------------------
+\cs_set_eq:NN \__gt_decl: \NewDocumentCommand
+\DeclareOption { override } { \cs_set_eq:NN \__gt_decl: \DeclareDocumentCommand }
+\ProcessOptions \relax
+
+%% ---------------------------------------------------------------------
+%%  1. Bien, khoa cau hinh
+%% ---------------------------------------------------------------------
+\tl_new:N \l__gt_tmp_tl
+\tl_new:N \l__gt_l_tl
+\tl_new:N \l__gt_r_tl
+\tl_new:N \l__gt_skip_tl
+\tl_new:N \l__gt_sysskip_tl
+\tl_new:N \l__gt_matskip_tl
+\seq_new:N \l__gt_rows_seq
+\seq_new:N \l__gt_rows_b_seq
+
+\keys_define:nn { gotat }
+  {
+    heva/skip   .tl_set:N = \l__gt_sysskip_tl ,
+    matran/skip .tl_set:N = \l__gt_matskip_tl ,
+    skip        .tl_set:N = \l__gt_skip_tl ,
+    trai        .tl_set:N = \l__gt_l_tl ,
+    phai        .tl_set:N = \l__gt_r_tl ,
+  }
+\keys_set:nn { gotat } { heva/skip = 0pt , matran/skip = 0pt }
+
+\NewDocumentCommand \gotatsetup { m } { \keys_set:nn { gotat } {#1} }
+
+%% ---------------------------------------------------------------------
+%%  2. Tach tham so  (can ky tu @ voi catcode 12)
+%% ---------------------------------------------------------------------
+\char_set_catcode_other:n { 64 }
+
+\tl_const:Nn \c__gt_at_tl { @ }
+
+\cs_new:Npn \__gt_two_at:Nw   #1 #2 @ #3 @ #4 \q_stop { #1 {#2} {#3} }
+\cs_new:Npn \__gt_two_semi:Nw #1 #2 ; #3 ; #4 \q_stop { #1 {#2} {#3} }
+\cs_new_protected:Npn \__gt_two:Nn #1#2
+  {
+    \tl_set:Nn \l__gt_tmp_tl {#2}
+    \tl_if_in:NVTF \l__gt_tmp_tl \c__gt_at_tl
+      { \__gt_two_at:Nw #1 #2 @ @ \q_stop }
+      { \__gt_two_semi:Nw #1 #2 ; ; \q_stop }
+  }
+
+\cs_new:Npn \__gt_four_at:Nw   #1 #2 @ #3 @ #4 @ #5 @ #6 \q_stop { #1 {#2} {#3} {#4} {#5} }
+\cs_new:Npn \__gt_four_semi:Nw #1 #2 ; #3 ; #4 ; #5 ; #6 \q_stop { #1 {#2} {#3} {#4} {#5} }
+\cs_new_protected:Npn \__gt_four:Nn #1#2
+  {
+    \tl_set:Nn \l__gt_tmp_tl {#2}
+    \tl_if_in:NVTF \l__gt_tmp_tl \c__gt_at_tl
+      { \__gt_four_at:Nw #1 #2 @ @ @ @ \q_stop }
+      { \__gt_four_semi:Nw #1 #2 ; ; ; ; \q_stop }
+  }
+
+\cs_new_protected:Npn \__gt_rows:n #1
+  { \seq_set_split:Nnn \l__gt_rows_seq { @ } {#1} }
+
+\char_set_catcode_letter:n { 64 }
+
+%% ---------------------------------------------------------------------
+%%  3. Khoang, doan, nua khoang   \khoang{x;y}  \khoang*{x;y}
+%% ---------------------------------------------------------------------
+\cs_new_protected:Npn \__gt_interval:nnnn #1#2#3#4
+  {
+    \ensuremath
+      {
+        \IfBooleanTF {#3}
+          { #1 #4 #2 }
+          { \left #1 #4 \right #2 }
+      }
+  }
+
+\__gt_decl: \khoang          { s +m } { \__gt_interval:nnnn { ( } { ) } {#1} {#2} }
+\__gt_decl: \doan            { s +m } { \__gt_interval:nnnn { [ } { ] } {#1} {#2} }
+\__gt_decl: \nuadoantrai     { s +m } { \__gt_interval:nnnn { [ } { ) } {#1} {#2} }
+\__gt_decl: \nuadoanphai     { s +m } { \__gt_interval:nnnn { ( } { ] } {#1} {#2} }
+\__gt_decl: \nuakhoangtrai   { s +m } { \__gt_interval:nnnn { [ } { ) } {#1} {#2} }
+\__gt_decl: \nuakhoangphai   { s +m } { \__gt_interval:nnnn { ( } { ] } {#1} {#2} }
+
+%% ---------------------------------------------------------------------
+%%  4. Tap so
+%% ---------------------------------------------------------------------
+\clist_map_inline:nn { N , Z , Q , R , C }
+  { \exp_args:Nc \__gt_decl: { tap #1 } { } { \ensuremath { \mathbb { #1 } } } }
+\clist_map_inline:nn { N , Z , Q , R }
+  { \exp_args:Nc \__gt_decl: { tap #1 s } { } { \ensuremath { \mathbb { #1 } ^ { * } } } }
+\__gt_decl: \tapRduong { } { \ensuremath { \mathbb { R } ^ { + } } }
+\__gt_decl: \tapRam    { } { \ensuremath { \mathbb { R } ^ { - } } }
+
+%% ---------------------------------------------------------------------
+%%  5. Don vi, do
+%% ---------------------------------------------------------------------
+\__gt_decl: \dv   { +m } { \ensuremath { \, \mathrm { #1 } } }
+\__gt_decl: \sodo { +m } { \ensuremath { #1 ^ { \circ } } }
+
+%% ---------------------------------------------------------------------
+%%  6. Phan so
+%% ---------------------------------------------------------------------
+\cs_new_protected:Npn \__gt_dfrac:nn #1#2 { \ensuremath { \dfrac {#1} {#2} } }
+\cs_new_protected:Npn \__gt_tfrac:nn #1#2 { \ensuremath { \tfrac {#1} {#2} } }
+\__gt_decl: \phanso    { +m } { \__gt_two:Nn \__gt_dfrac:nn {#1} }
+\__gt_decl: \phansonho { +m } { \__gt_two:Nn \__gt_tfrac:nn {#1} }
+
+%% ---------------------------------------------------------------------
+%%  7. Tich phan   \tichphan{can duoi ; can tren ; ham ; bien}
+%%                 \thaycan{F ; a ; b}
+%% ---------------------------------------------------------------------
+\cs_new_protected:Npn \__gt_int:nnnn #1#2#3#4
+  {
+    \ensuremath
+      {
+        \displaystyle \int
+        \tl_if_blank:nF {#1} { \c_math_subscript_token { #1 } }
+        \tl_if_blank:nF {#2} { ^ { #2 } }
+        { #3 }
+        \tl_if_blank:nF {#4} { \, \mathrm { d } #4 }
+      }
+  }
+\cs_new_protected:Npn \__gt_subst:nnnn #1#2#3#4
+  { \ensuremath { \left. #1 \right| \c_math_subscript_token { #2 } ^ { #3 } } }
+
+\__gt_decl: \tichphan { +m } { \__gt_four:Nn \__gt_int:nnnn {#1} }
+\__gt_decl: \thaycan  { +m } { \__gt_four:Nn \__gt_subst:nnnn {#1} }
+
+%% ---------------------------------------------------------------------
+%%  8. He, hoac, ma tran, dinh thuc
+%%     [3mm] hoac [skip=3mm, trai=..., phai=...] dat khoang cach / ngoac
+%% ---------------------------------------------------------------------
+\cs_new_protected:Npn \__gt_opts:n #1
+  {
+    \tl_if_in:nnTF {#1} { = }
+      { \keys_set:nn { gotat } {#1} }
+      { \tl_set:Nn \l__gt_skip_tl {#1} }
+  }
+
+%% he: dung aligned, neu khong co & thi can trai theo mep
+\cs_new_protected:Npn \__gt_sys:nnnn #1#2#3#4
+  {
+    \group_begin:
+      \tl_set:Nn \l__gt_l_tl {#1}
+      \tl_set:Nn \l__gt_r_tl {#2}
+      \tl_set_eq:NN \l__gt_skip_tl \l__gt_sysskip_tl
+      \IfNoValueF {#3} { \__gt_opts:n {#3} }
+      \__gt_rows:n {#4}
+      \tl_if_in:nnF {#4} { & }
+        {
+          \seq_clear:N \l__gt_rows_b_seq
+          \seq_map_inline:Nn \l__gt_rows_seq
+            { \seq_put_right:Nn \l__gt_rows_b_seq { & ##1 } }
+          \seq_set_eq:NN \l__gt_rows_seq \l__gt_rows_b_seq
+        }
+      \ensuremath
+        {
+          \left \l__gt_l_tl
+          \begin { aligned }
+            \seq_use:Nn \l__gt_rows_seq { \\ [ \l__gt_skip_tl ] }
+          \end { aligned }
+          \right \l__gt_r_tl
+        }
+    \group_end:
+  }
+
+%% ma tran / dinh thuc: dung matrix cua amsmath
+\cs_new_protected:Npn \__gt_mat:nnnn #1#2#3#4
+  {
+    \group_begin:
+      \tl_set:Nn \l__gt_l_tl {#1}
+      \tl_set:Nn \l__gt_r_tl {#2}
+      \tl_set_eq:NN \l__gt_skip_tl \l__gt_matskip_tl
+      \IfNoValueF {#3} { \__gt_opts:n {#3} }
+      \__gt_rows:n {#4}
+      \ensuremath
+        {
+          \left \l__gt_l_tl
+          \begin { matrix }
+            \seq_use:Nn \l__gt_rows_seq { \\ [ \l__gt_skip_tl ] }
+          \end { matrix }
+          \right \l__gt_r_tl
+        }
+    \group_end:
+  }
+
+\__gt_decl: \heva     { o +m } { \__gt_sys:nnnn { \{ } { . } {#1} {#2} }
+\__gt_decl: \hoac     { o +m } { \__gt_sys:nnnn { [ }  { . } {#1} {#2} }
+\__gt_decl: \matran   { o +m } { \__gt_mat:nnnn { ( }  { ) } {#1} {#2} }
+\__gt_decl: \matranv  { o +m } { \__gt_mat:nnnn { [ }  { ] } {#1} {#2} }
+\__gt_decl: \dinhthuc { o +m } { \__gt_mat:nnnn { | }  { | } {#1} {#2} }
+
+%% ---------------------------------------------------------------------
+%%  9. Suy ra, tuong duong, tap hop, quan he
+%% ---------------------------------------------------------------------
+\__gt_decl: \sr          { } { \ensuremath { \Rightarrow } }
+\__gt_decl: \suyra       { } { \ensuremath { \Rightarrow } }
+\__gt_decl: \td          { } { \ensuremath { \Leftrightarrow } }
+\__gt_decl: \tuongduong  { } { \ensuremath { \Leftrightarrow } }
+\__gt_decl: \thuoc       { } { \ensuremath { \in } }
+\__gt_decl: \khongthuoc  { } { \ensuremath { \notin } }
+\__gt_decl: \tapcon      { } { \ensuremath { \subset } }
+\__gt_decl: \rong        { } { \ensuremath { \varnothing } }
+\__gt_decl: \song        { } { \ensuremath { \mathrel { / \mkern -5mu / } } }
+\__gt_decl: \vuong       { } { \ensuremath { \perp } }
+
+%% ---------------------------------------------------------------------
+%% 10. Hinh hoc
+%% ---------------------------------------------------------------------
+\__gt_decl: \vt   { +m } { \ensuremath { \overrightarrow { #1 } } }
+\__gt_decl: \goc  { +m } { \ensuremath { \widehat { #1 } } }
+\__gt_decl: \cung { +m } { \ensuremath { \overset { \frown } { #1 } } }
+
+%% ---------------------------------------------------------------------
+%% 11. Gia tri tuyet doi, gioi han, to hop, xac suat, logarit
+%% ---------------------------------------------------------------------
+\__gt_decl: \abs { +m } { \ensuremath { \left \lvert #1 \right \rvert } }
+
+\cs_new_protected:Npn \__gt_lim:nn #1#2
+  { \ensuremath { \displaystyle \lim \c_math_subscript_token { #1 } { #2 } } }
+\cs_new_protected:Npn \__gt_logc:nn #1#2
+  { \ensuremath { \log \c_math_subscript_token { #1 } { #2 } } }
+\cs_new_protected:Npn \__gt_tohop:nn #1#2
+  { \ensuremath { C \c_math_subscript_token { #1 } ^ { #2 } } }
+\cs_new_protected:Npn \__gt_chinhhop:nn #1#2
+  { \ensuremath { A \c_math_subscript_token { #1 } ^ { #2 } } }
+
+\__gt_decl: \gioihan  { +m } { \__gt_two:Nn \__gt_lim:nn {#1} }
+\__gt_decl: \logc     { +m } { \__gt_two:Nn \__gt_logc:nn {#1} }
+\__gt_decl: \tohop    { +m } { \__gt_two:Nn \__gt_tohop:nn {#1} }
+\__gt_decl: \chinhhop { +m } { \__gt_two:Nn \__gt_chinhhop:nn {#1} }
+\__gt_decl: \hoanvi   { +m } { \ensuremath { P \c_math_subscript_token { #1 } } }
+\__gt_decl: \xs       { +m } { \ensuremath { \mathrm { P } \mathopen { } \left ( #1 \right ) } }
+
+%% ---------------------------------------------------------------------
+%% 12. Tap nghiem  \{...\}  ;  gia tri nho nhat / lon nhat
+%% ---------------------------------------------------------------------
+\__gt_decl: \tapnghiem { s +m } { \__gt_interval:nnnn { \{ } { \} } {#1} {#2} }
+\__gt_decl: \tn        { s +m } { \__gt_interval:nnnn { \{ } { \} } {#1} {#2} }
+
+\cs_new_protected:Npn \__gt_min:nn #1#2
+  {
+    \ensuremath
+      {
+        \displaystyle \min
+        \tl_if_blank:nF {#1} { \c_math_subscript_token { #1 } }
+        { #2 }
+      }
+  }
+\cs_new_protected:Npn \__gt_max:nn #1#2
+  {
+    \ensuremath
+      {
+        \displaystyle \max
+        \tl_if_blank:nF {#1} { \c_math_subscript_token { #1 } }
+        { #2 }
+      }
+  }
+\__gt_decl: \gtnn { +m } { \__gt_two:Nn \__gt_min:nn {#1} }
+\__gt_decl: \gtln { +m } { \__gt_two:Nn \__gt_max:nn {#1} }
+
+%% ---------------------------------------------------------------------
+%% 13. Tap hop theo dieu kien   \taphop{x\thuoc\tapR ; x>3}   \taphop[:]{...}
+%% ---------------------------------------------------------------------
+\tl_new:N \l__gt_sep_tl
+\bool_new:N \l__gt_star_bool
+
+\cs_new_protected:Npn \__gt_taphop:nn #1#2
+  {
+    \ensuremath
+      {
+        \bool_if:NTF \l__gt_star_bool
+          {
+            \{ #1
+            \str_if_eq:VnTF \l__gt_sep_tl { | } { \mid } { \; \mathord { \l__gt_sep_tl } \; }
+            #2 \}
+          }
+          {
+            \left \{ #1
+            \str_if_eq:VnTF \l__gt_sep_tl { | } { \; \middle | \; } { \; \mathord { \l__gt_sep_tl } \; }
+            #2 \right \}
+          }
+      }
+  }
+
+\__gt_decl: \taphop { s O{|} +m }
+  {
+    \group_begin:
+      \tl_set:Nn \l__gt_sep_tl {#2}
+      \IfBooleanTF {#1}
+        { \bool_set_true:N \l__gt_star_bool }
+        { \bool_set_false:N \l__gt_star_bool }
+      \__gt_two:Nn \__gt_taphop:nn {#3}
+    \group_end:
+  }

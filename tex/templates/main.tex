@@ -1,0 +1,603 @@
+% !TEX program = pdflatex
+%=====================================================================
+%  Mẫu file chính cho đề tạo từ ma trận (lấy từ main_k11_14de.tex / main_18de.tex).
+%  Máy chủ thay các chỗ {{...}} rồi gửi sang dịch vụ biên dịch.
+%  Khác bản gốc: bỏ gói bbt (không có trong TeX Live), \nhapde in "MÃ ĐỀ xxx".
+%=====================================================================
+\documentclass[12pt,a4paper]{article}
+
+%---------------------------------------------------------------------
+% 1 + 2. THÔNG TIN TÀI LIỆU
+%---------------------------------------------------------------------
+\newif\ifhienloigiai
+%<<THONGTIN  (máy chủ điền các giá trị {{...}})
+\newcommand{\kieutieude}{{{KIEU_TIEU_DE}}}
+\newcommand{\tentailieu}{{{TEN_TAI_LIEU}}}
+\newcommand{\lophoc}{{{LOP_HOC}}}
+\newcommand{\sophieu}{{{NAM_HOC}}}
+\newcommand{\chude}{}
+\newcommand{\chudephu}{{{CHU_DE_PHU}}}
+\newcommand{\ngayhoc}{}
+\newcommand{\headertrai}{}
+\newcommand{\headerphai}{\textit{{{HEADER_PHAI}}}}
+\newcommand{\filenoidung}{}
+{{HIEN_LOI_GIAI}}
+%>>THONGTIN
+
+%---------------------------------------------------------------------
+% 3. NGÔN NGỮ - FONT
+%---------------------------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[utf8]{vietnam}
+\usepackage{tgtermes}          % font chữ có chân (giống Times)
+\usepackage{tgheros}           % font không chân cho tiêu đề
+\usepackage{microtype}
+
+%---------------------------------------------------------------------
+% 4. TRANG GIẤY - CĂN LỀ
+%---------------------------------------------------------------------
+\usepackage[a4paper,top=1.5cm,bottom=1.5cm,left=1.5cm,right=1.5cm,
+            headheight=16pt,headsep=0.6cm,footskip=1cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.25}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+
+%---------------------------------------------------------------------
+% 5. TOÁN - KÝ HIỆU - BẢNG - HÌNH
+%---------------------------------------------------------------------
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage{mathrsfs}
+\usepackage{cancel}
+\usepackage{esvect}
+\usepackage{siunitx}
+\sisetup{locale=FR,output-decimal-marker={,}}
+\usepackage{array,tabularx,multirow,makecell,booktabs}
+\usepackage{multicol}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{environ}
+\usepackage{etoolbox}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+\usepackage{titlesec}
+\usepackage{gotat}
+%\usepackage{trucso}
+
+%---------------------------------------------------------------------
+% 6. MÀU SẮC - TONE XANH & TRẮNG
+%---------------------------------------------------------------------
+\PassOptionsToPackage{dvipsnames,svgnames,table}{xcolor}
+\usepackage{xcolor}
+\definecolor{darkblue}{HTML}{0D3B80}
+\definecolor{mainblue}{HTML}{1565C0}
+\definecolor{skyblue}{HTML}{64B5F6}
+\definecolor{lightblue}{HTML}{E3F2FD}
+\definecolor{hlyellow}{HTML}{FFC83D}
+\definecolor{tealblue}{HTML}{0097A7}
+\definecolor{notegreen}{HTML}{00796B}
+\definecolor{warnblue}{HTML}{2962FF}
+\definecolor{ansred}{HTML}{D32F2F}
+
+%---------------------------------------------------------------------
+% 7. TIKZ / TKZ
+%---------------------------------------------------------------------
+\usepackage{tikz}
+\usetikzlibrary{calc,positioning,arrows.meta,shapes.geometric,
+                backgrounds,decorations.pathmorphing,patterns,fit}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+\usepackage{tkz-euclide}
+\usepackage{tkz-tab}
+\usepackage{fontawesome}
+\usepackage{varwidth}
+\usepackage[many,most]{tcolorbox}
+
+%---------------------------------------------------------------------
+% 8. GÓI exlite
+%---------------------------------------------------------------------
+\ifhienloigiai
+  \usepackage[solcolor]{exlite}
+\else
+  \usepackage{exlite}
+\fi
+
+%---------------------------------------------------------------------
+% 8b. TRANG TRÍ NHÃN "Câu" VÀ A, B, C, D
+%---------------------------------------------------------------------
+\newrobustcmd{\exbadge}[1]{%
+  \tcbox[on line,colback=mainblue,colframe=mainblue,arc=3pt,boxrule=0pt,
+    left=6pt,right=6pt,top=1.6pt,bottom=1.6pt,boxsep=0pt,
+    fontupper=\sffamily\bfseries\small\color{white},baseline=0pt]{#1}}
+
+\newrobustcmd{\exchoice}[2]{%
+  \tikz[baseline=(n.base)]\node[circle,inner sep=0pt,minimum size=5.4mm,
+    font=\sffamily\bfseries\small,#1] (n) {#2};}
+\newrobustcmd{\extf}[1]{%
+  \tikz[baseline=(n.base)]\node[rounded corners=2pt,inner sep=0pt,
+    minimum width=5.4mm,minimum height=5.4mm,draw=mainblue,fill=lightblue,
+    text=darkblue,font=\sffamily\bfseries\small] (n) {#1};}
+\newrobustcmd{\extftrue}[1]{%
+  \tikz[baseline=(n.base)]\node[rounded corners=2pt,inner sep=0pt,
+    minimum width=5.4mm,minimum height=5.4mm,draw=ansred,fill=ansred,
+    text=white,font=\sffamily\bfseries\small] (n) {#1};}
+\newrobustcmd{\extfchip}[3]{%
+  \tikz[baseline=(c.base)]{%
+    \node[fill=#1,text=white,rounded corners=2pt,inner xsep=5pt,inner ysep=2pt,
+      minimum height=5.4mm,font=\sffamily\bfseries\small] (l) {#2};
+    \node[anchor=west,draw=#1,fill=#1!10,text=#1!70!black,rounded corners=2pt,
+      inner xsep=6pt,inner ysep=2pt,minimum height=5.4mm,
+      font=\sffamily\bfseries\small] (c) at (l.east) {#3};}}
+\newrobustcmd{\extfitem}[2]{%
+  \ifnum#2=1 \extfchip{ansred}{#1}{Đúng}\else\extfchip{mainblue}{#1}{Sai}\fi}
+\newrobustcmd{\exchoosetag}[1]{%
+  \tikz[baseline=(l.base)]\node[fill=darkblue,text=white,rounded corners=3pt,
+    inner xsep=7pt,inner ysep=3pt,minimum height=6mm,
+    font=\sffamily\bfseries\small] (l) {#1};}
+\newrobustcmd{\exsabox}[1]{%
+  \tikz[baseline=-1.1mm]\node[draw=mainblue,fill=lightblue,rounded corners=2pt,
+    minimum width=6.5mm,minimum height=8mm,inner sep=0pt,text=ansred,
+    font=\sffamily\bfseries\large] {#1};}
+
+\newrobustcmd{\exchoosebox}[3]{%
+  \ifstrequal{#1}{tf}%
+    {\exchoosetag{#2}\hspace{6pt}#3}%
+    {\ifstrequal{#1}{sa}%
+      {\exchoosetag{#2}\hspace{6pt}\exsaboxes}%
+      {\tikz[baseline=(c.base)]{%
+        \node[fill=darkblue,text=white,rounded corners=3pt,inner xsep=7pt,
+          inner ysep=3pt,minimum height=6mm,font=\sffamily\bfseries\small] (l) {#2};
+        \node[anchor=west,draw=darkblue,fill=lightblue,text=darkblue,
+          rounded corners=3pt,inner xsep=7pt,inner ysep=3pt,
+          font=\sffamily\bfseries\small,minimum height=6mm] (c)
+          at ([xshift=3pt]l.east) {#3};}}}}
+
+\exsetlabel{ex}{Câu}
+\exsetup{
+  head/format   = {\exbadge{#1}},
+  head/font     = \sffamily\bfseries\color{darkblue},
+  mark/color    = mainblue,
+  mc/dot        = {.},
+  tf/dot        = {.},
+  mc/gap        = 0.6em,
+  choice/indent = 0.5cm,
+  mc/label      = {\exchoice{draw=mainblue,fill=lightblue,text=darkblue}{#1}},
+  mc/label-true = {\exchoice{draw=mainblue,fill=mainblue,text=white}{#1}},
+  tf/label      = {\extf{#1}},
+  tf/label-true = {\extftrue{#1}},
+  sol/choosebox = {\exchoosebox{#1}{#2}{#3}},
+  sol/sabox     = {\exsabox{#1}},
+  sol/tfitem    = {\extfitem{#1}{#2}},
+  sol/tfsep     = {\hspace{6pt}},
+  sol/tfend     = {},
+  sol/font      = \sffamily\bfseries\color{notegreen},
+  sa/kq         = true,
+  head/sep = {\hspace{2pt}},
+}
+
+% --- Tổng số trang ---
+\providecommand{\totalpages}{?}
+\makeatletter
+\AtEndDocument{\clearpage
+  \immediate\write\@auxout{\string\gdef\string\totalpages{\the\numexpr\value{page}-1\relax}}}
+\makeatother
+
+%---------------------------------------------------------------------
+% 9. HEADER - FOOTER
+%---------------------------------------------------------------------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrule}{%
+  {\color{mainblue}\hrule width\headwidth height 1.2pt \vskip 1.2pt
+   \color{skyblue}\hrule width\headwidth height 0.4pt}}
+\renewcommand{\footrulewidth}{0pt}
+\lhead{\sffamily\small\bfseries\color{darkblue}\ifdefempty{\headertrai}{\chude}{\headertrai}}
+\rhead{\sffamily\small\color{darkblue}\headerphai}
+\cfoot{%
+  \tikz[baseline=(n.base)]\node[draw=skyblue,fill=lightblue,rounded corners=6pt,
+    inner xsep=9pt,inner ysep=2.5pt,text=darkblue,font=\sffamily\scriptsize\bfseries]
+    (n){Trang \thepage{} / \totalpages};}
+
+%=====================================================================
+% 10. CÁC BOX TKZ (TikZ)
+%=====================================================================
+
+%---------- 10.1  BOX TỰA ĐỀ ĐẦU TRANG ---------
+\newcommand{\chamferline}[3]{%
+  \draw[#1,line join=round]
+    ($(b.north west)+(#2+#3,-#2)$) -- ($(b.north east)+(-#2-#3,-#2)$) --
+    ($(b.north east)+(-#2,-#2-#3)$) -- ($(b.south east)+(-#2,#2+#3)$) --
+    ($(b.south east)+(-#2-#3,#2)$) -- ($(b.south west)+(#2+#3,#2)$) --
+    ($(b.south west)+(#2,#2+#3)$) -- ($(b.north west)+(#2,-#2-#3)$) -- cycle;}
+\newcommand{\tieudeA}{%
+\par\addvspace{4pt}\noindent
+\begin{tikzpicture}
+  \node[text width=\linewidth-48pt,inner xsep=24pt,inner ysep=15pt,
+        align=center,text=darkblue,font=\sffamily] (b) {%
+    \ifdefempty{\tentailieu}{}{%
+      {\fontsize{20}{24}\selectfont\bfseries\tentailieu\par}
+      \vspace{5pt}
+      \hbox to \hsize{{\color{skyblue}\leaders\hrule height 0.8pt\hfill}%
+        \kern6pt\raisebox{-1.2pt}{\color{mainblue}$\blacklozenge$}\kern6pt%
+        {\color{skyblue}\leaders\hrule height 0.8pt\hfill}}\par
+      \vspace{6pt}}
+    \ifdefempty{\chude}{}{{\large{\color{mainblue}\bfseries Chủ đề:} \bfseries\chude\par}\vspace{4pt}}
+    \ifdefempty{\ngayhoc}{}{{\small Ngày học:\ \textbf{\ngayhoc}\par}}};
+  \chamferline{mainblue,line width=1.6pt}{0pt}{10pt}
+  \chamferline{skyblue,line width=0.6pt}{4pt}{7pt}
+  \foreach \p in {north,south}{
+    \node[fill=white,draw=mainblue,line width=0.9pt,rotate=45,inner sep=2.6pt]
+      at (b.\p) {};
+  }
+\end{tikzpicture}\par\medskip}
+
+\tcbset{tieudeBstyle/.style={enhanced,
+  colback=lightblue!45,colframe=darkblue,colbacktitle=darkblue,coltitle=white,
+  boxrule=1pt,arc=7pt,left=10pt,right=10pt,top=7pt,bottom=7pt,
+  halign=center,halign title=center,
+  fonttitle=\sffamily\bfseries\fontsize{19}{23}\selectfont,
+  fontupper=\sffamily\color{darkblue},
+  before skip=0pt,after skip=0pt,
+  borderline south={1.6pt}{-3.2pt}{skyblue}}}
+\newcommand{\tieudeBbody}{%
+  \ifdefempty{\chude}{}{{\large{\color{mainblue}\bfseries Chủ đề:} \bfseries\chude\par}}%
+  \ifdefempty{\ngayhoc}{}{\vspace{2pt}{\small Ngày học:\ \textbf{\ngayhoc}\par}}}
+\newcommand{\tieudeB}{%
+\par\addvspace{4pt}\noindent
+\ifdefempty{\tentailieu}
+  {\begin{tcolorbox}[tieudeBstyle]\tieudeBbody\end{tcolorbox}}
+  {\begin{tcolorbox}[tieudeBstyle,title={\tentailieu}]\tieudeBbody\end{tcolorbox}}%
+\par\medskip}
+
+\tcbset{tieudeCstyle/.style={enhanced,sidebyside,lefthand ratio=0.30,
+  sidebyside align=center,sidebyside gap=4pt,
+  colback=white,colframe=mainblue,boxrule=1.1pt,arc=9pt,
+  interior style={left color=white,right color=lightblue!60},
+  segmentation style={draw=mainblue!70,dash pattern=on 3pt off 2.5pt,line width=0.8pt},
+  left=6pt,right=1.9cm,top=2pt,bottom=2pt,
+  halign upper=center,halign lower=center,
+  before skip=0pt,after skip=0pt,
+  overlay={\begin{scope}
+    \clip[rounded corners=9pt] (frame.south west) rectangle (frame.north east);
+    \begin{scope}[shift={(frame.south east)},x=1cm,y=1cm]
+      \foreach \a/\w/\c in {0.35/0.38/mainblue,1.05/0.22/skyblue,1.55/0.12/skyblue!60}{
+        \fill[\c] (-\a-0.55,-1) -- (-\a-0.55+\w,-1) -- (-\a+2.75+\w,5) -- (-\a+2.75,5) -- cycle;}
+    \end{scope}
+  \end{scope}}}}
+\newcommand{\tieudeCtrai}{%
+  \ifdefempty{\tentailieu}{}{{\sffamily\bfseries\color{darkblue}\tentailieu\par}\vspace{2pt}}%
+  \ifdefempty{\lophoc}{}{\tcbox[enhanced,colback=mainblue,colframe=mainblue,colupper=white,
+    fontupper=\sffamily\bfseries,arc=5pt,boxrule=0.8pt,left=8pt,right=8pt,top=1pt,bottom=1pt]{\lophoc}\par\vspace{-1pt}}%
+  \ifdefempty{\sophieu}{}{\tcbox[enhanced,colback=white,colframe=darkblue,colupper=darkblue,
+    fontupper=\sffamily\bfseries\small,arc=5pt,boxrule=0.8pt,left=6pt,right=6pt,top=0.5pt,bottom=0.5pt]{\sophieu}\par}}
+\newcommand{\tieudeCphai}{%
+  \ifdefempty{\chude}{}{{\fontsize{18}{21}\selectfont\sffamily\bfseries\color{darkblue}\chude\par}}%
+  \ifdefempty{\chudephu}{}{\vspace{1pt}{\large\sffamily\bfseries\color{mainblue}\chudephu\par}}%
+  \ifdefempty{\ngayhoc}{}{\vspace{1pt}{\small\itshape\color{darkblue}Ngày học: \ngayhoc\par}}}
+\newcommand{\tieudeC}{%
+\par\addvspace{4pt}\noindent
+\begingroup\setstretch{1}\setlength{\parskip}{0pt}\setlength{\lineskip}{0pt}\setlength{\lineskiplimit}{0pt}%
+\begin{tcolorbox}[tieudeCstyle]\tieudeCtrai\tcblower\tieudeCphai\end{tcolorbox}\endgroup
+\par\medskip\vspace{5pt}}
+
+\newcommand{\chip}[4]{\tikz[baseline=(c.base)]\node[fill=#1,draw=#2,text=#3,rounded corners=6pt,line width=0.8pt,
+  inner xsep=7pt,inner ysep=2pt,font=\sffamily\bfseries\small](c){#4};}
+
+\tcbset{tieudeDstyle/.style={enhanced,width=\dimexpr\linewidth-4pt\relax,
+  colback=white,colframe=darkblue,boxrule=1.1pt,arc=9pt,
+  left=11pt,right=11pt,top=7pt,bottom=7pt,halign=flush left,
+  before skip=0pt,after skip=0pt,
+  shadow={4pt}{-4pt}{0pt}{mainblue},
+  overlay={\begin{scope}
+    \clip[rounded corners=9pt] (frame.south west) rectangle (frame.north east);
+    \node[text=mainblue!12,font=\fontsize{56}{56}\selectfont,rotate=-8] at ([xshift=-1.2cm,yshift=0.15cm]frame.east) {$\pi$};
+    \node[text=skyblue!25,font=\fontsize{44}{44}\selectfont,rotate=9] at ([xshift=-3.0cm,yshift=-0.35cm]frame.east) {$\int$};
+    \node[text=mainblue!10,font=\fontsize{34}{34}\selectfont,rotate=-5] at ([xshift=-4.6cm,yshift=0.45cm]frame.east) {$\sqrt{x}$};
+  \end{scope}}}}
+\newcommand{\tieudeDbody}{%
+  \leavevmode\noindent
+  \ifdefempty{\tentailieu}{}{\chip{darkblue}{darkblue}{white}{\tentailieu}\kern4pt}%
+  \ifdefempty{\lophoc}{}{\chip{hlyellow}{hlyellow}{darkblue}{\lophoc}\kern4pt}%
+  \ifdefempty{\sophieu}{}{\chip{white}{darkblue}{darkblue}{\sophieu}}%
+  \ifdefempty{\ngayhoc}{}{\hfill{\small\sffamily\color{darkblue!70}\ngayhoc}}\par
+  \vspace{5pt}%
+  \ifdefempty{\chude}{}{{\fontsize{21}{24}\selectfont\sffamily\bfseries\color{darkblue}\chude\par}}%
+  \ifdefempty{\chudephu}{}{\vspace{3pt}\tikz[baseline=(c.base)]\node[fill=hlyellow!80,rounded corners=3pt,inner xsep=5pt,inner ysep=2pt,text=darkblue,
+    font=\sffamily\bfseries\large](c){\chudephu};\par}}
+\newcommand{\tieudeD}{%
+\par\addvspace{4pt}\noindent
+\begingroup\setstretch{1}\setlength{\parskip}{0pt}\setlength{\lineskip}{0pt}\setlength{\lineskiplimit}{0pt}%
+\begin{tcolorbox}[tieudeDstyle]\tieudeDbody\end{tcolorbox}\endgroup
+\par\medskip\vspace{6pt}}
+
+\tcbset{tieudeEstyle/.style={enhanced,
+  colback=darkblue,colframe=darkblue,boxrule=0pt,arc=11pt,
+  interior style={left color=darkblue,right color=mainblue},
+  left=12pt,right=12pt,top=8pt,bottom=8pt,halign=flush left,coltext=white,
+  before skip=0pt,after skip=0pt,
+  overlay={\begin{scope}
+    \clip[rounded corners=11pt] (frame.south west) rectangle (frame.north east);
+    \fill[white,opacity=.07] ([xshift=-0.2cm,yshift=0.1cm]frame.north east) circle (1.5cm);
+    \fill[white,opacity=.07] ([xshift=-2.4cm,yshift=-0.9cm]frame.south east) circle (1.1cm);
+    \node[text=white,text opacity=.16,font=\fontsize{50}{50}\selectfont,rotate=-8] at ([xshift=-1.5cm,yshift=-0.15cm]frame.east) {$\sum$};
+    \foreach \i in {0,...,5}{\foreach \j in {0,...,2}{
+      \fill[white,opacity=.25] ([xshift=-3.3cm+0.28cm*\i,yshift=-0.4cm-0.28cm*\j]frame.north east) circle (0.9pt);}}
+  \end{scope}}}}
+\newcommand{\tieudeEbody}{%
+  \leavevmode\noindent
+  \ifdefempty{\tentailieu}{}{\chip{white}{white}{darkblue}{\tentailieu}\kern4pt}%
+  \ifdefempty{\lophoc}{}{\chip{hlyellow}{hlyellow}{darkblue}{\lophoc}\kern4pt}%
+  \ifdefempty{\sophieu}{}{\chip{white!14!mainblue}{white}{white}{\sophieu}}%
+  \ifdefempty{\ngayhoc}{}{\hfill{\small\sffamily\color{white!78}\ngayhoc}}\par
+  \vspace{5pt}%
+  \ifdefempty{\chude}{}{{\fontsize{22}{25}\selectfont\sffamily\bfseries\color{white}\chude\par}}%
+  \ifdefempty{\chudephu}{}{\vspace{3pt}{\color{hlyellow}\rule[0.4ex]{14pt}{2.6pt}}\,{\large\sffamily\bfseries\color{lightblue}\chudephu}\par}}
+\newcommand{\tieudeE}{%
+\par\addvspace{4pt}\noindent
+\begingroup\setstretch{1}\setlength{\parskip}{0pt}\setlength{\lineskip}{0pt}\setlength{\lineskiplimit}{0pt}%
+\begin{tcolorbox}[tieudeEstyle]\tieudeEbody\end{tcolorbox}\endgroup
+\par\medskip\vspace{5pt}}
+
+\newcommand{\tieude}[1][\kieutieude]{\ifcase\numexpr#1\relax\tieudeA\or\tieudeA\or\tieudeB\or\tieudeC\or\tieudeD\or\tieudeE\else\tieudeA\fi}
+
+%---------- 10.2  BOX CÁC PHẦN (Phần 1, 2, 3, 4) ---------------------
+\newcommand{\phanbox}[3]{%
+\par\addvspace{12pt}\noindent
+\begin{minipage}{\linewidth}%
+\begin{tikzpicture}
+  \node[anchor=west,minimum width=\linewidth,minimum height=0.9cm,
+        rounded corners=6pt,fill=white,draw=darkblue,line width=0.9pt] (bar) at (0,0) {};
+  \node[anchor=west,minimum height=0.9cm,fill=lightblue!70,draw=darkblue,line width=0.9pt,text=darkblue,
+        rounded corners=6pt,inner xsep=12pt,font=\sffamily\bfseries] (lab) at (bar.west) {Phần #1};
+  \node[anchor=west,minimum height=0.9cm,inner ysep=0pt,text=darkblue,font=\sffamily\bfseries\large] (tt)
+        at ([xshift=9pt]lab.east) {#2};
+  \foreach \x in {10,19,28}{\filldraw[fill=skyblue!60,draw=darkblue,line width=0.6pt] ([xshift=-\x pt]bar.east) circle (2.6pt);}
+\end{tikzpicture}%
+\ifx\\#3\\\else\par\vspace{3pt}{\small\itshape\color{darkblue}#3\par}\fi
+\end{minipage}\par\nobreak\vskip4pt\nobreak}
+
+\newcommand{\PhanI}[1][]{\phanbox{1}{Câu hỏi trắc nghiệm}{#1}}
+\newcommand{\PhanII}[1][]{\setcounter{ex}{0}\phanbox{2}{Câu hỏi đúng sai}{#1}}
+\newcommand{\PhanIII}[1][]{\setcounter{ex}{0}\phanbox{3}{Trả lời ngắn}{#1}}
+\newcommand{\PhanIV}[1][]{\setcounter{ex}{0}\phanbox{4}{Tự luận}{#1}}
+
+%---------- 10.3  BOX ĐỀ MỤC KHÁC ---------------------
+\newcommand{\tikzbox}[3]{%
+\par\addvspace{8pt}\noindent
+\begin{tikzpicture}
+  \node[inner xsep=9pt,inner ysep=10pt,draw=#1,line width=1pt,rounded corners=6pt,
+        fill=#1!4,text width=\linewidth-19pt,
+        execute at begin node={\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}}] (b) {#3};
+  \node[anchor=west,fill=white,draw=#1,line width=0.9pt,text=#1,rounded corners=4pt,
+        inner xsep=9pt,inner ysep=3pt,font=\sffamily\bfseries\small]
+        at ([xshift=14pt]b.north west) {#2};
+\end{tikzpicture}\par\addvspace{6pt}}
+
+\NewEnviron{nhanxet}{\tikzbox{mainblue}{Nhận xét}{\BODY}}
+\NewEnviron{ghinho}{\tikzbox{darkblue}{Ghi nhớ}{\BODY}}
+\NewEnviron{hopbox}[1]{\tikzbox{mainblue}{#1}{\BODY}}
+
+%---------- 10.4  HỘP LÝ THUYẾT ----
+\makeatletter
+
+\newtcolorbox{tomtat}[1][TÓM TẮT LÝ THUYẾT]{breakable,enhanced,
+  before skip=14pt plus 2pt,after skip=10pt plus 2pt,
+  before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}},
+  top=7pt,
+  colframe=darkblue,colback=white,colbacktitle=lightblue,
+  fonttitle=\sffamily\bfseries,coltitle=darkblue,
+  attach boxed title to top center=
+    {xshift=0.1cm,yshift=-0.25mm-\tcboxedtitleheight/2,yshifttext=2mm-\tcboxedtitleheight/2},
+  boxed title style={boxrule=0.5mm,
+    frame code={\path[tcb fill frame] ([xshift=-4mm]frame.west)
+      -- (frame.north west) -- (frame.north east) -- ([xshift=4mm]frame.east)
+      -- (frame.south east) -- (frame.south west) -- cycle;},
+    interior code={\path[tcb fill interior] ([xshift=-2mm]interior.west)
+      -- (interior.north west) -- (interior.north east)
+      -- ([xshift=2mm]interior.east) -- (interior.south east) -- (interior.south west)
+      -- cycle;}},
+  title={\faBook~ #1 ~\faBook}}
+
+\newtcolorbox{dinhnghia}[1][]{enhanced,skin=enhancedlast jigsaw,
+  before skip=16pt plus 2pt,after skip=10pt plus 2pt,
+  before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}},
+  attach boxed title to top left={xshift=-4mm,yshift=-0.5mm},
+  fonttitle=\sffamily\bfseries,varwidth boxed title=0.7\linewidth,
+  colbacktitle=lightblue!70,coltitle=darkblue,colframe=darkblue,
+  interior style={top color=white,bottom color=lightblue!45},
+  boxed title style={empty,arc=0pt,outer arc=0pt,boxrule=0pt},
+  underlay boxed title={%
+    \filldraw[fill=lightblue!70,draw=darkblue,line width=0.6pt] (title.north west) -- (title.north east)
+      -- +(\tcboxedtitleheight-1mm,-\tcboxedtitleheight+1mm)
+      -- ([xshift=4mm,yshift=0.5mm]frame.north east) -- +(0mm,-1mm)
+      -- (title.south west) -- cycle;
+    \filldraw[fill=skyblue!55,draw=darkblue,line width=0.5pt] ([yshift=-0.5mm]frame.north west)
+      -- +(-0.4,0) -- +(0,-0.3) -- cycle;
+    \filldraw[fill=skyblue!55,draw=darkblue,line width=0.5pt] ([yshift=-0.5mm]frame.north east)
+      -- +(0,-0.3) -- +(0.4,0) -- cycle;},
+  title={~\faSave~ Định nghĩa\if\relax\detokenize{#1}\relax\else\ (#1)\fi}}
+
+\newtcolorbox{tinhchat}[1][]{enhanced,
+  before skip=14pt plus 2pt,after skip=10pt plus 2pt,
+  before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}},
+  width=\linewidth-6pt,
+  enlarge top by=3pt,enlarge bottom by=3pt,
+  enlarge left by=3pt,enlarge right by=3pt,
+  fonttitle=\sffamily\bfseries,varwidth boxed title=0.7\linewidth,
+  title={\faLeaf~ Tính chất\if\relax\detokenize{#1}\relax\else\ (#1)\fi},
+  frame hidden,boxrule=0pt,top=1mm,bottom=1mm,
+  colframe=lightblue,colbacktitle=lightblue!70,
+  coltitle=darkblue,colback=lightblue!30,
+  borderline={0.5pt}{-0.5pt}{darkblue},
+  borderline={1pt}{-3pt}{mainblue}}
+
+\tcbset{myhbox/.style 2 args={%
+    enhanced,breakable,
+    before skip=16pt plus 2pt,after skip=10pt plus 2pt,
+    before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}},
+    colback=white,fonttitle=\sffamily\bfseries,varwidth boxed title=0.7\linewidth,
+    colframe=darkblue,coltitle=darkblue,
+    attach boxed title to top left={yshift*=-\tcboxedtitleheight},
+    title={\faPencil ~ #2},
+    boxed title size=title,
+    boxed title style={sharp corners,rounded corners=northwest,
+      colback=lightblue!70,colframe=darkblue,boxrule=0.6pt},
+    underlay boxed title={%
+      \path[fill=lightblue!70,draw=darkblue,line width=0.6pt] (title.south west)--(title.south east)
+        to[out=0,in=180] ([xshift=5mm]title.east)--
+        (title.center-|frame.east)
+        [rounded corners=\kvtcb@arc] |-
+        (frame.north) -| cycle;},
+    #1}}
+\newtcolorbox{dinhly}[1][]{myhbox={}{Định lý\if\relax\detokenize{#1}\relax\else\ (#1)\fi}}
+
+\tikzset{vdline/.style={draw=darkblue,line width=0.5pt}}
+\newcounter{vdu}
+\newtcolorbox[use counter=vdu]{vidu}[1][]{breakable,enhanced,blanker,detach title,
+  title={Ví dụ \thetcbcounter},coltitle=darkblue,
+  enlarge top initially by=9mm,
+  boxsep=3mm,top=2mm,left=2mm,right=2mm,bottom=1mm,
+  before skip=16pt plus 2pt,after skip=12pt plus 2pt,
+  before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}%
+    \if\relax\detokenize{#1}\relax\else\textbf{#1.}\ \fi},
+  overlay unbroken={%
+    \draw[vdline] ([xshift=0.3cm]interior.north west) |- (interior.south east) -- (interior.north east);
+    \node[anchor=south west,inner sep=3pt,font=\large\bfseries,text=darkblue] (vt) at (interior.north west) {\tcbtitle};
+    \draw[vdline] ([yshift=-0.25mm]vt.north west) |- (vt.south east);
+    \fill[darkblue] (vt.south east) circle (2pt);
+    \fill[darkblue] (interior.north west) -- ++(0.3cm,-0.3cm) |- cycle;},
+  overlay first={%
+    \draw[vdline] ([xshift=0.3cm]interior.north west) -- ([xshift=0.3cm]interior.south west);
+    \draw[vdline] (interior.north east) -- (interior.south east);
+    \node[anchor=south west,inner sep=3pt,font=\large\bfseries,text=darkblue] (vt) at (interior.north west) {\tcbtitle};
+    \draw[vdline] ([yshift=-0.25mm]vt.north west) |- (vt.south east);
+    \fill[darkblue] (vt.south east) circle (2pt);
+    \fill[darkblue] (interior.north west) -- ++(0.3cm,-0.3cm) |- cycle;},
+  overlay middle={%
+    \draw[vdline] ([xshift=0.3cm]interior.north west) -- ([xshift=0.3cm]interior.south west);
+    \draw[vdline] (interior.north east) -- (interior.south east);},
+  overlay last={%
+    \draw[vdline] ([xshift=0.3cm]interior.north west) |- (interior.south east) -- (interior.north east);}}
+
+\newcounter{dang}
+\newtcolorbox[use counter=dang]{dang}[1]{breakable,enhanced,
+  before skip=16pt plus 2pt,after skip=10pt plus 2pt,
+  before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}},
+  colback=lightblue!25,colframe=darkblue,boxrule=0.5mm,
+  attach boxed title to top left={xshift=1cm,yshift*=1mm-\tcboxedtitleheight},
+  varwidth boxed title*=-2cm,
+  boxed title style={frame code={%
+      \path[fill=darkblue]
+        ([yshift=-1mm,xshift=-1mm]frame.north west)
+        arc[start angle=0,end angle=180,radius=1mm]
+        ([yshift=-1mm,xshift=1mm]frame.north east)
+        arc[start angle=180,end angle=0,radius=1mm];
+      \path[left color=lightblue!85,right color=lightblue!85,
+        middle color=lightblue!50,draw=darkblue,line width=0.6pt]
+        ([xshift=-2mm]frame.north west) -- ([xshift=2mm]frame.north east)
+        [rounded corners=1mm]-- ([xshift=1mm,yshift=-1mm]frame.north east)
+        -- (frame.south east) -- (frame.south west)
+        -- ([xshift=-1mm,yshift=-1mm]frame.north west)
+        [sharp corners]-- cycle;},
+    interior engine=empty},
+  fonttitle=\sffamily\bfseries,coltitle=darkblue,
+  title={Dạng \thetcbcounter.\ #1}}
+
+\tcbset{lgbox/.style={enhanced,breakable,arc=0mm,outer arc=0mm,
+  colback=white,colframe=darkblue,boxrule=0.5mm,
+  before skip=18pt plus 2pt,after skip=14pt plus 2pt,
+  flush right,width=0.92\linewidth,
+  left=3mm,right=3mm,top=2mm,bottom=2mm,
+  before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}\vspace*{9mm}},
+  fonttitle=\large\bfseries,coltitle=white,colbacktitle=darkblue,
+  boxed title style={arc=1mm,boxrule=0.5pt,colframe=darkblue},
+  attach boxed title to top left={xshift=2mm,yshift=-4mm-\tcboxedtitleheight},
+  underlay={\scoped[on background layer]{\fill[skyblue!55,draw=darkblue,line width=0.4pt]
+      ([shift={(-0.2,-0.2)}]frame.north west)--([shift={(-0.2,0.2)}]frame.north east)
+      --([shift={(0.2,0.2)}]frame.south east)--([shift={(0.2,-0.2)}]frame.south west)--cycle;}}}}
+\newtcolorbox{lgi}{lgbox,title={Lời giải~\faEdit}}
+\newtcolorbox{huongdan}{lgbox,title={Hướng dẫn giải~\faEdit}}
+
+\newtcolorbox{chuy}[1][]{enhanced,
+  before skip=10pt plus 2pt,after skip=10pt plus 2pt,
+  before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}},
+  boxrule=0.4pt,left=8mm,right=2mm,top=1mm,bottom=1mm,
+  colback=lightblue!45,colframe=darkblue,
+  sharp corners,rounded corners=southeast,arc is angular,arc=3mm,
+  underlay={%
+    \path[fill=skyblue!40] ([yshift=3mm]interior.south east)--++(-0.4,-0.1)--++(0.1,-0.2);
+    \path[draw=darkblue,shorten <=-0.05mm,shorten >=-0.05mm]
+      ([yshift=3mm]interior.south east)--++(-0.4,-0.1)--++(0.1,-0.2);
+    \path[fill=lightblue!70,draw=darkblue,line width=0.5pt] (interior.south west) rectangle
+      node[darkblue]{\Huge\bfseries !} ([xshift=7mm]interior.north west);},
+  drop fuzzy shadow,#1}
+\makeatother
+
+
+%---------- 10.5  TIÊU ĐỀ MỤC ----------
+\renewcommand{\thesection}{\Roman{section}}
+\renewcommand{\thesubsection}{\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\newrobustcmd{\secbadge}[1]{%
+  \tikz[baseline=(n.base)]\node[fill=darkblue,text=white,rounded corners=4pt,
+    inner xsep=8pt,inner ysep=3pt,minimum width=0.9cm,
+    font=\sffamily\bfseries\large] (n) {#1};}
+\newrobustcmd{\subsecbadge}[1]{%
+  \tikz[baseline=(n.base)]\node[circle,fill=mainblue,text=white,inner sep=0pt,
+    minimum size=6.6mm,font=\sffamily\bfseries\small] (n) {#1};}
+\newrobustcmd{\subsubsecbadge}[1]{%
+  \tikz[baseline=(n.base)]\node[rounded corners=2pt,draw=tealblue,line width=0.7pt,
+    text=tealblue,inner xsep=4pt,inner ysep=2pt,minimum height=5.2mm,
+    font=\sffamily\bfseries\footnotesize] (n) {#1};}
+\titleformat{\section}
+  {\sffamily\bfseries\Large\color{darkblue}}
+  {\secbadge{\thesection}}{0.7em}{}
+  [{\vspace{1pt}\color{skyblue}\titlerule[1pt]}]
+\titleformat{\subsection}
+  {\sffamily\bfseries\large\color{mainblue}}
+  {\subsecbadge{\thesubsection}}{0.6em}{}
+\titleformat{\subsubsection}
+  {\sffamily\bfseries\normalsize\color{tealblue}}
+  {\subsubsecbadge{\thesubsubsection}}{0.5em}{}
+\titlespacing*{\section}{0pt}{16pt plus 3pt minus 2pt}{8pt plus 2pt}
+\titlespacing*{\subsection}{0pt}{12pt plus 2pt minus 2pt}{5pt plus 1pt}
+\titlespacing*{\subsubsection}{0pt}{9pt plus 2pt minus 1pt}{3pt plus 1pt}
+\pretocmd{\section}{\par\needspace{8\baselineskip}}{}{}
+\pretocmd{\subsection}{\par\needspace{6\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\par\needspace{4\baselineskip}}{}{}
+
+\pretocmd{\choice}{\par\nopagebreak}{}{}
+\pretocmd{\choiceTF}{\par\nopagebreak}{}{}
+
+%---------------------------------------------------------------------
+% 11. TUỲ CHỈNH NHỎ
+%---------------------------------------------------------------------
+\setlist{itemsep=2pt,topsep=2pt,parsep=0pt}
+\setlength{\columnsep}{0.8cm}
+
+%---------------------------------------------------------------------
+% 12. GHÉP NHIỀU ĐỀ
+%   \nhapde{<số đề>}{<tên file>}: sang trang lẻ, in khung "ĐỀ SỐ ..", input file.
+%   File chưa có -> bỏ qua cả đề (không thêm trang), ghi cảnh báo vào log.
+%---------------------------------------------------------------------
+\newcommand{\sangtrangle}{%
+  \clearpage
+  \ifodd\value{page}\else\hbox{}\thispagestyle{empty}\clearpage\fi}
+\newcommand{\nhapde}[2]{%
+  \IfFileExists{#2.tex}{%
+    \sangtrangle
+    \renewcommand{\chude}{{{NHAN_DE}} #1}%
+    \renewcommand{\headerphai}{\textit{{{NHAN_DE_THUONG}} #1 - {{HEADER_PHAI}}}}%
+    \setcounter{ex}{0}%
+    \tieude
+    \input{#2}%
+  }{\typeout{*** nhapde: chua co file #2.tex (De so #1) - bo qua ***}}}
+
+%=====================================================================
+\begin{document}
+%=====================================================================
+
+{{NOI_DUNG}}
+
+\end{document}

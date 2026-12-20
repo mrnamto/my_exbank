@@ -1,0 +1,35 @@
+# Chạy toàn bộ: docker compose up -d --build   rồi mở http://localhost:8080
+services:
+  web:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      COMPILER_URL: http://compiler:8090
+      ADMIN_USER: ${ADMIN_USER:-admin}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      COMPILE_TOKEN: ${COMPILE_TOKEN:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-0}
+      AUTO_IMPORT: ${AUTO_IMPORT:-1}
+    volumes:
+      - emb-var:/app/var
+    depends_on:
+      - compiler
+    restart: unless-stopped
+
+  compiler:
+    build:
+      context: .
+      dockerfile: compiler/Dockerfile
+    environment:
+      CONCURRENCY: ${COMPILE_CONCURRENCY:-2}
+      CACHE_MAX_MB: ${COMPILE_CACHE_MB:-2000}
+      COMPILE_TOKEN: ${COMPILE_TOKEN:-}
+    volumes:
+      - compile-cache:/cache
+    restart: unless-stopped
+    # Không mở cổng ra ngoài: chỉ dịch vụ web gọi tới
+
+volumes:
+  emb-var:
+  compile-cache:

@@ -1,0 +1,1250 @@
+%% =====================================================================
+%%  exlite.sty  --  Goi lenh soan de thi tinh gon (v0.1)
+%%  Dung voi pdfLaTeX: \usepackage[T5]{fontenc} + \usepackage{lmodern}
+%% =====================================================================
+\ProvidesExplPackage {exlite} {2026/10/27} {0.1}
+  {Goi lenh soan de thi tinh gon, ca nhan hoa}
+
+\RequirePackage { xcolor }
+\RequirePackage { xparse }
+
+%% ---------------------------------------------------------------------
+%%  1. Bien, hop, kich thuoc
+%% ---------------------------------------------------------------------
+\bool_new:N \l__exlite_solution_bool      % hien loi giai
+\bool_new:N \l__exlite_mark_bool          % to dap an dung
+\bool_new:N \l__exlite_answerline_bool    % dong "Chon dap an" cuoi loi giai
+\bool_new:N \g__exlite_true_bool          % co \True trong phuong an vua xep
+\bool_new:N \g__exlite_inenv_bool         % dang ben trong mot moi truong cau hoi
+\bool_new:N \l__exlite_rowopen_bool
+\bool_new:N \l__exlite_headtaken_bool
+\bool_new:N \l__exlite_dots_show_bool
+\tl_new:N \l__exlite_kind_tl
+\tl_new:N \l__exlite_tf_kind_tl
+\tl_new:N \l__exlite_tf_head_tl
+\tl_new:N \l__exlite_tf_yes_tl
+\tl_new:N \l__exlite_tf_no_tl
+\tl_new:N \l__exlite_dotcolor_tl
+\int_new:N \l__exlite_sol_dots_int
+\int_new:N \l__exlite_sol_dotscols_int
+\dim_new:N \l__exlite_hw_dim
+\dim_new:N \l__exlite_ind_dim            % thuc le thuc su (chi khi co loi giai)
+\dim_new:N \l__exlite_sol_indent_dim     % gia tri cau hinh sol/indent (che do loi giai)
+\dim_new:N \l__exlite_ch_indent_dim      % gia tri cau hinh choice/indent (cac che do con lai)
+\dim_new:N \l__exlite_ln_dim             % \linewidth - thuc le
+\dim_new:N \l__exlite_sa_boxw_dim
+\dim_new:N \l__exlite_sa_boxh_dim
+\bool_new:N \l__exlite_choose_right_bool
+\bool_new:N \l__exlite_kq_show_bool
+\tl_new:N \l__exlite_saans_tl
+\dim_new:N \l__exlite_tfgap_dim
+\dim_new:N \l__exlite_dotgap_dim
+\dim_new:N \l__exlite_dotskip_dim
+\tl_new:N \l__exlite_frame_tl
+\clist_new:N \l__exlite_tcols_clist
+
+\tl_new:N \g__exlite_type_tl              % mc | tf | sa | es
+\tl_new:N \g__exlite_parts_tl             % cac phan dap an: {..}{..}
+\tl_new:N \g__exlite_group_tl             % ten nhom dap an hien hanh
+\tl_gset:Nn \g__exlite_group_tl { main }
+
+\tl_new:N \l__exlite_env_tl
+\tl_new:N \l__exlite_label_tl
+\tl_new:N \l__exlite_source_tl
+\tl_new:N \l__exlite_tmpa_tl
+\tl_new:N \l__exlite_tmpb_tl
+\tl_new:N \l__exlite_ctype_tl
+
+\prop_new:N \g__exlite_label_prop
+\prop_new:N \g__exlite_style_prop
+
+\seq_new:N \l__exlite_opts_seq
+\seq_new:N \l__exlite_correct_seq
+
+\int_new:N \l__exlite_n_int
+\int_new:N \l__exlite_c_int
+\int_new:N \l__exlite_i_int
+\int_new:N \l__exlite_ccount_int
+
+\dim_new:N \l__exlite_maxw_dim
+\dim_new:N \l__exlite_lw_dim
+\dim_new:N \l__exlite_cw_dim
+\dim_new:N \l__exlite_aw_dim
+\dim_new:N \l__exlite_gap_dim
+\dim_new:N \l__exlite_mc_skip_dim
+\dim_new:N \l__exlite_imgap_dim
+\dim_new:N \l__exlite_tgap_dim
+\dim_new:N \l__exlite_hd_wd_dim
+\dim_new:N \l__exlite_hd_ht_dim
+\dim_new:N \l__exlite_hd_dp_dim
+\dim_new:N \l__exlite_tw_dim
+\dim_new:N \l__exlite_pw_dim
+\dim_new:N \l__exlite_sa_width_dim
+\dim_new:N \l__exlite_sa_height_dim
+\skip_new:N \l__exlite_envskip_skip
+
+\box_new:N \l__exlite_head_box
+\box_new:N \l__exlite_tmpa_box
+\box_new:N \l__exlite_pic_box
+\box_new:N \l__exlite_picm_box
+\box_new:N \l__exlite_text_box
+\box_new:N \l__exlite_row_box
+\box_new:N \l__exlite_trow_box
+
+%% ---------------------------------------------------------------------
+%%  2. Tuy chon goi: dethi | color | loigiai | solcolor
+%% ---------------------------------------------------------------------
+\DeclareOption { dethi }
+  { \bool_set_false:N \l__exlite_solution_bool \bool_set_false:N \l__exlite_mark_bool }
+\DeclareOption { color }
+  { \bool_set_false:N \l__exlite_solution_bool \bool_set_true:N \l__exlite_mark_bool }
+\DeclareOption { loigiai }
+  { \bool_set_true:N \l__exlite_solution_bool \bool_set_false:N \l__exlite_mark_bool }
+\DeclareOption { solcolor }
+  { \bool_set_true:N \l__exlite_solution_bool \bool_set_true:N \l__exlite_mark_bool }
+\ExecuteOptions { dethi }
+\ProcessOptions \relax
+
+%% ---------------------------------------------------------------------
+%%  3. Dinh dang mac dinh (ham co tham so, sua bang khoa)
+%% ---------------------------------------------------------------------
+\cs_new_protected:Npn \__exlite_set_fmt:Nn #1#2 { \cs_set:Npn #1 ##1 {#2} }
+
+\cs_new:Npn \__exlite_fmt_source:n   #1 { }
+\cs_new:Npn \__exlite_fmt_head:n     #1 { #1 }
+%% mot y trong dong "Chon dap an" cua cau dung/sai: #1 = a/b/.., #2 = 1 (dung) | 0 (sai), #3 = D | S
+\cs_new:Npn \__exlite_fmt_tfitem:nnn #1#2#3 { #1 \l__exlite_tf_sep_tl \c_space_tl #3 }
+\tl_new:N \l__exlite_tf_itemsep_tl
+\tl_new:N \l__exlite_tf_itemend_tl
+%% dong "Chon dap an": #1 = loai (mc|tf|sa), #2 = nhan, #3 = noi dung
+\cs_new_protected:Npn \__exlite_fmt_choose:nnn #1#2#3
+  {
+    \str_case:nnF {#1}
+      {
+        { mc } { #2 ~ \fbox { \bfseries #3 } . }
+        { sa } { #2 ~ \__exlite_sa_boxes: }
+      }
+      { #2 : ~ #3 }
+  }
+\cs_new:Npn \__exlite_mc_label:n     #1 { }
+\cs_new:Npn \__exlite_mc_labeltrue:n #1 { }
+\cs_new:Npn \__exlite_tf_label:n     #1 { }
+\cs_new:Npn \__exlite_tf_labeltrue:n #1 { }
+\cs_new:Npn \__exlite_tf_num:n       #1 { \int_to_alph:n {#1} }
+
+\tl_new:N \l__exlite_head_font_tl
+\tl_new:N \l__exlite_head_sep_tl
+\tl_new:N \l__exlite_mc_cols_tl
+\tl_new:N \l__exlite_tf_cols_tl
+\tl_new:N \l__exlite_mc_dot_tl
+\tl_new:N \l__exlite_tf_dot_tl
+\tl_new:N \l__exlite_mc_valign_tl
+\tl_new:N \l__exlite_tf_valign_tl
+\tl_new:N \l__exlite_tf_sep_tl
+\tl_new:N \l__exlite_tf_true_tl
+\tl_new:N \l__exlite_tf_false_tl
+\tl_new:N \l__exlite_sa_kind_tl
+\tl_new:N \l__exlite_sa_label_tl
+\tl_new:N \l__exlite_sa_markcolor_tl
+\tl_new:N \l__exlite_ds_label_tl
+\tl_new:N \l__exlite_ds_show_tl
+\tl_new:N \l__exlite_sol_label_tl
+\tl_new:N \l__exlite_sol_font_tl
+\tl_new:N \l__exlite_sol_choose_tl
+\tl_new:N \l__exlite_sol_answer_tl
+\tl_new:N \l__exlite_ans_label_tl
+\tl_new:N \l__exlite_ans_font_tl
+\tl_new:N \l__exlite_ans_numfont_tl
+\tl_new:N \l__exlite_markcolor_tl
+
+\msg_new:nnn { exlite } { unknown-style } { Unknown~style~'#1'. }
+\msg_new:nnn { exlite } { sa-too-long }
+  { Short~answer~'#1'~has~more~than~4~characters;~only~the~first~4~are~shown. }
+
+%% ---------------------------------------------------------------------
+%%  4. Khoa cau hinh (\exsetup, \exdefinestyle, [..] cua moi truong)
+%% ---------------------------------------------------------------------
+\keys_define:nn { exlite }
+  {
+    solution      .bool_set:N = \l__exlite_solution_bool ,
+    mark          .bool_set:N = \l__exlite_mark_bool ,
+    mark/color    .tl_set:N   = \l__exlite_markcolor_tl ,
+    style         .code:n     = \__exlite_apply_style:n {#1} ,
+    source        .tl_set:N   = \l__exlite_source_tl ,
+    label         .tl_set:N   = \l__exlite_label_tl ,
+    skip          .skip_set:N = \l__exlite_envskip_skip ,
+    head/font     .tl_set:N   = \l__exlite_head_font_tl ,
+    head/sep      .tl_set:N   = \l__exlite_head_sep_tl ,
+    head/source   .code:n     = \__exlite_set_fmt:Nn \__exlite_fmt_source:n {#1} ,
+    head/format   .code:n     = \__exlite_set_fmt:Nn \__exlite_fmt_head:n {#1} ,
+    sol/tfitem    .code:n     = \cs_set:Npn \__exlite_fmt_tfitem:nnn ##1##2##3 {#1} ,
+    sol/tfsep     .tl_set:N   = \l__exlite_tf_itemsep_tl ,
+    sol/tfend     .tl_set:N   = \l__exlite_tf_itemend_tl ,
+    sol/choosebox .code:n     = \cs_set_protected:Npn \__exlite_fmt_choose:nnn ##1##2##3 {#1} ,
+    %% ---- trac nghiem 4 lua chon
+    mc/label      .code:n     = \__exlite_set_fmt:Nn \__exlite_mc_label:n {#1} ,
+    mc/label-true .code:n     = \__exlite_set_fmt:Nn \__exlite_mc_labeltrue:n {#1} ,
+    mc/columns    .tl_set:N   = \l__exlite_mc_cols_tl ,
+    mc/dot        .tl_set:N   = \l__exlite_mc_dot_tl ,
+    mc/valign     .tl_set:N   = \l__exlite_mc_valign_tl ,
+    mc/skip       .dim_set:N  = \l__exlite_mc_skip_dim ,
+    mc/gap        .dim_set:N  = \l__exlite_gap_dim ,
+    %% ---- dung / sai
+    tf/label      .code:n     = \__exlite_set_fmt:Nn \__exlite_tf_label:n {#1} ,
+    tf/label-true .code:n     = \__exlite_set_fmt:Nn \__exlite_tf_labeltrue:n {#1} ,
+    tf/columns    .tl_set:N   = \l__exlite_tf_cols_tl ,
+    tf/dot        .tl_set:N   = \l__exlite_tf_dot_tl ,
+    tf/valign     .tl_set:N   = \l__exlite_tf_valign_tl ,
+    tf/true       .tl_set:N   = \l__exlite_tf_true_tl ,
+    tf/false      .tl_set:N   = \l__exlite_tf_false_tl ,
+    tf/sep        .tl_set:N   = \l__exlite_tf_sep_tl ,
+    tf/kind       .tl_set:N   = \l__exlite_tf_kind_tl ,
+    tf/table-head .tl_set:N   = \l__exlite_tf_head_tl ,
+    tf/table-yes  .tl_set:N   = \l__exlite_tf_yes_tl ,
+    tf/table-no   .tl_set:N   = \l__exlite_tf_no_tl ,
+    tf/table-gap  .dim_set:N  = \l__exlite_tfgap_dim ,
+    dots/show     .bool_set:N = \l__exlite_dots_show_bool ,
+    dots/gap      .dim_set:N  = \l__exlite_dotgap_dim ,
+    dots/skip     .dim_set:N  = \l__exlite_dotskip_dim ,
+    dots/color    .tl_set:N   = \l__exlite_dotcolor_tl ,
+    sol/dots      .int_set:N  = \l__exlite_sol_dots_int ,
+    sol/dots-cols .int_set:N  = \l__exlite_sol_dotscols_int ,
+    tf/numbering  .code:n     =
+      {
+        \str_case:nnF {#1}
+          {
+            { a } { \cs_set_eq:NN \__exlite_tf_num:n \int_to_alph:n }
+            { A } { \cs_set_eq:NN \__exlite_tf_num:n \int_to_Alph:n }
+            { 1 } { \cs_set_eq:NN \__exlite_tf_num:n \int_to_arabic:n }
+          }
+          { }
+      } ,
+    %% ---- tra loi ngan / tu luan
+    sa/kind       .tl_set:N   = \l__exlite_sa_kind_tl ,
+    sa/label      .tl_set:N   = \l__exlite_sa_label_tl ,
+    sa/width      .dim_set:N  = \l__exlite_sa_width_dim ,
+    sa/height     .dim_set:N  = \l__exlite_sa_height_dim ,
+    dapso/label   .tl_set:N   = \l__exlite_ds_label_tl ,
+    dapso/show    .tl_set:N   = \l__exlite_ds_show_tl ,
+    %% ---- loi giai
+    sol/label     .tl_set:N   = \l__exlite_sol_label_tl ,
+    sol/font      .tl_set:N   = \l__exlite_sol_font_tl ,
+    sol/choose    .tl_set:N   = \l__exlite_sol_choose_tl ,
+    sol/answer    .tl_set:N   = \l__exlite_sol_answer_tl ,
+    sol/answerline .bool_set:N = \l__exlite_answerline_bool ,
+    sol/choose-right .bool_set:N = \l__exlite_choose_right_bool ,
+    sol/kq         .bool_set:N = \l__exlite_kq_show_bool ,
+    sa/kq          .bool_set:N = \l__exlite_kq_show_bool ,
+    sol/indent     .dim_set:N  = \l__exlite_sol_indent_dim ,
+    choice/indent  .dim_set:N  = \l__exlite_ch_indent_dim ,
+    sol/sa-boxwidth  .dim_set:N = \l__exlite_sa_boxw_dim ,
+    sol/sabox     .code:n     = \cs_set_protected:Npn \__exlite_sa_onebox:n ##1 {#1} ,
+    sol/sa-boxheight .dim_set:N = \l__exlite_sa_boxh_dim ,
+    %% ---- hinh (immini)
+    immini/gap    .dim_set:N  = \l__exlite_imgap_dim ,
+    %% ---- bang dap an
+    ans/label     .tl_set:N   = \l__exlite_ans_label_tl ,
+    ans/font      .tl_set:N   = \l__exlite_ans_font_tl ,
+    ans/numfont   .tl_set:N   = \l__exlite_ans_numfont_tl ,
+    ans/gap       .dim_set:N  = \l__exlite_tgap_dim ,
+  }
+
+\NewDocumentCommand \exsetup { m } { \keys_set:nn { exlite } {#1} }
+
+\NewDocumentCommand \exdefinestyle { m m }
+  { \prop_gput:Nnn \g__exlite_style_prop {#1} {#2} }
+
+\cs_new_protected:Npn \__exlite_apply_style:n #1
+  {
+    \prop_get:NnNTF \g__exlite_style_prop {#1} \l__exlite_tmpa_tl
+      { \keys_set:nV { exlite } \l__exlite_tmpa_tl }
+      { \msg_warning:nnn { exlite } { unknown-style } {#1} }
+  }
+
+%% Doi chu "Cau", "Bai",... cua tung moi truong
+\NewDocumentCommand \exsetlabel { m m }
+  { \prop_gput:Nnn \g__exlite_label_prop {#1} {#2} }
+
+%% ---------------------------------------------------------------------
+%%  5. Moi truong cau hoi: ex, bt, vd,... (\exnewenv tao moi truong moi)
+%% ---------------------------------------------------------------------
+\cs_new_protected:Npn \__exlite_parse_opt:n #1
+  {
+    \tl_if_in:nnTF {#1} { = }
+      { \keys_set:nn { exlite } {#1} }
+      {
+        \prop_if_in:NnTF \g__exlite_style_prop {#1}
+          { \__exlite_apply_style:n {#1} }
+          { \tl_set:Nn \l__exlite_source_tl {#1} }
+      }
+  }
+
+\cs_new_protected:Npn \__exlite_env_begin:nn #1#2
+  {
+    \par
+    \addvspace { \l__exlite_envskip_skip }
+    \refstepcounter {#1}
+    \tl_set:Nn \l__exlite_env_tl {#1}
+    \prop_get:NnNF \g__exlite_label_prop {#1} \l__exlite_label_tl
+      { \tl_clear:N \l__exlite_label_tl }
+    \tl_clear:N \l__exlite_source_tl
+    \IfNoValueF {#2} { \__exlite_parse_opt:n {#2} }
+    \tl_gclear:N \g__exlite_type_tl
+    \tl_gclear:N \g__exlite_parts_tl
+    \bool_gset_true:N \g__exlite_inenv_bool
+    \hbox_set:Nn \l__exlite_head_box
+      {
+        \l__exlite_head_font_tl
+        \__exlite_fmt_head:n { \l__exlite_label_tl \c_space_tl \arabic {#1} }
+        \tl_if_empty:NF \l__exlite_source_tl
+          { \exp_args:NV \__exlite_fmt_source:n \l__exlite_source_tl }
+        \l__exlite_head_sep_tl
+      }
+    \dim_set:Nn \l__exlite_hd_wd_dim { \box_wd:N \l__exlite_head_box }
+    \dim_set:Nn \l__exlite_hd_ht_dim { \box_ht:N \l__exlite_head_box }
+    \dim_set:Nn \l__exlite_hd_dp_dim { \box_dp:N \l__exlite_head_box }
+    \noindent
+    \box_use:N \l__exlite_head_box
+    \ \ignorespaces
+  }
+
+\cs_new_protected:Npn \__exlite_env_end:
+  {
+    \__exlite_store_record:
+    \bool_gset_false:N \g__exlite_inenv_bool
+    \par
+    \addvspace { \l__exlite_envskip_skip }
+  }
+
+\NewDocumentCommand \exnewenv { m m }
+  {
+    \newcounter {#1}
+    \prop_gput:Nnn \g__exlite_label_prop {#1} {#2}
+    \keys_define:nn { exlite }
+      { label / #1 .code:n = \prop_gput:Nnn \g__exlite_label_prop {#1} {##1} }
+    \NewDocumentEnvironment {#1} { o }
+      { \__exlite_env_begin:nn {#1} {##1} }
+      { \__exlite_env_end: }
+  }
+
+\exnewenv { ex } { Câu }
+\exnewenv { bt } { Bài }
+\exnewenv { vd } { Ví~dụ }
+
+%% ---------------------------------------------------------------------
+%%  6. Luu dap an  (nhom dap an: \exopenans / \excloseans)
+%% ---------------------------------------------------------------------
+\cs_new_protected:Npn \__exlite_record:nn #1#2
+  {
+    \bool_if:NT \g__exlite_inenv_bool
+      {
+        \tl_if_empty:NT \g__exlite_type_tl { \tl_gset:Nn \g__exlite_type_tl {#1} }
+        \tl_gput_right:Nn \g__exlite_parts_tl { {#2} }
+      }
+  }
+
+\cs_new_protected:Npn \__exlite_store_record:
+  {
+    \tl_if_empty:NF \g__exlite_type_tl
+      {
+        \seq_if_exist:cF { g__exlite_grp_ \g__exlite_group_tl _seq }
+          { \seq_new:c { g__exlite_grp_ \g__exlite_group_tl _seq } }
+        \tl_set:Nx \l__exlite_tmpa_tl
+          {
+            { \exp_not:V \g__exlite_type_tl }
+            { \arabic { \l__exlite_env_tl } }
+            { \exp_not:V \g__exlite_parts_tl }
+          }
+        \seq_gput_right:cV { g__exlite_grp_ \g__exlite_group_tl _seq } \l__exlite_tmpa_tl
+      }
+  }
+
+\NewDocumentCommand \exopenans  { m } { \tl_gset:Nn \g__exlite_group_tl {#1} }
+\NewDocumentCommand \excloseans { }   { \tl_gset:Nn \g__exlite_group_tl { main } }
+
+\cs_new:Npn \__exlite_first:n #1 { \__exlite_first_aux:nw #1 \q_stop }
+\cs_new:Npn \__exlite_first_aux:nw #1 #2 \q_stop {#1}
+
+%% ---------------------------------------------------------------------
+%%  7. \True  va bo xep phuong an (dung chung cho \choice va \choiceTF)
+%% ---------------------------------------------------------------------
+\NewDocumentCommand \True { } { \bool_gset_true:N \g__exlite_true_bool }
+
+\cs_new:Npn \__exlite_label_text:nn #1#2
+  {
+    \str_if_eq:nnTF {#1} { mc }
+      { \int_to_Alph:n {#2} }
+      { \__exlite_tf_num:n {#2} }
+  }
+
+\cs_new_protected:Npn \__exlite_make_label:nn #1#2
+  {
+    \tl_set:Nx \l__exlite_tmpb_tl { \__exlite_label_text:nn {#1} {#2} }
+    \bool_set_false:N \l__exlite_rowopen_bool
+    \bool_if:NT \l__exlite_mark_bool
+      { \seq_if_in:NnT \l__exlite_correct_seq {#2} { \bool_set_true:N \l__exlite_rowopen_bool } }
+    \str_if_eq:nnTF {#1} { mc }
+      {
+        \bool_if:NTF \l__exlite_rowopen_bool
+          { \exp_args:NV \__exlite_mc_labeltrue:n \l__exlite_tmpb_tl }
+          { \exp_args:NV \__exlite_mc_label:n \l__exlite_tmpb_tl }
+      }
+      {
+        \bool_if:NTF \l__exlite_rowopen_bool
+          { \exp_args:NV \__exlite_tf_labeltrue:n \l__exlite_tmpb_tl }
+          { \exp_args:NV \__exlite_tf_label:n \l__exlite_tmpb_tl }
+      }
+  }
+
+%% \choice[tuy chon]{A}{B}{C}{D}[{E}...]  -- doc them nhom {} neu co
+\NewDocumentCommand \choice { O{} +m +m +m +m }
+  {
+    \seq_clear:N \l__exlite_opts_seq
+    \seq_put_right:Nn \l__exlite_opts_seq {#2}
+    \seq_put_right:Nn \l__exlite_opts_seq {#3}
+    \seq_put_right:Nn \l__exlite_opts_seq {#4}
+    \seq_put_right:Nn \l__exlite_opts_seq {#5}
+    \__exlite_collect_more:nn { mc } {#1}
+  }
+
+\NewDocumentCommand \choiceTF { O{} +m +m +m +m }
+  {
+    \seq_clear:N \l__exlite_opts_seq
+    \seq_put_right:Nn \l__exlite_opts_seq {#2}
+    \seq_put_right:Nn \l__exlite_opts_seq {#3}
+    \seq_put_right:Nn \l__exlite_opts_seq {#4}
+    \seq_put_right:Nn \l__exlite_opts_seq {#5}
+    \__exlite_collect_more:nn { tf } {#1}
+  }
+
+\cs_new_protected:Npn \__exlite_collect_more:nn #1#2
+  {
+    \peek_catcode_ignore_spaces:NTF \c_group_begin_token
+      { \__exlite_collect_one:nnn {#1} {#2} }
+      { \__exlite_layout:nn {#1} {#2} }
+  }
+\cs_new_protected:Npn \__exlite_collect_one:nnn #1#2#3
+  {
+    \seq_put_right:Nn \l__exlite_opts_seq {#3}
+    \__exlite_collect_more:nn {#1} {#2}
+  }
+
+\cs_new_protected:Npn \__exlite_layout:nn #1#2
+  {
+    \par
+    \bool_if:NTF \l__exlite_solution_bool
+      { \dim_set_eq:NN \l__exlite_ind_dim \l__exlite_sol_indent_dim }
+      { \dim_set_eq:NN \l__exlite_ind_dim \l__exlite_ch_indent_dim }
+    \int_set:Nn \l__exlite_n_int { \seq_count:N \l__exlite_opts_seq }
+    \seq_clear:N \l__exlite_correct_seq
+    \dim_zero:N \l__exlite_maxw_dim
+    \dim_zero:N \l__exlite_lw_dim
+    %% -- 1. xep noi dung tung phuong an vao hop, ghi nhan \True
+    \int_step_inline:nn { \l__exlite_n_int }
+      {
+        \box_if_exist:cF { l__exlite_ob_ ##1 _box }
+          { \box_new:c { l__exlite_ob_ ##1 _box } }
+        \box_if_exist:cF { l__exlite_lb_ ##1 _box }
+          { \box_new:c { l__exlite_lb_ ##1 _box } }
+        \bool_gset_false:N \g__exlite_true_bool
+        \hbox_set:cn { l__exlite_ob_ ##1 _box }
+          {
+            \seq_item:Nn \l__exlite_opts_seq {##1}
+            \tl_use:c { l__exlite_ #1 _dot_tl }
+          }
+        \bool_if:NT \g__exlite_true_bool
+          { \seq_put_right:Nn \l__exlite_correct_seq {##1} }
+        \dim_set:Nn \l__exlite_maxw_dim
+          { \dim_max:nn { \l__exlite_maxw_dim } { \box_wd:c { l__exlite_ob_ ##1 _box } } }
+      }
+    %% -- 2. nhan A. B. C. D. (can biet phuong an dung de to mau)
+    \int_step_inline:nn { \l__exlite_n_int }
+      {
+        \hbox_set:cn { l__exlite_lb_ ##1 _box } { \__exlite_make_label:nn {#1} {##1} }
+        \dim_set:Nn \l__exlite_lw_dim
+          { \dim_max:nn { \l__exlite_lw_dim } { \box_wd:c { l__exlite_lb_ ##1 _box } } }
+      }
+    %% -- 3. dang bang Dung/Sai hay luoi thuong
+    \tl_clear:N \l__exlite_kind_tl
+    \str_if_eq:nnT {#1} { tf }
+      {
+        \str_case:nnF {#2}
+          {
+            { t }  { \tl_set:Nn \l__exlite_kind_tl { t } }
+            { 1t } { \tl_set:Nn \l__exlite_kind_tl { 1t } }
+            { 2t } { \tl_set:Nn \l__exlite_kind_tl { 2t } }
+          }
+          { \tl_set_eq:NN \l__exlite_kind_tl \l__exlite_tf_kind_tl }
+      }
+    \tl_if_empty:NTF \l__exlite_kind_tl
+      { \__exlite_grid:nn {#1} {#2} }
+      { \exp_args:NV \__exlite_tf_table:n \l__exlite_kind_tl }
+    %% -- 5. ghi dap an
+    \str_if_eq:nnTF {#1} { mc }
+      {
+        \seq_if_empty:NTF \l__exlite_correct_seq
+          { \__exlite_record:nn { mc } { ? } }
+          {
+            \exp_args:Nnx \__exlite_record:nn { mc }
+              { \int_to_Alph:n { \seq_item:Nn \l__exlite_correct_seq { 1 } } }
+          }
+      }
+      {
+        \int_step_inline:nn { \l__exlite_n_int }
+          {
+            \seq_if_in:NnTF \l__exlite_correct_seq {##1}
+              { \__exlite_record:nn { tf } { 1 } }
+              { \__exlite_record:nn { tf } { 0 } }
+          }
+      }
+  }
+
+\cs_new_protected:Npn \__exlite_grid:nn #1#2
+  {
+    %% -- 3. chon so cot
+    \tl_set_eq:Nc \l__exlite_tmpa_tl { l__exlite_ #1 _cols_tl }
+    \tl_if_empty:nF {#2}
+      {
+        \regex_match:nnTF { \A \d+ \Z } {#2}
+          { \tl_set:Nn \l__exlite_tmpa_tl {#2} }
+          { \dim_set:cn { l__exlite_mc_skip_dim } {#2} }
+      }
+    \str_if_eq:VnTF \l__exlite_tmpa_tl { auto }
+      {
+        \dim_compare:nNnTF
+          { \l__exlite_maxw_dim + \l__exlite_lw_dim + \l__exlite_gap_dim }
+          < { ( \linewidth - \l__exlite_ind_dim ) / 4 }
+          { \int_set:Nn \l__exlite_c_int { 4 } }
+          {
+            \dim_compare:nNnTF
+              { \l__exlite_maxw_dim + \l__exlite_lw_dim + \l__exlite_gap_dim }
+              < { ( \linewidth - \l__exlite_ind_dim ) / 2 }
+              { \int_set:Nn \l__exlite_c_int { 2 } }
+              { \int_set:Nn \l__exlite_c_int { 1 } }
+          }
+      }
+      { \int_set:Nn \l__exlite_c_int { \l__exlite_tmpa_tl } }
+    \int_set:Nn \l__exlite_c_int { \int_max:nn { 1 } { \int_min:nn { \l__exlite_c_int } { \l__exlite_n_int } } }
+    \dim_set:Nn \l__exlite_cw_dim { ( \linewidth - \l__exlite_ind_dim ) / \l__exlite_c_int }
+    \dim_set:Nn \l__exlite_aw_dim
+      { \l__exlite_cw_dim - \l__exlite_lw_dim - \l__exlite_gap_dim }
+    %% -- 4. dung hang
+    \tl_set_eq:Nc \l__exlite_tmpb_tl { l__exlite_ #1 _valign_tl }
+    \hbox_set:Nn \l__exlite_row_box { }
+    \int_step_inline:nn { \l__exlite_n_int }
+      {
+        \hbox_set:Nn \l__exlite_row_box
+          {
+            \box_use_drop:N \l__exlite_row_box
+            \hbox_to_wd:nn { \l__exlite_cw_dim }
+              {
+                \__exlite_cell:nn {#1} {##1}
+                \hfil
+              }
+          }
+        \int_compare:nNnTF { \int_mod:nn { ##1 } { \l__exlite_c_int } } = { 0 }
+          { \__exlite_flush_row: }
+          { \int_compare:nNnT { ##1 } = { \l__exlite_n_int } { \__exlite_flush_row: } }
+      }
+  }
+
+\cs_new_protected:Npn \__exlite_flush_row:
+  {
+    \par \noindent
+    \skip_horizontal:n { \l__exlite_ind_dim }
+    \box_use_drop:N \l__exlite_row_box
+    \par
+    \skip_vertical:n { \l__exlite_mc_skip_dim }
+    \hbox_set:Nn \l__exlite_row_box { }
+  }
+
+%% Mot o = nhan + noi dung (hop neu vua, parbox neu dai hon o)
+\cs_new_protected:Npn \__exlite_cell:nn #1#2
+  {
+    \str_if_eq:VnTF \l__exlite_tmpb_tl { top }
+      {
+        \dim_compare:nNnTF { \box_wd:c { l__exlite_ob_ #2 _box } } > { \l__exlite_aw_dim }
+          { \hbox_to_wd:nn { \l__exlite_lw_dim } { \box_use:c { l__exlite_lb_ #2 _box } \hfil } }
+          {
+            \hbox_to_wd:nn { \l__exlite_lw_dim }
+              {
+                \raisebox
+                  { \dim_eval:n { \box_ht:c { l__exlite_ob_ #2 _box } - \box_ht:c { l__exlite_lb_ #2 _box } } }
+                  { \box_use:c { l__exlite_lb_ #2 _box } }
+                \hfil
+              }
+          }
+      }
+      { \hbox_to_wd:nn { \l__exlite_lw_dim } { \box_use:c { l__exlite_lb_ #2 _box } \hfil } }
+    \skip_horizontal:n { \l__exlite_gap_dim }
+    \dim_compare:nNnTF { \box_wd:c { l__exlite_ob_ #2 _box } } > { \l__exlite_aw_dim }
+      {
+        \parbox [t] { \l__exlite_aw_dim }
+          {
+            \seq_item:Nn \l__exlite_opts_seq {#2}
+            \tl_use:c { l__exlite_ #1 _dot_tl }
+          }
+      }
+      { \box_use:c { l__exlite_ob_ #2 _box } }
+  }
+
+%% ---------------------------------------------------------------------
+%%  8. Tra loi ngan va tu luan
+%% ---------------------------------------------------------------------
+\cs_new_protected:Npn \__exlite_sa_empty_box:n #1
+  {
+    \fbox { \rule { 0pt } { \l__exlite_sa_height_dim } \hspace* {#1} }
+  }
+
+%% Dong "KQ:" rieng, canh le phai (chi o che do phieu, khi sa/kq = true)
+\cs_new_protected:Npn \__exlite_kq_line:
+  {
+    \str_if_eq:VnF \l__exlite_tmpa_tl { 0 }
+      {
+        \par
+        \group_begin:
+          \raggedleft \noindent
+          \str_case:VnF \l__exlite_tmpa_tl
+            {
+              { oly }
+                {
+                  \l__exlite_sa_label_tl \c_space_tl
+                  \prg_replicate:nn { 4 } { \__exlite_sa_empty_box:n { 0.45cm } }
+                }
+              { ... }
+                {
+                  \l__exlite_sa_label_tl \c_space_tl
+                  \hbox_to_wd:nn { \l__exlite_sa_width_dim } { \dotfill }
+                }
+            }
+            {
+              \tl_if_empty:NTF \l__exlite_tmpa_tl
+                { \l__exlite_sa_label_tl \c_space_tl \__exlite_sa_emptyboxes: }
+                {
+                  \regex_match:nnT { \A [0-9.]+ \Z } { \l__exlite_tmpa_tl }
+                    {
+                      \l__exlite_sa_label_tl \c_space_tl
+                      \__exlite_sa_empty_box:n { \l__exlite_tmpa_tl cm }
+                    }
+                }
+            }
+          \par
+        \group_end:
+      }
+  }
+
+\NewDocumentCommand \shortans { O{} m }
+  {
+    \__exlite_record:nn { sa } {#2}
+    \tl_set:Nn \l__exlite_tmpa_tl {#1}
+    \tl_if_empty:NT \l__exlite_tmpa_tl { \tl_set_eq:NN \l__exlite_tmpa_tl \l__exlite_sa_kind_tl }
+    \bool_if:nTF { \l__exlite_mark_bool && ! \l__exlite_solution_bool }
+      {
+        %% che do color: o vang to dap an (giu nguyen)
+        \hfill
+        \fcolorbox { \l__exlite_markcolor_tl } { yellow!40 }
+          { \textcolor { \l__exlite_markcolor_tl } { \bfseries \l__exlite_sol_answer_tl \c_space_tl #2 } }
+      }
+      {
+        %% che do co loi giai: an KQ trong de (dap an chi hien o cuoi loi giai)
+        \bool_if:nT { ! \l__exlite_solution_bool && \l__exlite_kq_show_bool }
+          { \__exlite_kq_line: }
+      }
+  }
+
+\NewDocumentCommand \dapso { O{} m }
+  {
+    \__exlite_record:nn { es } {#2}
+    \str_case:VnF \l__exlite_ds_show_tl
+      {
+        { true }  { \par \noindent { \bfseries \l__exlite_ds_label_tl \c_space_tl #2 } }
+        { false } { }
+      }
+      {
+        \bool_if:nT { \bool_if_p:N \l__exlite_mark_bool || \bool_if_p:N \l__exlite_solution_bool }
+          { \par \noindent { \bfseries \textcolor { \l__exlite_markcolor_tl } { \l__exlite_ds_label_tl \c_space_tl #2 } } }
+      }
+  }
+
+%% ---------------------------------------------------------------------
+%%  9. Loi giai
+%% ---------------------------------------------------------------------
+\NewDocumentCommand \loigiai { +m }
+  {
+    \bool_if:NTF \l__exlite_solution_bool
+      {
+        \par \addvspace { 2pt }
+        \noindent { \l__exlite_sol_font_tl \l__exlite_sol_label_tl } \par
+        \noindent #1
+        \__exlite_choose_line:
+      }
+      {
+        \bool_lazy_and:nnT
+          { \int_compare_p:nNn { \l__exlite_sol_dots_int } > { 0 } }
+          { \bool_if_p:N \l__exlite_dots_show_bool }
+          {
+            \__exlite_dotlines:nn
+              { \l__exlite_sol_dotscols_int } { \l__exlite_sol_dots_int }
+          }
+      }
+  }
+
+%% Dong "Chon dap an" cuoi loi giai: canh le phai (sol/choose-right)
+\cs_new_protected:Npn \__exlite_choose_line:
+  {
+    \bool_if:NT \l__exlite_answerline_bool
+      {
+        \par
+        \group_begin:
+          \bool_if:NT \l__exlite_choose_right_bool { \raggedleft }
+          \str_case:VnF \g__exlite_type_tl
+            {
+              { mc }
+                {
+                  \noindent
+                  \__exlite_fmt_choose:nnn { mc } { \l__exlite_sol_choose_tl }
+                    { \exp_args:NV \__exlite_first:n \g__exlite_parts_tl }
+                  \par
+                }
+              { sa }
+                {
+                  \__exlite_get_first:NN \l__exlite_saans_tl \g__exlite_parts_tl
+                  \noindent
+                  \__exlite_fmt_choose:nnn { sa } { \l__exlite_sol_answer_tl }
+                    { \l__exlite_saans_tl }
+                  \par
+                }
+              { tf }
+                {
+                  \noindent
+                  \__exlite_fmt_choose:nnn { tf } { \l__exlite_sol_choose_tl }
+                    { \__exlite_tf_answers: }
+                  \par
+                }
+            }
+            { }
+        \group_end:
+      }
+  }
+
+%% Lay phan tu dau tien cua mot tl dang {..}{..} vao bien #1 (khong khai trien them)
+\cs_new_protected:Npn \__exlite_get_first:NN #1#2
+  { \exp_after:wN \__exlite_get_first_aux:Nnw \exp_after:wN #1 #2 \q_stop }
+\cs_new_protected:Npn \__exlite_get_first_aux:Nnw #1#2#3 \q_stop
+  { \tl_set:Nn #1 {#2} }
+
+%% Khung dap an tra loi ngan kieu phieu tra loi trac nghiem:
+%% 4 o, moi o 1 ky tu (dau "-", dau ",", chu so); dien tu trai sang phai.
+\cs_new_protected:Npn \__exlite_sa_onebox:n #1
+  {
+    \fbox
+      {
+        \hbox_to_wd:nn { \l__exlite_sa_boxw_dim }
+          {
+            \hfil
+            \vrule width ~ 0pt ~ height ~ 0.6 \l__exlite_sa_boxh_dim ~ depth ~ 0.4 \l__exlite_sa_boxh_dim
+            \bool_if:NT \l__exlite_mark_bool { \color { \l__exlite_markcolor_tl } }
+            \bfseries
+            \str_if_eq:nnTF {#1} { - } { \ensuremath { - } } {#1}
+            \hfil
+          }
+      }
+  }
+
+%% Dung trong sol/choosebox tuy chinh: ve 4 o dap an (dap an da duoc nap san)
+\NewDocumentCommand \exsaboxes { } { \__exlite_sa_boxes: }
+
+\cs_new_protected:Npn \__exlite_sa_emptyboxes:
+  { \tl_clear:N \l__exlite_saans_tl \__exlite_sa_boxes: }
+
+\cs_new_protected:Npn \__exlite_sa_boxes:
+  {
+    \int_compare:nNnT { \tl_count:N \l__exlite_saans_tl } > { 4 }
+      { \msg_warning:nnx { exlite } { sa-too-long } { \tl_to_str:N \l__exlite_saans_tl } }
+    \int_step_inline:nn { 4 }
+      {
+        \int_compare:nNnT { ##1 } > { 1 } { \skip_horizontal:n { 2pt } }
+        \int_compare:nNnTF { ##1 } > { \tl_count:N \l__exlite_saans_tl }
+          { \__exlite_sa_onebox:n { } }
+          { \exp_args:Nx \__exlite_sa_onebox:n { \tl_item:Nn \l__exlite_saans_tl { ##1 } } }
+      }
+  }
+
+%% noi dung dong "Chon dap an" cua cau dung/sai: a) D; b) S; ...
+\cs_new_protected:Npn \__exlite_tf_answers:
+  {
+    \int_zero:N \l__exlite_i_int
+    \tl_map_inline:Nn \g__exlite_parts_tl
+      {
+        \int_incr:N \l__exlite_i_int
+        \str_if_eq:nnTF {##1} { 1 }
+          {
+            \exp_args:Nxxx \__exlite_fmt_tfitem:nnn
+              { \__exlite_tf_num:n { \l__exlite_i_int } } { 1 } { \l__exlite_tf_true_tl }
+          }
+          {
+            \exp_args:Nxxx \__exlite_fmt_tfitem:nnn
+              { \__exlite_tf_num:n { \l__exlite_i_int } } { 0 } { \l__exlite_tf_false_tl }
+          }
+        \int_compare:nNnTF { \l__exlite_i_int } = { \tl_count:N \g__exlite_parts_tl }
+          { \l__exlite_tf_itemend_tl } { \l__exlite_tf_itemsep_tl }
+      }
+  }
+
+%% ---------------------------------------------------------------------
+%%  9b. Dung/Sai dang bang: \choiceTF[t] | [1t] | [2t]  (hoac tf/kind)
+%% ---------------------------------------------------------------------
+\cs_new_protected:Npn \__exlite_tick:
+  { \textcolor { \l__exlite_markcolor_tl } { $ \bullet $ } }
+
+\cs_new_protected:Npn \__exlite_tf_mark:nn #1#2
+  {
+    \bool_if:NT \l__exlite_mark_bool
+      {
+        \seq_if_in:NnTF \l__exlite_correct_seq {#1}
+          { \int_compare:nNnT {#2} = { 1 } { \__exlite_tick: } }
+          { \int_compare:nNnT {#2} = { 0 } { \__exlite_tick: } }
+      }
+  }
+
+\cs_new:Npn \__exlite_tf_row:n #1
+  {
+    \hline
+    \noindent
+    \box_use:c { l__exlite_lb_ #1 _box }
+    \skip_horizontal:n { \l__exlite_gap_dim }
+    \seq_item:Nn \l__exlite_opts_seq {#1}
+    & \__exlite_tf_mark:nn {#1} { 1 }
+    & \__exlite_tf_mark:nn {#1} { 0 }
+    \\
+  }
+
+%% mot bang gom cac phat bieu #1 .. #2
+\cs_new_protected:Npn \__exlite_tf_one:nn #1#2
+  {
+    \begin{tabular} [t] { | p { \l__exlite_tw_dim } | c | c | }
+      \hline
+      \textbf { \l__exlite_tf_head_tl } &
+      \textbf { \l__exlite_tf_yes_tl } &
+      \textbf { \l__exlite_tf_no_tl } \\
+      \int_step_function:nnnN {#1} { 1 } {#2} \__exlite_tf_row:n
+      \hline
+    \end{tabular}
+  }
+
+\cs_new_protected:Npn \__exlite_tf_table:n #1
+  {
+    \tl_set:Nn \l__exlite_tmpb_tl {#1}
+    \settowidth { \l__exlite_hw_dim } { \textbf { \l__exlite_tf_yes_tl } }
+    \dim_set:Nn \l__exlite_ln_dim { \linewidth - \l__exlite_ind_dim }
+    \par \noindent
+    \skip_horizontal:n { \l__exlite_ind_dim }
+    %% 't' tu chon: du rong cho 2 bang canh nhau thi dung 2t, khong thi 1t
+    \str_if_eq:VnT \l__exlite_tmpb_tl { t }
+      {
+        \dim_set:Nn \l__exlite_tw_dim
+          {
+            ( \l__exlite_ln_dim - \l__exlite_tfgap_dim ) / 2
+            - 2 \l__exlite_hw_dim - 6 \tabcolsep - 4 \arrayrulewidth
+          }
+        \bool_lazy_and:nnTF
+          { \int_compare_p:nNn { \l__exlite_n_int } > { 2 } }
+          {
+            \dim_compare_p:nNn
+              { \l__exlite_maxw_dim + \l__exlite_lw_dim + \l__exlite_gap_dim }
+              < { \l__exlite_tw_dim }
+          }
+          { \tl_set:Nn \l__exlite_tmpb_tl { 2t } }
+          { \tl_set:Nn \l__exlite_tmpb_tl { 1t } }
+      }
+    \str_if_eq:VnTF \l__exlite_tmpb_tl { 1t }
+      {
+        \dim_set:Nn \l__exlite_tw_dim
+          { \l__exlite_ln_dim - 2 \l__exlite_hw_dim - 6 \tabcolsep - 4 \arrayrulewidth }
+        \__exlite_tf_one:nn { 1 } { \l__exlite_n_int }
+      }
+      {
+        \dim_set:Nn \l__exlite_tw_dim
+          {
+            ( \l__exlite_ln_dim - \l__exlite_tfgap_dim ) / 2
+            - 2 \l__exlite_hw_dim - 6 \tabcolsep - 4 \arrayrulewidth
+          }
+        \int_set:Nn \l__exlite_i_int { \int_div_truncate:nn { \l__exlite_n_int + 1 } { 2 } }
+        \hbox_to_wd:nn { \l__exlite_ln_dim }
+          {
+            \__exlite_tf_one:nn { 1 } { \l__exlite_i_int }
+            \hfil
+            \__exlite_tf_one:nn { \l__exlite_i_int + 1 } { \l__exlite_n_int }
+          }
+      }
+    \par
+    \skip_vertical:n { 2pt }
+  }
+
+%% ---------------------------------------------------------------------
+%%  9c. Dong cham cho hoc sinh lam bai
+%%      \dotlineEX[so cot]{so dong}   (so dong tinh tren moi cot)
+%% ---------------------------------------------------------------------
+\cs_new_protected:Npn \__exlite_dotline_row:n #1
+  {
+    \par \noindent \strut
+    \int_step_inline:nn {#1}
+      {
+        \int_compare:nNnT { ##1 } > { 1 } { \skip_horizontal:n { \l__exlite_dotgap_dim } }
+        \hbox_to_wd:nn { \l__exlite_aw_dim } { \dotfill }
+      }
+    \par
+    \skip_vertical:n { \l__exlite_dotskip_dim }
+  }
+
+\cs_new_protected:Npn \__exlite_dotlines:nn #1#2
+  {
+    \par
+    \group_begin:
+      \color { \l__exlite_dotcolor_tl }
+      \dim_set:Nn \l__exlite_aw_dim
+        { ( \linewidth - \l__exlite_dotgap_dim * \int_eval:n { #1 - 1 } ) / #1 }
+      \int_step_inline:nn {#2} { \__exlite_dotline_row:n {#1} }
+    \group_end:
+  }
+
+\NewDocumentCommand \dotlineEX { O{1} m }
+  { \bool_if:NT \l__exlite_dots_show_bool { \__exlite_dotlines:nn {#1} {#2} } }
+
+%% ---------------------------------------------------------------------
+%% 10. Hinh canh van ban: \immini (hinh ben phai), \imminiL (ben trai)
+%%     \immini[ti le cot chu]{van ban}{hinh}
+%% ---------------------------------------------------------------------
+\NewDocumentCommand \immini  { O{} +m +m } { \__exlite_immini:nnnn { R } {#1} {#2} {#3} }
+\NewDocumentCommand \imminiL { O{} +m +m } { \__exlite_immini:nnnn { L } {#1} {#2} {#3} }
+
+\cs_new_protected:Npn \__exlite_immini:nnnn #1#2#3#4
+  {
+    %% a) neu day la noi dung dau cau thi keo nhan "Cau 1." vao cot chu
+    \bool_set_false:N \l__exlite_headtaken_bool
+    \mode_if_horizontal:T
+      {
+        \unskip
+        \box_set_to_last:N \l__exlite_tmpa_box
+        \bool_if:nTF
+          {
+            \dim_compare_p:nNn { \box_wd:N \l__exlite_tmpa_box } = { \l__exlite_hd_wd_dim } &&
+            \dim_compare_p:nNn { \box_ht:N \l__exlite_tmpa_box } = { \l__exlite_hd_ht_dim } &&
+            \dim_compare_p:nNn { \box_dp:N \l__exlite_tmpa_box } = { \l__exlite_hd_dp_dim }
+          }
+          { \bool_set_true:N \l__exlite_headtaken_bool }
+          { \box_use_drop:N \l__exlite_tmpa_box }
+      }
+    \bool_if:NF \l__exlite_headtaken_bool { \par \noindent }
+    %% b) chia cot
+    \tl_if_empty:nTF {#2}
+      {
+        \hbox_set:Nn \l__exlite_picm_box {#4}
+        \dim_compare:nNnTF { \box_wd:N \l__exlite_picm_box } > { 0.5 \linewidth }
+          { \__exlite_immini_ratio:nnnn {#1} { 0.55 } {#3} {#4} }
+          { \__exlite_immini_auto:nn {#1} {#3} }
+      }
+      { \__exlite_immini_ratio:nnnn {#1} {#2} {#3} {#4} }
+    \par
+  }
+
+%% van ban (kem nhan neu dang cho)
+\cs_new_protected:Npn \__exlite_immini_text:n #1
+  {
+    \hbox_set:Nn \l__exlite_text_box
+      {
+        \parbox [t] { \l__exlite_tw_dim }
+          {
+            \noindent
+            \bool_if:NT \l__exlite_headtaken_bool
+              { \box_use:N \l__exlite_head_box \ \ignorespaces }
+            #1
+          }
+      }
+  }
+
+%% rap rap: R = van ban | hinh ; L = hinh | van ban  (hinh canh dinh voi dinh van ban)
+\cs_new_protected:Npn \__exlite_immini_join:n #1
+  {
+    \str_if_eq:nnTF {#1} { R }
+      {
+        \hbox_to_wd:nn { \linewidth }
+          {
+            \box_use_drop:N \l__exlite_text_box
+            \skip_horizontal:n { \l__exlite_imgap_dim }
+            \box_use_drop:N \l__exlite_pic_box
+            \hfil
+          }
+      }
+      {
+        \hbox_to_wd:nn { \linewidth }
+          {
+            \box_use_drop:N \l__exlite_pic_box
+            \skip_horizontal:n { \l__exlite_imgap_dim }
+            \box_use_drop:N \l__exlite_text_box
+            \hfil
+          }
+      }
+  }
+
+%% hinh co chieu rong tu nhien (da do trong \l__exlite_picm_box)
+\cs_new_protected:Npn \__exlite_immini_auto:nn #1#2
+  {
+    \dim_set:Nn \l__exlite_tw_dim
+      { \linewidth - \box_wd:N \l__exlite_picm_box - \l__exlite_imgap_dim }
+    \vbox_set_top:Nn \l__exlite_pic_box
+      {
+        \skip_vertical:n { - \box_ht:N \strutbox }
+        \hbox:n { \box_use:N \l__exlite_picm_box }
+      }
+    \__exlite_immini_text:n {#2}
+    \__exlite_immini_join:n {#1}
+  }
+
+%% chia theo ti le cho truoc: cot chu = ti le x \linewidth
+\cs_new_protected:Npn \__exlite_immini_ratio:nnnn #1#2#3#4
+  {
+    \dim_set:Nn \l__exlite_tw_dim { #2 \linewidth }
+    \dim_set:Nn \l__exlite_pw_dim { \linewidth - \l__exlite_tw_dim - \l__exlite_imgap_dim }
+    \vbox_set_top:Nn \l__exlite_pic_box
+      {
+        \skip_vertical:n { - \box_ht:N \strutbox }
+        \hbox:n { \parbox [t] { \l__exlite_pw_dim } { \centering #4 } }
+      }
+    \__exlite_immini_text:n {#3}
+    \__exlite_immini_join:n {#1}
+  }
+
+%% ---------------------------------------------------------------------
+%% 11. Bang dap an: \inputansbox (co khung), \inputans (khong khung)
+%%     \inputansbox[khoa]{so cot}{nhom1,nhom2,...}
+%%     so cot: 1 so (ap dung chung) hoac "mc,tf,sa,es"
+%% ---------------------------------------------------------------------
+\cs_generate_variant:Nn \str_case:nnF { V }
+
+\cs_new_protected:Npn \__exlite_table:nnn #1#2#3
+  {
+    \par
+    \group_begin:
+      \tl_set:Nn \l__exlite_frame_tl {#1}
+      \clist_set:Nn \l__exlite_tcols_clist {#2}
+      \tl_clear:N \l__exlite_ctype_tl
+      \int_zero:N \l__exlite_ccount_int
+      \bool_set_false:N \l__exlite_rowopen_bool
+      \hbox_set:Nn \l__exlite_trow_box { }
+      \clist_map_inline:nn {#3} { \__exlite_table_group:n {##1} }
+      \__exlite_table_flush:
+    \group_end:
+    \par
+  }
+
+\cs_new_protected:Npn \__exlite_table_group:n #1
+  {
+    \seq_if_exist:cT { g__exlite_grp_ #1 _seq }
+      { \seq_map_inline:cn { g__exlite_grp_ #1 _seq } { \__exlite_table_entry:nnn ##1 } }
+  }
+
+\cs_new_protected:Npn \__exlite_table_setcols:n #1
+  {
+    \int_set:Nn \l__exlite_i_int
+      { \str_case:nnF {#1} { { mc } { 1 } { tf } { 2 } { sa } { 3 } { es } { 4 } } { 1 } }
+    \int_set:Nn \l__exlite_c_int
+      {
+        \clist_item:Nn \l__exlite_tcols_clist
+          { \int_min:nn { \l__exlite_i_int } { \clist_count:N \l__exlite_tcols_clist } }
+      }
+    \dim_set:Nn \l__exlite_cw_dim
+      { ( \linewidth - \l__exlite_tgap_dim * \int_eval:n { \l__exlite_c_int - 1 } ) / \l__exlite_c_int }
+  }
+
+\cs_new_protected:Npn \__exlite_table_entry:nnn #1#2#3
+  {
+    \str_if_eq:VnF \l__exlite_ctype_tl {#1}
+      {
+        \__exlite_table_flush:
+        \tl_set:Nn \l__exlite_ctype_tl {#1}
+        \__exlite_table_setcols:n {#1}
+      }
+    \hbox_set:Nn \l__exlite_trow_box
+      {
+        \box_use_drop:N \l__exlite_trow_box
+        \bool_if:NT \l__exlite_rowopen_bool { \skip_horizontal:n { \l__exlite_tgap_dim } }
+        \__exlite_table_cell:nnn {#1} {#2} {#3}
+      }
+    \bool_set_true:N \l__exlite_rowopen_bool
+    \int_incr:N \l__exlite_ccount_int
+    \int_compare:nNnT { \l__exlite_ccount_int } = { \l__exlite_c_int }
+      { \__exlite_table_flush: }
+  }
+
+\cs_new_protected:Npn \__exlite_table_flush:
+  {
+    \bool_if:NT \l__exlite_rowopen_bool
+      {
+        \par \noindent
+        \box_use_drop:N \l__exlite_trow_box
+        \par
+        \skip_vertical:n { 2pt }
+        \hbox_set:Nn \l__exlite_trow_box { }
+      }
+    \bool_set_false:N \l__exlite_rowopen_bool
+    \int_zero:N \l__exlite_ccount_int
+  }
+
+\cs_new_protected:Npn \__exlite_table_cell:nnn #1#2#3
+  {
+    \str_if_eq:VnTF \l__exlite_frame_tl { true }
+      {
+        \fbox
+          {
+            \parbox [c] { \dim_eval:n { \l__exlite_cw_dim - 2 \fboxsep - 2 \fboxrule } }
+              { \centering \__exlite_cell_content:nnn {#1} {#2} {#3} }
+          }
+      }
+      { \parbox [c] { \l__exlite_cw_dim } { \centering \__exlite_cell_content:nnn {#1} {#2} {#3} } }
+  }
+
+\cs_new_protected:Npn \__exlite_cell_parts:n #1
+  {
+    \int_compare:nNnTF { \tl_count:n {#1} } = { 1 }
+      { \__exlite_first:n {#1} }
+      {
+        \int_zero:N \l__exlite_i_int
+        \tl_map_inline:nn {#1}
+          {
+            \int_incr:N \l__exlite_i_int
+            \int_to_alph:n { \l__exlite_i_int } ) ~ ##1 ; ~
+          }
+      }
+  }
+
+\cs_new_protected:Npn \__exlite_cell_content:nnn #1#2#3
+  {
+    \l__exlite_ans_font_tl
+    \str_case:nn {#1}
+      {
+        { mc }
+          { { \l__exlite_ans_numfont_tl #2 . } ~ \__exlite_first:n {#3} }
+        { tf }
+          {
+            { \l__exlite_ans_numfont_tl \l__exlite_ans_label_tl \c_space_tl #2 . } ~
+            \int_zero:N \l__exlite_i_int
+            \tl_map_inline:nn {#3}
+              {
+                \int_incr:N \l__exlite_i_int
+                \__exlite_tf_num:n { \l__exlite_i_int } \l__exlite_tf_sep_tl \c_space_tl
+                \str_if_eq:nnTF {##1} { 1 }
+                  { \l__exlite_tf_true_tl } { \l__exlite_tf_false_tl } ~
+              }
+          }
+        { sa }
+          {
+            { \l__exlite_ans_numfont_tl \l__exlite_ans_label_tl \c_space_tl #2 . } ~
+            \__exlite_cell_parts:n {#3}
+          }
+        { es }
+          {
+            { \l__exlite_ans_numfont_tl \prop_item:Nn \g__exlite_label_prop { bt } ~ #2 . } ~
+            \__exlite_cell_parts:n {#3}
+          }
+      }
+  }
+
+\NewDocumentCommand \inputansbox { O{} m m }
+  { \group_begin: \keys_set:nn { exlite } {#1} \__exlite_table:nnn { true } {#2} {#3} \group_end: }
+\NewDocumentCommand \inputans { O{} m m }
+  { \group_begin: \keys_set:nn { exlite } {#1} \__exlite_table:nnn { false } {#2} {#3} \group_end: }
+
+%% ---------------------------------------------------------------------
+%% 12. Kieu dung san + gia tri mac dinh
+%% ---------------------------------------------------------------------
+\keys_set:nn { exlite }
+  {
+    mark/color = red ,
+    skip       = 6pt~plus~2pt~minus~2pt ,
+    head/font  = \bfseries ,
+    head/sep   = . ,
+    head/format = {#1} ,
+    head/source = {~(#1)} ,
+    mc/label      = {\textbf{#1.}} ,
+    mc/label-true = {\textbf{\textcolor{red}{#1.}}} ,
+    mc/columns = auto ,
+    mc/dot     = . ,
+    mc/valign  = baseline ,
+    mc/skip    = 1mm ,
+    mc/gap     = 0.35em ,
+    tf/numbering = a ,
+    tf/sep     = ) ,
+    tf/true    = Đ ,
+    tf/false   = S ,
+    tf/label      = {\textbf{#1\l__exlite_tf_sep_tl}} ,
+    tf/label-true = {\textbf{\textcolor{red}{#1\l__exlite_tf_sep_tl}}} ,
+    tf/columns = 1 ,
+    tf/kind    = {} ,
+    tf/table-head = Phát~biểu ,
+    tf/table-yes  = Đúng ,
+    tf/table-no   = Sai ,
+    tf/table-gap  = 4mm ,
+    dots/show  = true ,
+    dots/gap   = 4mm ,
+    dots/skip  = 1.5mm ,
+    dots/color = black ,
+    sol/dots   = 0 ,
+    sol/dots-cols = 1 ,
+    tf/dot     = {} ,
+    tf/valign  = baseline ,
+    sa/kind    = {} ,
+    sa/label   = KQ: ,
+    sa/width   = 4cm ,
+    sa/height  = 0.9cm ,
+    dapso/label = ĐS: ,
+    dapso/show  = auto ,
+    sol/label   = Lời~giải. ,
+    sol/font    = \bfseries\color{blue} ,
+    sol/choose  = Chọn~đáp~án ,
+    sol/answer  = Đáp~án: ,
+    sol/answerline = true ,
+    sol/choose-right = true ,
+    sol/indent     = 0.5cm ,
+    choice/indent  = 0pt ,
+    sol/sa-boxwidth  = 0.6cm ,
+    sol/sa-boxheight = 0.7cm ,
+    sol/tfsep   = {;~} ,
+    sol/tfend   = {.} ,
+    immini/gap  = 4mm ,
+    ans/label   = Câu ,
+    ans/font    = {} ,
+    ans/numfont = \bfseries\color{blue} ,
+    ans/gap     = 2mm ,
+  }
+
+%% O "KQ:" trong de: mac dinh AN. Bat bang \exsetup{sa/kq=true} (dong rieng, canh phai).
+%% Che do co loi giai (loigiai, solcolor): luon AN trong de, chi hien o dong "Dap an" cuoi loi giai.
+\bool_set_false:N \l__exlite_kq_show_bool
+
+%% Kieu "circle": nhan phuong an khoanh tron
+\NewDocumentCommand \exCircled { m }
+  {
+    \cs_if_exist:NTF \tikz
+      {
+        \tikz [ baseline = (exc.base) ]
+          \node [ draw , circle , inner~sep = 0.8pt , minimum~size = 1.05em ] (exc) { \bfseries #1 } ;
+      }
+      { \textcircled { \small\bfseries #1 } }
+  }
+
+\exdefinestyle { circle }
+  {
+    mc/label      = {\exCircled{#1}} ,
+    mc/label-true = {\textcolor{red}{\exCircled{#1}}} ,
+    mc/dot        = {} ,
+  }
+
+%% Kieu "graph": phuong an la do thi -> luoi 2x2, nhan canh dinh hinh
+\exdefinestyle { graph }
+  {
+    mc/columns = 2 ,
+    mc/valign  = top ,
+    mc/skip    = 4mm ,
+    mc/dot     = {} ,
+  }

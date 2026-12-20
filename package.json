@@ -1,0 +1,25 @@
+{
+  "name": "exam-matrix-builder",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Ngân hàng câu hỏi Toán (exlite) và tạo đề theo ma trận",
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix web install",
+    "extract": "node tools/extract-bank.mjs",
+    "extract:check": "node tools/extract-bank.mjs --check",
+    "import": "npm --prefix server run import",
+    "build": "npm --prefix web run build",
+    "start": "npm --prefix server start",
+    "dev:api": "npm --prefix server run dev",
+    "dev:web": "npm --prefix web run dev",
+    "compiler": "CACHE_DIR=./var/compile-cache node compiler/server.mjs",
+    "test": "npm --prefix server test",
+    "mau": "node tools/make-matrix-templates.mjs",
+    "static:setup": "npm --prefix static-site install",
+    "static:build": "npm --prefix static-site run build",
+    "static:dev": "npm --prefix static-site run dev"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
