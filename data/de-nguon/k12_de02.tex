@@ -1,0 +1,400 @@
+% Nguon: So GD&DT An Giang - Cum so 01 - De so 02 - De on tap cuoi hoc ki 1 khoi 12, mon Toan, nam hoc 2026-2027, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Số giao điểm của đồ thị hàm số $y=x^3-x^2$ và đồ thị hàm số $y=-x^2+5x$ là
+\choice
+{$2$}
+{\True $3$}
+{$1$}
+{$0$}
+\loigiai{
+Phương trình hoành độ giao điểm: $x^3-x^2=-x^2+5x \Leftrightarrow x^3-5x=0 \Leftrightarrow x=0$ hoặc $x=\pm\sqrt{5}$.\\
+Phương trình có $3$ nghiệm phân biệt nên hai đồ thị có $3$ giao điểm.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ có bảng xét dấu đạo hàm như sau
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.2,espcl=2.5]
+{$x$/0.8, $y'$/0.8}
+{$-\infty$, $-2$, $0$, $2$, $+\infty$}
+\tkzTabLine{,+,z,-,d,-,z,+,}
+\end{tikzpicture}
+\end{center}
+Mệnh đề nào dưới đây đúng?
+\choice
+{Hàm số đồng biến trên khoảng $(-2;0)$}
+{Hàm số đồng biến trên khoảng $(-\infty;0)$}
+{Hàm số nghịch biến trên khoảng $(-2;5)$}
+{\True Hàm số nghịch biến trên khoảng $(0;2)$}
+\loigiai{
+Trên khoảng $(0;2)$ ta có $y'<0$ nên hàm số nghịch biến trên $(0;2)$.\\
+Các phương án còn lại sai vì $y'<0$ trên $(-2;0)$ và $y'>0$ trên $(2;5)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai vectơ $\overrightarrow{AB}$ và $\overrightarrow{DC'}$ là:
+\choice
+{$60^\circ$}
+{$90^\circ$}
+{\True $45^\circ$}
+{$120^\circ$}
+\loigiai{
+Vì $\overrightarrow{AB}=\overrightarrow{DC}$ nên $\left(\overrightarrow{AB},\overrightarrow{DC'}\right)=\left(\overrightarrow{DC},\overrightarrow{DC'}\right)=\widehat{CDC'}$.\\
+$DC'$ là đường chéo của hình vuông $DCC'D'$ nên $\widehat{CDC'}=45^\circ$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ là hàm đa thức có đạo hàm $f'(x)=x\left(x^2-1\right)(x-2)^2$. Số điểm cực tiểu của đồ thị hàm số là
+\choice
+{$1$}
+{\True $2$}
+{$4$}
+{$3$}
+\loigiai{
+$f'(x)=0 \Leftrightarrow x\in\{-1;0;1;2\}$, trong đó $x=2$ là nghiệm kép.
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.2,espcl=1.8]
+{$x$/0.8, $f'(x)$/0.8}
+{$-\infty$, $-1$, $0$, $1$, $2$, $+\infty$}
+\tkzTabLine{,-,z,+,z,-,z,+,z,+,}
+\end{tikzpicture}
+\end{center}
+$f'(x)$ đổi dấu từ âm sang dương tại $x=-1$ và $x=1$ nên hàm số có $2$ điểm cực tiểu.
+}
+\end{ex}
+
+\begin{ex}
+Đường cong trong hình vẽ bên là của đồ thị hàm số nào trong các hàm số được cho bởi các phương án A, B, C, D dưới đây?
+\begin{center}
+\begin{tikzpicture}[scale=0.6,line join=round]
+\useasboundingbox (-3.2,-3.6) rectangle (4.8,4.6);
+\draw[->] (-3,0)--(4.5,0) node[below] {$x$};
+\draw[->] (0,-3.5)--(0,4.5) node[left] {$y$};
+\node[below right] at (0,0) {$O$};
+\draw (-3,1)--(4.4,1);
+\draw (1,-3.5)--(1,4.4);
+\node[above left] at (0,1) {$1$};
+\node[below right] at (1.1,0) {$1$};
+\draw[thick,smooth,samples=100,domain=-3:0.6] plot (\x,{(\x+1)/(\x-1)});
+\draw[thick,smooth,samples=100,domain=1.45:4.4] plot (\x,{(\x+1)/(\x-1)});
+\end{tikzpicture}
+\end{center}
+\choice
+{$y=\dfrac{2x-1}{x-1}$}
+{\True $y=\dfrac{x+1}{x-1}$}
+{$y=\dfrac{2x-2}{2x+1}$}
+{$y=\dfrac{-x+1}{x+1}$}
+\loigiai{
+Đồ thị có tiệm cận đứng $x=1$ và tiệm cận ngang $y=1$, nên loại C, D (tiệm cận đứng khác $x=1$) và loại A (tiệm cận ngang $y=2$).\\
+Hàm số $y=\dfrac{x+1}{x-1}$ có tiệm cận đứng $x=1$, tiệm cận ngang $y=1$ và cắt trục tung tại $(0;-1)$, khớp với hình vẽ.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ tọa độ $Oxyz$, cho hai điểm $A(1;2;3)$, $B(3;8;5)$. Tọa độ trung điểm $I$ của đoạn thẳng $AB$ là
+\choice
+{$I(2;6;2)$}
+{$I(4;10;8)$}
+{\True $I(2;5;4)$}
+{$I(1;3;1)$}
+\loigiai{
+$I\left(\dfrac{1+3}{2};\dfrac{2+8}{2};\dfrac{3+5}{2}\right)=(2;5;4)$.
+}
+\end{ex}
+
+\begin{ex}
+Hàm số $y=\dfrac{x^3}{3}-3x^2+5x-2$ nghịch biến trên khoảng nào?
+\choice
+{$(5;+\infty)$}
+{$(-\infty;1)$}
+{\True $(1;5)$}
+{$(2;6)$}
+\loigiai{
+$y'=x^2-6x+5$; $y'<0 \Leftrightarrow 1<x<5$.\\
+Vậy hàm số nghịch biến trên khoảng $(1;5)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)=\dfrac{x^2+x+2}{x-3}$ có đồ thị $(C)$ Mệnh đề nào dưới đây đúng?
+\choice
+{\True Đường thẳng $y=x+4$ là tiệm cận xiên của đồ thị $(C)$}
+{Đường thẳng $y=-x-2$ là tiệm cận xiên của đồ thị $(C)$}
+{Đường thẳng $y=2x-1$ là tiệm cận xiên của đồ thị $(C)$}
+{Đường thẳng $y=x-2$ là tiệm cận xiên của đồ thị $(C)$}
+\loigiai{
+$y=x+4+\dfrac{14}{x-3}$. Vì $\lim\limits_{x\to\pm\infty}\left[y-(x+4)\right]=\lim\limits_{x\to\pm\infty}\dfrac{14}{x-3}=0$ nên $y=x+4$ là tiệm cận xiên của $(C)$.
+}
+\end{ex}
+
+\begin{ex}
+Giá trị nhỏ nhất của hàm số $y=x-5+\dfrac{1}{x}$ trên khoảng $(0;+\infty)$ bằng bao nhiêu?
+\choice
+{\True $-3$}
+{$0$}
+{$-1$}
+{$-2$}
+\loigiai{
+$y'=1-\dfrac{1}{x^2}$; $y'=0 \Leftrightarrow x=1$ (vì $x>0$).\\
+$y'<0$ trên $(0;1)$, $y'>0$ trên $(1;+\infty)$ nên $\min\limits_{(0;+\infty)}y=y(1)=-3$.
+}
+\end{ex}
+
+\begin{ex}
+Mỗi ngày bác Hương đều đi bộ để rèn luyện sức khỏe. Quãng đường đi bộ mỗi ngày của bác Hương trong 20 ngày được thống kê lại ở bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Quãng đường & $[2{,}7;3{,}0)$ & $[3{,}0;3{,}3)$ & $[3{,}3;3{,}6)$ & $[3{,}6;3{,}9)$ & $[3{,}9;4{,}2)$ \\
+\hline
+Số ngày & $3$ & $6$ & $5$ & $4$ & $2$ \\
+\hline
+\end{tabular}
+\end{center}
+Tứ phân vị thứ nhất của mẫu số liệu ghép nhóm thuộc nhóm nào sau đây?
+\choice
+{$[3{,}3;3{,}6)$}
+{$[2{,}7;3{,}0)$}
+{$[3{,}6;3{,}9)$}
+{\True $[3{,}0;3{,}3)$}
+\loigiai{
+Cỡ mẫu $n=20$; tứ phân vị thứ nhất là $\dfrac{x_5+x_6}{2}$.\\
+Nhóm $[2{,}7;3{,}0)$ chứa $x_1,\ldots,x_3$; nhóm $[3{,}0;3{,}3)$ chứa $x_4,\ldots,x_9$.\\
+Vậy $Q_1$ thuộc nhóm $[3{,}0;3{,}3)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho $\vec{u}=-2\vec{i}-3\vec{j}+4\vec{k}$. Tọa độ của $\vec{u}$ là
+\choice
+{$\vec{u}=(2;3;-4)$}
+{$\vec{u}=(2;3;4)$}
+{$\vec{u}=(2;-3;4)$}
+{\True $\vec{u}=(-2;-3;4)$}
+\loigiai{
+$\vec{u}=a\vec{i}+b\vec{j}+c\vec{k} \Leftrightarrow \vec{u}=(a;b;c)$ nên $\vec{u}=(-2;-3;4)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $f(x)$ có bảng biến thiên như sau
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.2,espcl=3]
+{$x$/0.8, $y'$/0.8, $y$/2}
+{$-\infty$, $0$, $1$, $+\infty$}
+\tkzTabLine{,+,z,-,d,+,}
+\tkzTabVar{-/$0$, +/$2$, -D-/$-\infty$/$3$, +/$5$}
+\end{tikzpicture}
+\end{center}
+Tổng số tiệm cận ngang và tiệm cận đứng của đồ thị hàm số đã cho là
+\choice
+{\True $3$}
+{$4$}
+{$2$}
+{$1$}
+\loigiai{
+$\lim\limits_{x\to-\infty}f(x)=0$ và $\lim\limits_{x\to+\infty}f(x)=5$ nên đồ thị có hai tiệm cận ngang $y=0$, $y=5$.\\
+$\lim\limits_{x\to1^-}f(x)=-\infty$ nên đồ thị có tiệm cận đứng $x=1$.\\
+Vậy tổng số tiệm cận ngang và tiệm cận đứng là $3$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Cho hàm số $y=f(x)=-x^3-3x^2+25$.
+\choiceTF
+{Hàm số đồng biến trên khoảng $(0;+\infty)$}
+{\True Hàm số đã cho đạt cực đại tại $x=0$}
+{Hàm số đã cho đạt giá trị nhỏ nhất trên $[0;5]$ tại $x=0$}
+{\True Hàm số $y=f\left(x^2+x-1\right)$ có $3$ điểm cực trị}
+\loigiai{
+$f'(x)=-3x^2-6x=-3x(x+2)$; $f'(x)=0 \Leftrightarrow x=0$ hoặc $x=-2$.\\
+$f'(x)>0$ trên $(-2;0)$, $f'(x)<0$ trên $(-\infty;-2)$ và $(0;+\infty)$.\\
+a) Sai. Trên $(0;+\infty)$ có $f'(x)<0$ nên hàm số nghịch biến.\\
+b) Đúng. $f'(x)$ đổi dấu từ dương sang âm tại $x=0$ nên hàm số đạt cực đại tại $x=0$.\\
+c) Sai. Hàm số nghịch biến trên $[0;5]$ nên đạt giá trị nhỏ nhất tại $x=5$.\\
+d) Đúng. Đặt $g(x)=f\left(x^2+x-1\right)$, $g'(x)=(2x+1)f'\left(x^2+x-1\right)$.\\
+$g'(x)=0 \Leftrightarrow x=-\dfrac{1}{2}$ hoặc $x^2+x-1=0$ hoặc $x^2+x-1=-2$ (vô nghiệm).\\
+Ta được ba nghiệm đơn $x=-\dfrac{1}{2}$, $x=\dfrac{-1\pm\sqrt{5}}{2}$ nên $g'(x)$ đổi dấu ba lần, hàm số có $3$ điểm cực trị.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)=\dfrac{x^2-x+2}{x-2}$ có đồ thị $(C)$. Khi đó:
+\choiceTF
+{Đồ thị $(C)$ đi qua điểm $M(0;2)$}
+{Số giao điểm của đồ thị $(C)$ với trục hoành là 1}
+{\True Tiếp tuyến tại giao điểm của đồ thị $(C)$ với trục tung song song với trục hoành}
+{Đường thẳng $y=m$ cắt đồ thị $(C)$ tại hai điểm phân biệt khi $-1<m<7$}
+\loigiai{
+$f'(x)=\dfrac{x^2-4x}{(x-2)^2}$; $f'(x)=0 \Leftrightarrow x=0$ hoặc $x=4$; $f(0)=-1$, $f(4)=7$.\\
+a) Sai. $f(0)=\dfrac{2}{-2}=-1\neq 2$.\\
+b) Sai. $x^2-x+2=0$ có $\Delta=-7<0$ nên $(C)$ không cắt trục hoành.\\
+c) Đúng. Giao điểm với trục tung là $(0;-1)$, $f'(0)=0$ nên tiếp tuyến là $y=-1$, song song với trục hoành.\\
+d) Sai. Bảng biến thiên:
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.2,espcl=2.2]
+{$x$/0.8, $y'$/0.8, $y$/2}
+{$-\infty$, $0$, $2$, $4$, $+\infty$}
+\tkzTabLine{,+,z,-,d,-,z,+,}
+\tkzTabVar{-/$-\infty$, +/$-1$, -D+/$-\infty$/$+\infty$, -/$7$, +/$+\infty$}
+\end{tikzpicture}
+\end{center}
+Đường thẳng $y=m$ cắt $(C)$ tại hai điểm phân biệt khi $m<-1$ hoặc $m>7$; khi $-1<m<7$ thì không có giao điểm.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho các điểm $A(8;9;2)$, $B(3;5;1)$ và $C(11;10;4)$. Khi đó:
+\choiceTF
+{$\overrightarrow{MA}+2\overrightarrow{MB}=\vec{0}$ thì $M(a;b;c)$ sao cho $a+b+c=\dfrac{37}{4}$}
+{\True Độ dài trung tuyến AI của tam giác ABC bằng $\dfrac{\sqrt{14}}{2}$}
+{$\widehat{BAC}=30^\circ$}
+{\True Điểm $N$ thuộc mp$(Oxy)$ sao cho ba điểm $A$, $B$, $N$ thẳng hàng có tọa độ là $N(-2;1;0)$}
+\loigiai{
+a) Sai. $\overrightarrow{MA}+2\overrightarrow{MB}=\vec{0} \Leftrightarrow M=\dfrac{A+2B}{3}$, tức $M\left(\dfrac{14}{3};\dfrac{19}{3};\dfrac{4}{3}\right)$, nên $a+b+c=\dfrac{37}{3}$.\\
+b) Đúng. $I$ là trung điểm $BC$: $I\left(7;\dfrac{15}{2};\dfrac{5}{2}\right)$, $\overrightarrow{AI}=\left(-1;-\dfrac{3}{2};\dfrac{1}{2}\right)$, $AI=\sqrt{1+\dfrac{9}{4}+\dfrac{1}{4}}=\dfrac{\sqrt{14}}{2}$.\\
+c) Sai. $\overrightarrow{AB}=(-5;-4;-1)$, $\overrightarrow{AC}=(3;1;2)$, $\cos\widehat{BAC}=\dfrac{-21}{\sqrt{42}\cdot\sqrt{14}}=-\dfrac{\sqrt{3}}{2}$ nên $\widehat{BAC}=150^\circ$.\\
+d) Đúng. Đường thẳng $AB$: $x=8-5t$, $y=9-4t$, $z=2-t$. $N\in(Oxy)$ nên $z=0 \Leftrightarrow t=2$, suy ra $N(-2;1;0)$.
+}
+\end{ex}
+
+\begin{ex}
+Kết quả khảo sát năng suất lúa của một số thửa ruộng được cho mẫu số liệu như sau
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+Năng suất (tấn/ha) & $[5{,}5;5{,}7)$ & $[5{,}7;5{,}9)$ & $[5{,}9;6{,}1)$ & $[6{,}1;6{,}3)$ & $[6{,}3;6{,}5)$ & $[6{,}5;6{,}7)$ \\
+\hline
+Số thửa ruộng & $3$ & $4$ & $6$ & $5$ & $5$ & $2$ \\
+\hline
+\end{tabular}
+\end{center}
+\choiceTF
+{Khoảng biến thiên của mẫu số liệu là $1{,}3$}
+{Phương sai của mẫu số liệu ghép nhóm trên là $0{,}07$}
+{\True Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên là $\dfrac{187}{400}$}
+{\True Có $25$ thửa ruộng đã được khảo sát}
+\loigiai{
+Cỡ mẫu $n=3+4+6+5+5+2=25$.\\
+a) Sai. Khoảng biến thiên $R=6{,}7-5{,}5=1{,}2$.\\
+b) Sai. Giá trị đại diện: $5{,}6$; $5{,}8$; $6{,}0$; $6{,}2$; $6{,}4$; $6{,}6$.\\
+$\overline{x}=\dfrac{761}{125}=6{,}088$; $s^2=\dfrac{1}{25}\sum n_i x_i^2-\overline{x}^2=\dfrac{1354}{15625}\approx 0{,}087\neq 0{,}07$.\\
+c) Đúng. $\dfrac{n}{4}=6{,}25$, $Q_1$ thuộc nhóm $[5{,}7;5{,}9)$: $Q_1=5{,}7+\dfrac{6{,}25-3}{4}\cdot 0{,}2=\dfrac{469}{80}$.\\
+$\dfrac{3n}{4}=18{,}75$, $Q_3$ thuộc nhóm $[6{,}3;6{,}5)$: $Q_3=6{,}3+\dfrac{18{,}75-18}{5}\cdot 0{,}2=\dfrac{633}{100}$.\\
+$\Delta_Q=Q_3-Q_1=\dfrac{633}{100}-\dfrac{469}{80}=\dfrac{187}{400}$.\\
+d) Đúng. $n=25$.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Một chất điểm chuyển động với quãng đường $s(t)$ cho bởi công thức $s(t)=6t^2-t^3$, $t$ (giây) là thời gian. Hỏi trong khoảng thời gian từ $0$ đến $4$ giây, vận tốc tức thời của chất điểm đạt giá trị lớn nhất tại thời điểm $t=a$ (giây) thì $a=?$
+\shortans{2}
+\loigiai{
+$v(t)=s'(t)=12t-3t^2$, $v'(t)=12-6t=0 \Leftrightarrow t=2$.\\
+$v(0)=0$, $v(2)=12$, $v(4)=0$ nên vận tốc lớn nhất tại $t=2$. Vậy $a=2$.
+}
+\end{ex}
+
+\begin{ex}
+Biểu đồ dưới đây thống kê thời gian tập thể dục buổi sáng mỗi ngày trong tháng 9/2022 của bác Bình và bác An.
+\begin{center}
+\begin{tikzpicture}[xscale=0.55,yscale=0.14,font=\scriptsize]
+\useasboundingbox (-2,-3.5) rectangle (17,34);
+\foreach \y in {5,10,...,30} {
+  \draw[dotted,gray] (0,\y)--(11.5,\y);
+  \node[left] at (0,\y) {$\y$};
+}
+\draw[->] (0,0)--(12.5,0) node[below right] {\textbf{phút}};
+\draw[->] (0,0)--(0,33) node[above] {\textbf{Số ngày}};
+\foreach \i/\b/\a/\lab in {0/5/0/{[15;20)},1/12/25/{[20;25)},2/8/5/{[25;30)},3/3/0/{[30;35)},4/2/0/{[35;40)}} {
+  \pgfmathsetmacro{\xo}{1+2*\i}
+  \fill[blue,draw=black] (\xo,0) rectangle (\xo+1,\b);
+  \node[above] at (\xo+0.5,\b) {$\b$};
+  \ifnum\a>0 \fill[orange,draw=black] (\xo+1,0) rectangle (\xo+2,\a); \fi
+  \node[above] at (\xo+1.5,\a) {$\a$};
+  \node[below] at (\xo+1,0) {$\lab$};
+}
+\fill[blue] (13,25) rectangle (13.6,26.5); \node[right] at (13.6,25.7) {Bác Bình};
+\fill[orange] (13,20) rectangle (13.6,21.5); \node[right] at (13.6,20.7) {Bác An};
+\end{tikzpicture}
+\end{center}
+Khoảng tứ phân vị thời gian tập thể dục buổi sáng mỗi ngày trong tháng 9/2022 của bác Bình là $\dfrac{a}{b}$ (với $a,b$ là số nguyên dương và $\dfrac{a}{b}$ là phân số tối giản). Tính $a+b$.
+\shortans{403}
+\loigiai{
+Mẫu số liệu của bác Bình: $n=5+12+8+3+2=30$.\\
+$\dfrac{n}{4}=7{,}5$, $Q_1$ thuộc nhóm $[20;25)$: $Q_1=20+\dfrac{7{,}5-5}{12}\cdot 5=\dfrac{505}{24}$.\\
+$\dfrac{3n}{4}=22{,}5$, $Q_3$ thuộc nhóm $[25;30)$: $Q_3=25+\dfrac{22{,}5-17}{8}\cdot 5=\dfrac{455}{16}$.\\
+$\Delta_Q=\dfrac{455}{16}-\dfrac{505}{24}=\dfrac{355}{48}$, suy ra $a=355$, $b=48$, $a+b=403$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ tọa độ $Oxyz$, cho ba điểm $A(1;2;-1)$, $B(2;-1;3)$, $C(-2;3;3)$. Điểm $M(a;b;c)$ là đỉnh thứ tư của hình bình hành $ABCM$. Giá trị của biểu thức $P=\sqrt{a^2+b^2+c^2}$ bằng bao nhiêu? (kết quả làm tròn đến hàng phần trăm)
+\shortans{6,78}
+\loigiai{
+$ABCM$ là hình bình hành $\Leftrightarrow \overrightarrow{AM}=\overrightarrow{BC} \Leftrightarrow M=A+C-B=(-3;6;-1)$.\\
+$P=\sqrt{9+36+1}=\sqrt{46}\approx 6{,}78$.
+}
+\end{ex}
+
+\begin{ex}
+Một căn phòng dạng hình hộp chữ nhật $ABCD.A'B'C'D'$ với chiều rộng $AB=4$, chiều dài $AD=8$, chiều cao $AA'=10$ được gắn vào hệ trục tọa độ $Oxyz$ có đỉnh $A$ trùng với gốc $O$ và các đỉnh $B$, $D$, $A'$ lần lượt thuộc các tia $Ox$, $Oy$, $Oz$. Người ta muốn treo một bóng đèn ở tâm hình hộp có tọa độ là $(a;b;c)$. Tính $3a+b+c$
+\shortans{15}
+\loigiai{
+$A(0;0;0)$, $C'(4;8;10)$. Tâm hình hộp là trung điểm của $AC'$: $(2;4;5)$.\\
+Vậy $3a+b+c=6+4+5=15$.
+}
+\end{ex}
+
+\begin{ex}
+Hai nhà máy sản xuất đặt tại các vị trí $A$ và $B$ cách nhau $4$ km. Một nhà máy cung cấp nước được đặt ở vị trí $C$ nằm trên đường trung trực của đoạn thẳng $AB$, cách trung điểm $M$ của đoạn thẳng $AB$ một khoảng $4$ km. Người ta muốn làm một đường ống dẫn nước từ nhà máy nước $C$ đến một vị trí $I$ nằm trên đoạn thẳng $MC$ sau đó chia ra hai nhánh dẫn tới hai nhà máy $A$ và $B$ (hình vẽ). Để tổng độ dài đường ống dẫn nước phải thi công ngắn nhất thì phải đặt $I$ ở vị trí nào. Anh Hùng là kỹ sư thiết kế của nhà máy nước tìm được độ dài đoạn $IC$ thỏa yêu cầu nhà máy đề ra là $IC=4-\dfrac{a\sqrt{3}}{b}$ (km) với $a,b$ là số nguyên dương và $\dfrac{a}{b}$ là phân số tối giản thì $a+b=?$
+\begin{center}
+\begin{tikzpicture}[scale=0.8,line join=round]
+\useasboundingbox (-2.8,-0.9) rectangle (2.8,4.4);
+\coordinate (A) at (-2,0); \coordinate (B) at (2,0);
+\coordinate (M) at (0,0); \coordinate (C) at (0,4); \coordinate (I) at (0,1.155);
+\draw[dashed] (A)--(B);
+\draw[dashdotted] (M)--(I);
+\draw (I)--(C) (A)--(I)--(B);
+\draw[dashed] (A) to[bend right=20] node[below] {$4$ km} (B);
+\draw[dashed] (C) to[bend right=20] node[left] {$4$ km} (M);
+\foreach \p in {A,B,C,I} \fill (\p) circle (1.5pt);
+\node[left] at (A) {$A$}; \node[right] at (B) {$B$};
+\node[above] at (C) {$C$}; \node[right] at (I) {$I$};
+\node[below] at (M) {$M$};
+\end{tikzpicture}
+\end{center}
+\shortans{5}
+\loigiai{
+$MA=MB=2$, $MC=4$. Đặt $IM=x$ $(0\le x\le 4)$.\\
+Tổng độ dài ống: $L(x)=2\sqrt{x^2+4}+4-x$; $L'(x)=\dfrac{2x}{\sqrt{x^2+4}}-1=0 \Leftrightarrow 2x=\sqrt{x^2+4} \Leftrightarrow x=\dfrac{2\sqrt{3}}{3}$.\\
+$L'(x)$ đổi dấu từ âm sang dương tại $x=\dfrac{2\sqrt{3}}{3}$ nên $L$ nhỏ nhất tại đó.\\
+$IC=4-\dfrac{2\sqrt{3}}{3}$, suy ra $a=2$, $b=3$, $a+b=5$.
+}
+\end{ex}
+
+\begin{ex}
+Hai chiếc khinh khí cầu A và B bay lên từ cùng một vị trí O trên mặt đất. Sau một khoảng thời gian, khinh khí cầu A nằm cách điểm xuất phát $2{,}5$ km về phía Nam và $2$ km về phía Đông, đồng thời cách mặt đất $0{,}8$ km; khinh khí cầu B nằm cách điểm xuất phát $1{,}5$ km về phía Bắc và $3$ km về phía Tây, đồng thời cách mặt đất $0{,}6$ km. Người ta cần tìm một vị trí $M$ trên mặt đất để tiếp nhiên liệu cho hai khinh khí cầu sao cho tổng khoảng cách từ vị trí đó đến hai khinh khí cầu là nhỏ nhất. Chọn hệ trục tọa độ có O làm gốc, tia $Ox$ về hướng nam, tia $Oy$ về hướng đông, tia $Oz$ hướng lên trời (xem như mặt đất là mặt phẳng, đơn vị trên mỗi trục tính bằng km). Điểm $M(a;b;0)$ thì $a+b=?$ (Làm tròn kết quả đến hàng phần chục).
+\shortans{-0,6}
+\loigiai{
+$A(2{,}5;2;0{,}8)$, $B(-1{,}5;-3;0{,}6)$ nằm cùng phía với mặt phẳng $(Oxy)$.\\
+Gọi $B'(-1{,}5;-3;-0{,}6)$ là điểm đối xứng của $B$ qua $(Oxy)$. Khi đó $MA+MB=MA+MB'\ge AB'$, dấu bằng khi $M=AB'\cap(Oxy)$.\\
+$\overrightarrow{AB'}=(-4;-5;-1{,}4)$, $M=A+t\overrightarrow{AB'}$ với $0{,}8-1{,}4t=0 \Leftrightarrow t=\dfrac{4}{7}$.\\
+$M\left(\dfrac{3}{14};-\dfrac{6}{7};0\right)$, $a+b=-\dfrac{9}{14}\approx -0{,}6$.
+}
+\end{ex}

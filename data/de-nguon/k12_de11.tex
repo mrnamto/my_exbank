@@ -1,0 +1,426 @@
+% Nguon: So GD&DT An Giang - Cum so 08 - De so 01 - De tham khao kiem tra cuoi hoc ki I, mon Toan lop 12, nam hoc 2026-2027, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ có bảng xét dấu của đạo hàm như sau:
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.5,espcl=2.5]
+{$x$/0.8, $f'(x)$/0.8}
+{$-\infty$, $-2$, $1$, $+\infty$}
+\tkzTabLine{,-,z,+,z,-,}
+\end{tikzpicture}
+\end{center}
+Hàm số đã cho đồng biến trên khoảng nào dưới đây?
+\choice
+{$(-\infty;-2)$}
+{$(1;+\infty)$}
+{\True $(-2;1)$}
+{$(-\infty;1)$}
+\loigiai{
+Từ bảng xét dấu, $f'(x)>0$ với mọi $x\in(-2;1)$ nên hàm số đồng biến trên khoảng $(-2;1)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ liên tục trên đoạn $[-1;2]$ và có đồ như hình vẽ. Giá trị lớn nhất của hàm số đã cho trên đoạn $[-1;2]$ bằng
+\begin{center}
+\begin{tikzpicture}[xscale=0.95,yscale=0.7,line join=round,font=\footnotesize]
+\useasboundingbox (-2.3,-2.8) rectangle (4.2,3.8);
+\draw[->] (-2.2,0)--(4,0) node[below] {$x$};
+\draw[->] (0,-2.7)--(0,3.7) node[right] {$y$};
+\node[above left] at (0,0) {$O$};
+\draw[dashed] (-1,0)--(-1,1)--(0,1);
+\draw[dashed] (0,3)--(1,3)--(1,0);
+\draw[dashed] (2,0.2)--(2,-2)--(0,-2);
+\node[below] at (-1,0) {$-1$};
+\node[below] at (1,0) {$1$};
+\node[below right] at (2,0) {$2$};
+\node[left] at (0,3) {$3$};
+\node[right] at (0,1) {$1$};
+\draw (-0.06,-1)--(0.06,-1);
+\node[below left] at (0,-1) {$-1$};
+\node[left] at (0,-2) {$-2$};
+\draw[thick,smooth,samples=60,domain=-1:1] plot (\x,{2.8*(\x)^2+\x-0.8});
+\draw[thick] (1,3)--(2,-2);
+\fill (-1,1) circle (1.5pt) (1,3) circle (1.5pt) (2,-2) circle (1.5pt) (0,0) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+\choice
+{\True $3$}
+{$1$}
+{$-2$}
+{$2$}
+\loigiai{
+Trên đoạn $[-1;2]$, điểm cao nhất của đồ thị là $(1;3)$ nên $\max\limits_{[-1;2]} f(x)=f(1)=3$.
+}
+\end{ex}
+
+\begin{ex}
+Giá trị lớn nhất của hàm số $y=x^3-3x^2+10$ trên đoạn $[0;3]$ bằng
+\choice
+{\True $10$}
+{$6$}
+{$8$}
+{$12$}
+\loigiai{
+$y'=3x^2-6x$; $y'=0\Leftrightarrow x=0$ hoặc $x=2$ (đều thuộc $[0;3]$).\\
+$y(0)=10$, $y(2)=6$, $y(3)=10$. Vậy $\max\limits_{[0;3]} y=10$.
+}
+\end{ex}
+
+\begin{ex}
+Hình vẽ dưới đây là đồ thị của hàm số $y=\dfrac{ax+b}{cx+d}$ $(ad-bc\ne 0)$.
+\begin{center}
+\begin{tikzpicture}[scale=0.55,line join=round,font=\scriptsize]
+\useasboundingbox (-3.4,-2.4) rectangle (4.8,4.9);
+\draw[->] (-3.2,0)--(4.6,0) node[below] {$x$};
+\draw[->] (0,-2.3)--(0,4.8) node[right] {$y$};
+\foreach \i in {-2,-1,2,3,4} \draw (\i,0.08)--(\i,-0.08);
+\foreach \j in {-2,-1,1,3,4} \draw (0.08,\j)--(-0.08,\j);
+\node[below left] at (0,0) {$O$};
+\node[below right] at (1,0) {$1$};
+\node[above left] at (0,2) {$2$};
+\draw[blue!70!black] (-3.2,2)--(4.6,2);
+\draw[blue!70!black] (1,-2.3)--(1,4.8);
+\draw[thick,violet,smooth,samples=80,domain=-3.2:0.47] plot (\x,{2*\x/(\x-1)});
+\draw[thick,violet,smooth,samples=80,domain=1.72:4.3] plot (\x,{2*\x/(\x-1)});
+\end{tikzpicture}
+\end{center}
+Đường tiệm cận đứng của đồ thị hàm số đã cho có phương trình là
+\choice
+{\True $x=1$}
+{$y=2$}
+{$x=2$}
+{$y=1$}
+\loigiai{
+Từ đồ thị, khi $x\to 1^{+}$ thì $y\to+\infty$, khi $x\to 1^{-}$ thì $y\to-\infty$ nên đường tiệm cận đứng là $x=1$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ liên tục trên $\mathbb{R}$ và có đồ thị như hình vẽ.
+\begin{center}
+\begin{tikzpicture}[xscale=0.7,yscale=0.5,line join=round,font=\scriptsize]
+\useasboundingbox (-1.9,-5) rectangle (4.2,2.4);
+\draw[->] (-1.8,0)--(3.9,0) node[below] {$x$};
+\draw[->] (0,-5)--(0,2.3) node[right] {$y$};
+\foreach \i in {1,2,3} {\draw (\i,0.1)--(\i,-0.1); \node[above] at (\i,0.1) {$\i$};}
+\node[above left] at (-1,0) {$-1$};
+\foreach \j in {-1,-2,-3,-4,1} {\draw (0.07,\j)--(-0.07,\j); \node[left] at (-0.05,\j) {$\j$};}
+\node[above left] at (-0.05,0) {$O$};
+\draw[thick,green!50!black,smooth,samples=100,domain=-1.25:3.05] plot (\x,{-(\x)^3+3*(\x)^2-4});
+\end{tikzpicture}
+\end{center}
+Đồ thị trên là đồ thị của hàm số nào dưới đây?
+\choice
+{$y=x^3-3x^2-4$}
+{$y=-x^3+3x^2+4$}
+{$y=x^3-3x-4$}
+{\True $y=-x^3+3x^2-4$}
+\loigiai{
+Khi $x\to+\infty$ thì $y\to-\infty$ nên hệ số của $x^3$ âm, loại A, C.\\
+Đồ thị đi qua điểm $(0;-4)$ nên loại B.\\
+Thử lại: $y=-x^3+3x^2-4$ có $y'=-3x^2+6x=0\Leftrightarrow x=0$ hoặc $x=2$; $y(0)=-4$, $y(2)=0$, $y(-1)=0$, khớp với đồ thị.
+}
+\end{ex}
+
+\begin{ex}
+Kết quả thu thập điểm số môn Toán của $25$ học sinh khi tham gia kì thi học sinh giỏi Toán 12 (thang điểm $20$) cho ta bảng tần số ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|}\hline
+\textbf{Nhóm điểm} & $[12;14)$ & $[14;16)$ & $[16;18)$ & $[18;20)$ \\\hline
+\textbf{Số học sinh} & $8$ & $12$ & $3$ & $2$ \\\hline
+\end{tabular}
+\end{center}
+Khoảng biến thiên của mẫu số liệu ghép nhóm trên là
+\choice
+{\True $8$}
+{$10$}
+{$12$}
+{$20$}
+\loigiai{
+Khoảng biến thiên của mẫu số liệu ghép nhóm là $R=20-12=8$.
+}
+\end{ex}
+
+\begin{ex}
+Khảo sát thời gian chơi thể thao trong một ngày của $42$ học sinh được cho trong bảng sau (đơn vị: phút):
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}\hline
+\textbf{Thời gian (phút)} & $[0;20)$ & $[20;40)$ & $[40;60)$ & $[60;80)$ & $[80;100)$ \\\hline
+\textbf{Số học sinh} & $5$ & $9$ & $12$ & $10$ & $6$ \\\hline
+\end{tabular}
+\end{center}
+Phương sai của mẫu số liệu ghép nhóm trên (làm tròn kết quả đến hàng đơn vị) là
+\choice
+{\True $598$}
+{$24$}
+{$597$}
+{$600$}
+\loigiai{
+Giá trị đại diện các nhóm: $10;\ 30;\ 50;\ 70;\ 90$.\\
+Số trung bình: $\overline{x}=\dfrac{5\cdot 10+9\cdot 30+12\cdot 50+10\cdot 70+6\cdot 90}{42}=\dfrac{2160}{42}=\dfrac{360}{7}$.\\
+Phương sai: $s^2=\dfrac{5\cdot 10^2+9\cdot 30^2+12\cdot 50^2+10\cdot 70^2+6\cdot 90^2}{42}-\left(\dfrac{360}{7}\right)^2=\dfrac{136200}{42}-\dfrac{129600}{49}\approx 597{,}96\approx 598$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ (tham khảo hình vẽ). Khi đó, vectơ bằng vectơ $\overrightarrow{AB}$ là vectơ nào dưới đây?
+\begin{center}
+\begin{tikzpicture}[scale=0.8,line join=round,font=\footnotesize]
+\useasboundingbox (-0.5,-0.4) rectangle (4.7,3.4);
+\coordinate (A) at (0,0);
+\coordinate (B) at (3,0);
+\coordinate (B') at (3,2.1);
+\coordinate (A') at (0,2.1);
+\coordinate (D) at (1,1);
+\coordinate (C) at (4,1);
+\coordinate (D') at (1,3.1);
+\coordinate (C') at (4,3.1);
+\draw[thick] (A)--(B)--(B')--(A')--cycle;
+\draw[thick] (B)--(C)--(C')--(B');
+\draw[thick] (A')--(D')--(C');
+\draw[dashed] (A)--(D)--(C) (D)--(D');
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[above left] at (D) {$D$};
+\node[left] at (A') {$A'$};
+\node[above right] at (B') {$B'$};
+\node[above right] at (C') {$C'$};
+\node[above left] at (D') {$D'$};
+\end{tikzpicture}
+\end{center}
+\choice
+{\True $\overrightarrow{D'C'}$}
+{$\overrightarrow{CD}$}
+{$\overrightarrow{C'D'}$}
+{$\overrightarrow{BA}$}
+\loigiai{
+Tứ giác $ABC'D'$ là hình bình hành (vì $AB\parallel D'C'$ và $AB=D'C'$), hai vectơ $\overrightarrow{AB}$ và $\overrightarrow{D'C'}$ cùng hướng và cùng độ dài nên $\overrightarrow{AB}=\overrightarrow{D'C'}$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ trục tọa độ $Oxyz$, cho $\overrightarrow{u}=2\overrightarrow{i}-3\overrightarrow{j}+5\overrightarrow{k}$. Tọa độ của vectơ $\overrightarrow{u}$ là
+\choice
+{\True $(2;-3;5)$}
+{$(-2;3;-5)$}
+{$(2;3;5)$}
+{$(2;-3;0)$}
+\loigiai{
+$\overrightarrow{u}=2\overrightarrow{i}-3\overrightarrow{j}+5\overrightarrow{k}\Rightarrow\overrightarrow{u}=(2;-3;5)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ tọa độ $Oxyz$, cho tam giác $ABC$ với $A(1;2;-1)$, $B(2;-1;3)$, $C(-3;5;1)$. Tọa độ trọng tâm $G$ của tam giác $ABC$ là
+\choice
+{\True $(0;2;1)$}
+{$(0;6;3)$}
+{$(0;-2;1)$}
+{$(1;2;1)$}
+\loigiai{
+$G\left(\dfrac{1+2-3}{3};\dfrac{2-1+5}{3};\dfrac{-1+3+1}{3}\right)=(0;2;1)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ trục tọa độ $Oxyz$, cho hai vectơ $\overrightarrow{u}=(1;-2;3)$ và $\overrightarrow{v}=(3;1;-2)$. Vectơ $2\overrightarrow{u}-\overrightarrow{v}$ có tọa độ là
+\choice
+{$(-1;-5;4)$}
+{$(5;-3;4)$}
+{$(-1;-3;8)$}
+{\True $(-1;-5;8)$}
+\loigiai{
+$2\overrightarrow{u}=(2;-4;6)$ nên $2\overrightarrow{u}-\overrightarrow{v}=(2-3;-4-1;6+2)=(-1;-5;8)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ trục tọa độ $Oxyz$, cho $\overrightarrow{a}=(1;2;-2)$ và $\overrightarrow{b}=(2;-1;2)$. Côsin của góc giữa hai vectơ $\overrightarrow{a}$ và $\overrightarrow{b}$ bằng
+\choice
+{$\dfrac{4}{9}$}
+{$-\dfrac{2}{9}$}
+{$\dfrac{2}{9}$}
+{\True $-\dfrac{4}{9}$}
+\loigiai{
+$\overrightarrow{a}\cdot\overrightarrow{b}=2-2-4=-4$, $|\overrightarrow{a}|=|\overrightarrow{b}|=3$.\\
+$\cos\left(\overrightarrow{a},\overrightarrow{b}\right)=\dfrac{-4}{3\cdot 3}=-\dfrac{4}{9}$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Cho hàm số $y=f(x)=\dfrac{x^2-2x+2}{x-1}$.
+\choiceTF
+{\True Tập xác định của hàm số là $D=\mathbb{R}\setminus\{1\}$}
+{Hàm số nghịch biến trên khoảng $(0;2)$}
+{\True Giá trị nhỏ nhất của hàm số trên đoạn $[2;4]$ bằng $2$}
+{Đường thẳng đi qua hai điểm cực trị của đồ thị hàm số cắt trục hoành $Ox$ tại điểm $M(2;0)$}
+\loigiai{
+a) \textbf{Đúng}. Hàm số xác định khi $x\ne 1$ nên $D=\mathbb{R}\setminus\{1\}$.\\
+b) \textbf{Sai}. $f'(x)=\dfrac{x^2-2x}{(x-1)^2}$; $f'(x)=0\Leftrightarrow x=0$ hoặc $x=2$. Hàm số nghịch biến trên từng khoảng $(0;1)$ và $(1;2)$, nhưng không xác định tại $x=1\in(0;2)$ nên không nghịch biến trên khoảng $(0;2)$.\\
+c) \textbf{Đúng}. Trên $[2;4]$ có $f'(x)\ge 0$ nên hàm số đồng biến, $\min\limits_{[2;4]}f(x)=f(2)=2$.\\
+d) \textbf{Sai}. Hai điểm cực trị là $(0;-2)$ và $(2;2)$, đường thẳng qua hai điểm này là $y=2x-2$, cắt trục $Ox$ tại $(1;0)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho tứ diện đều $ABCD$ có cạnh bằng $a$, gọi $M$ là trung điểm của $BC$, $N$ là trung điểm của $AD$. Gọi $\alpha$ là góc tạo bởi hai đường thẳng $AB$ và $CD$.
+\choiceTF
+{\True $\overrightarrow{AB}-\overrightarrow{AC}=\overrightarrow{CB}$}
+{\True $\overrightarrow{AB}+\overrightarrow{AC}=2\overrightarrow{AM}$}
+{$\alpha=60^\circ$}
+{$\overrightarrow{AM}\cdot\overrightarrow{BN}=-\dfrac{a^2}{4}$}
+\loigiai{
+a) \textbf{Đúng}. $\overrightarrow{AB}-\overrightarrow{AC}=\overrightarrow{CA}+\overrightarrow{AB}=\overrightarrow{CB}$.\\
+b) \textbf{Đúng}. $M$ là trung điểm của $BC$ nên $\overrightarrow{AB}+\overrightarrow{AC}=2\overrightarrow{AM}$.\\
+c) \textbf{Sai}. $\overrightarrow{AB}\cdot\overrightarrow{CD}=\overrightarrow{AB}\cdot\left(\overrightarrow{AD}-\overrightarrow{AC}\right)=\dfrac{a^2}{2}-\dfrac{a^2}{2}=0$ nên $AB\perp CD$, $\alpha=90^\circ$.\\
+d) \textbf{Sai}. Đặt $\overrightarrow{AB}=\overrightarrow{b}$, $\overrightarrow{AC}=\overrightarrow{c}$, $\overrightarrow{AD}=\overrightarrow{d}$; tích vô hướng của hai vectơ khác nhau bất kì bằng $\dfrac{a^2}{2}$.\\
+$\overrightarrow{AM}=\dfrac{1}{2}\left(\overrightarrow{b}+\overrightarrow{c}\right)$, $\overrightarrow{BN}=\dfrac{1}{2}\overrightarrow{d}-\overrightarrow{b}$.\\
+$\overrightarrow{AM}\cdot\overrightarrow{BN}=\dfrac{1}{2}\left(\dfrac{a^2}{4}-a^2+\dfrac{a^2}{4}-\dfrac{a^2}{2}\right)=-\dfrac{a^2}{2}$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ tọa độ $Oxyz$, cho ba điểm $A(1;2;-1)$, $B(2;1;0)$, $C(0;3;2)$.
+\choiceTF
+{\True $\overrightarrow{AB}=(1;-1;1)$}
+{\True Điểm $D$ sao cho tứ giác $ABCD$ là hình bình hành thì $D(-1;4;1)$}
+{Điểm $M(x;y;z)$ thỏa mãn $\overrightarrow{MA}+2\overrightarrow{MB}-\overrightarrow{MC}=\overrightarrow{0}$ có tổng $x+y+z=2$}
+{\True Gọi $N$ là điểm thuộc mặt phẳng tọa độ $(Oxy)$ sao cho biểu thức $T=\left|\overrightarrow{NA}+2\overrightarrow{NB}-\overrightarrow{NC}\right|$ đạt giá trị nhỏ nhất. Khi đó $N\left(\dfrac{5}{2};\dfrac{1}{2};0\right)$}
+\loigiai{
+a) \textbf{Đúng}. $\overrightarrow{AB}=(2-1;1-2;0+1)=(1;-1;1)$.\\
+b) \textbf{Đúng}. $ABCD$ là hình bình hành $\Leftrightarrow\overrightarrow{AD}=\overrightarrow{BC}=(-2;2;2)\Rightarrow D(-1;4;1)$ (ba điểm $A,B,C$ không thẳng hàng vì $\overrightarrow{AB}=(1;-1;1)$, $\overrightarrow{AC}=(-1;1;3)$ không cùng phương).\\
+c) \textbf{Sai}. $\overrightarrow{MA}+2\overrightarrow{MB}-\overrightarrow{MC}=\overrightarrow{0}\Leftrightarrow 2\overrightarrow{OM}=\overrightarrow{OA}+2\overrightarrow{OB}-\overrightarrow{OC}=(5;1;-3)$ nên $M\left(\dfrac{5}{2};\dfrac{1}{2};-\dfrac{3}{2}\right)$, $x+y+z=\dfrac{3}{2}$.\\
+d) \textbf{Đúng}. Với $M$ ở câu c), $T=\left|2\overrightarrow{NM}\right|=2NM$ nhỏ nhất khi $N$ là hình chiếu của $M$ lên $(Oxy)$, tức $N\left(\dfrac{5}{2};\dfrac{1}{2};0\right)$.
+}
+\end{ex}
+
+\begin{ex}
+Tại một nông trường trồng lúa, hai thiết bị bay không người lái (drone) cùng xuất phát từ một trạm điều khiển trên mặt đất để phun thuốc bảo vệ thực vật. Sau một thời gian, chiếc drone thứ nhất ở độ cao $30$ m so với mặt đất, cách điểm xuất phát $40$ m về phía Nam và $20$ m về phía Tây. Chiếc drone thứ hai ở độ cao $50$ m so với mặt đất, cách điểm xuất phát $60$ m về phía Bắc và $20$ m về phía Tây. Chọn hệ trục tọa độ $Oxyz$ với gốc $O$ đặt tại điểm xuất phát, mặt phẳng $(Oxy)$ trùng với mặt đất, trục $Ox$ hướng về phía Nam, trục $Oy$ hướng về phía Đông và trục $Oz$ hướng thẳng đứng lên trời, đơn vị đo lấy theo mét.
+\choiceTF
+{\True Tọa độ của chiếc drone thứ nhất là $A(40;-20;30)$ và chiếc drone thứ hai là $B(-60;-20;50)$}
+{Điểm $A'$ là điểm đối xứng của $A$ qua mặt phẳng tọa độ $(Oxy)$ thì $A'(-40;20;-30)$}
+{\True Tọa độ điểm $C$ thuộc mặt phẳng $(Oxy)$ sao cho ba điểm $A,B,C$ thẳng hàng là $C(190;-20;0)$}
+{Trên mặt đất, người ta đặt một trạm tiếp sóng sao cho tổng khoảng cách từ trạm đó đến hai chiếc drone là ngắn nhất. Khoảng cách từ điểm xuất phát đến trạm tiếp sóng đó bằng $20\sqrt{2}$ m}
+\loigiai{
+a) \textbf{Đúng}. Phía Nam là chiều dương $Ox$, phía Tây là chiều âm $Oy$ nên $A(40;-20;30)$; phía Bắc là chiều âm $Ox$ nên $B(-60;-20;50)$.\\
+b) \textbf{Sai}. Điểm đối xứng của $A$ qua $(Oxy)$ là $A'(40;-20;-30)$.\\
+c) \textbf{Đúng}. $\overrightarrow{AB}=(-100;0;20)$, đường thẳng $AB$: $(x;y;z)=(40-100t;-20;30+20t)$. Cho $z=0\Rightarrow t=-\dfrac{3}{2}\Rightarrow C(190;-20;0)$.\\
+d) \textbf{Sai}. $A,B$ cùng phía với mặt đất. Gọi $M$ là trạm tiếp sóng, $MA+MB=MA'+MB\ge A'B$, dấu bằng khi $M=A'B\cap(Oxy)$.\\
+$\overrightarrow{A'B}=(-100;0;80)$, $A'B$: $(x;y;z)=(40-100t;-20;-30+80t)$; $z=0\Rightarrow t=\dfrac{3}{8}\Rightarrow M\left(\dfrac{5}{2};-20;0\right)$.\\
+$OM=\sqrt{\dfrac{25}{4}+400}=\dfrac{5\sqrt{65}}{2}\approx 20{,}16$ m $\ne 20\sqrt{2}$ m.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Bạn An đang ở vị trí $A$ bên bờ sông và muốn di chuyển đến vị trí $C$ ở bờ bên kia. Biết $AB=10$ km, $BC=25$ km và $AB\perp BC$. An chèo thuyền từ $A$ đến một điểm $M$ bất kì thuộc đoạn $BC$, sau đó đi bộ từ $M$ đến $C$. Vận tốc chèo thuyền là $30$ km/h và vận tốc đi bộ là $50$ km/h. Tính giá trị biểu thức $5MB+3MC$ (đơn vị: km) khi An lựa chọn điểm $M$ sao cho tổng thời gian di chuyển là nhỏ nhất \textit{(không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng nếu cần)}.
+\begin{center}\includegraphics[width=0.45\linewidth]{hinh/d11-p3-c01}\end{center}
+\shortans{90}
+\loigiai{
+Đặt $MB=x$ $(0\le x\le 25)$, $AM=\sqrt{100+x^2}$, $MC=25-x$.\\
+Thời gian: $t(x)=\dfrac{\sqrt{100+x^2}}{30}+\dfrac{25-x}{50}$.\\
+$t'(x)=\dfrac{x}{30\sqrt{100+x^2}}-\dfrac{1}{50}=0\Leftrightarrow 5x=3\sqrt{100+x^2}\Leftrightarrow 16x^2=900\Leftrightarrow x=\dfrac{15}{2}$.\\
+$t'(x)$ đổi dấu từ âm sang dương tại $x=\dfrac{15}{2}$ nên $t(x)$ nhỏ nhất khi $MB=7{,}5$, $MC=17{,}5$.\\
+Vậy $5MB+3MC=37{,}5+52{,}5=90$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=x^3-3x^2+2$ có đồ thị $(C)$. Tính khoảng cách giữa hai điểm cực trị của đồ thị hàm số $(C)$ \textit{(không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười)}.
+\shortans{4,5}
+\loigiai{
+$y'=3x^2-6x=0\Leftrightarrow x=0$ hoặc $x=2$. Hai điểm cực trị là $(0;2)$ và $(2;-2)$.\\
+Khoảng cách: $\sqrt{2^2+4^2}=2\sqrt{5}\approx 4{,}5$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Trong một công viên có một hồ nước và một con đường đi lát gạch hoa. Thiết lập hệ trục trên mặt phẳng tọa độ $Oxy$, bờ hồ được mô hình hóa bởi một nhánh của đồ thị hàm số $y=\dfrac{2x+1}{x-1}$ $(x>1)$ và đường đi tương ứng với đường thẳng $d\colon y=-x+4$. Kiến trúc sư muốn đặt hai cột đèn trên bờ hồ tại các điểm $C,B$ và hai cột đèn trên đường đi tại các điểm $A,D$ sao cho bốn cột đèn $A,B,C,D$ tạo thành một hình vuông. Tính khoảng cách giữa hai cột đèn trên bờ hồ \textit{(không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm)}.
+}{
+\begin{tikzpicture}[scale=0.55,line join=round,font=\scriptsize]
+\useasboundingbox (-0.6,-0.6) rectangle (7.4,6.4);
+\draw[->] (-0.3,0)--(7.2,0) node[above] {$x$};
+\draw[->] (0,-0.4)--(0,6.2) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\node[below] at (4,0) {$4$};
+\node[left] at (0,4) {$4$};
+\fill[blue!25] (2.180,1.820)--(3.541,3.180)--(2.181,4.541)--(0.820,3.180)--cycle;
+\draw[blue!60!black] (2.180,1.820)--(3.541,3.180)--(2.181,4.541)--(0.820,3.180)--cycle;
+\draw[thick,blue!60!black] (-0.3,4.3)--(4.4,-0.4);
+\draw[thick,blue!60!black,smooth,samples=80,domain=1.6:7.1] plot (\x,{(2*\x+1)/(\x-1)});
+\fill (2.180,1.820) circle (1.5pt) (3.541,3.180) circle (1.5pt) (2.181,4.541) circle (1.5pt) (0.820,3.180) circle (1.5pt);
+\node[below] at (2.180,1.75) {$A$};
+\node[above right] at (3.541,3.180) {$B$};
+\node[above right] at (2.181,4.541) {$C$};
+\node[left] at (0.820,3.180) {$D$};
+\node[right] at (3.3,1.1) {$y=-x+4$};
+\node[above] at (6,3.3) {$y=\dfrac{2x+1}{x-1}$};
+\end{tikzpicture}
+}
+\shortans{1,92}
+\loigiai{
+Vì $ABCD$ là hình vuông nên $BC\parallel AD$, đường thẳng $BC$ có dạng $y=-x+m$ $(m>4)$.\\
+Hoành độ $B,C$ là nghiệm của $\dfrac{2x+1}{x-1}=-x+m\Leftrightarrow x^2+(1-m)x+m+1=0$ $(x\ne1)$.\\
+$BC^2=2\left(x_1-x_2\right)^2=2\left[(m-1)^2-4(m+1)\right]=2\left(m^2-6m-3\right)$.\\
+Cạnh $AB$ bằng khoảng cách giữa hai đường thẳng song song: $AB=\dfrac{|m-4|}{\sqrt{2}}$, $AB^2=\dfrac{(m-4)^2}{2}$.\\
+$BC^2=AB^2\Leftrightarrow 4\left(m^2-6m-3\right)=(m-4)^2\Leftrightarrow 3m^2-16m-28=0\Rightarrow m=\dfrac{8+2\sqrt{37}}{3}$ (nhận, khi đó hai nghiệm $x\approx 3{,}54$ và $x\approx 2{,}18$ đều lớn hơn $1$).\\
+Vậy $BC=\dfrac{m-4}{\sqrt{2}}=\dfrac{2\sqrt{37}-4}{3\sqrt{2}}\approx 1{,}92$.
+}
+\end{ex}
+
+\begin{ex}
+Bác An dùng một thanh sắt hộp dài $9$ m để làm khung bao cho cửa sổ nhà mình gồm $2$ phần: Phần khung gió là nửa hình tròn đường kính $CE$ và phần khung cửa là hình chữ nhật $ABCE$, kể cả thanh ngang $CE$. Biết chi phí hoàn thiện cho phần khung gió là $400\,000$ đồng/$m^2$ và cho phần khung cửa là $500\,000$ đồng/$m^2$. Hỏi chi phí tối đa mà bác An phải trả cho bộ cửa sổ đó là bao nhiêu nghìn đồng \textit{(không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị)}?
+\begin{center}
+\begin{tikzpicture}[scale=0.8,line join=round,font=\scriptsize]
+\useasboundingbox (-1.6,-0.4) rectangle (1.7,3.6);
+\draw[thick] (-1.2,0)--(1.2,0)--(1.2,2.2)--(-1.2,2.2)--cycle;
+\draw[thick] (1.2,2.2) arc (0:180:1.2);
+\draw[dashed] (0,2.2)--({1.2*cos(60)},{2.2+1.2*sin(60)});
+\fill (-1.2,0) circle (1.5pt) (1.2,0) circle (1.5pt) (1.2,2.2) circle (1.5pt) (-1.2,2.2) circle (1.5pt) (0,2.2) circle (1.5pt) ({1.2*cos(60)},{2.2+1.2*sin(60)}) circle (1.5pt);
+\node[left] at (-1.2,0) {$A$};
+\node[right] at (1.2,0) {$B$};
+\node[right] at (1.2,2.2) {$C$};
+\node[above] at (0,3.4) {$D$};
+\node[left] at (-1.2,2.2) {$E$};
+\node[right] at (1.2,1.1) {$h$};
+\node[left] at (0.3,2.75) {$r$};
+\end{tikzpicture}
+\end{center}
+\shortans{1720}
+\loigiai{
+Gọi $r$ (m) là bán kính nửa hình tròn, $h=BC$ (m). Chiều dài thanh sắt: $\pi r+2r+2r+2h=9\Rightarrow h=\dfrac{9-(\pi+4)r}{2}$, với $0<r<\dfrac{9}{\pi+4}$.\\
+Chi phí (đồng): $T(r)=400\,000\cdot\dfrac{\pi r^2}{2}+500\,000\cdot 2rh=4\,500\,000r-(300\,000\pi+2\,000\,000)r^2$.\\
+$T(r)$ là hàm bậc hai có hệ số $r^2$ âm, đạt giá trị lớn nhất tại $r=\dfrac{4\,500\,000}{2(300\,000\pi+2\,000\,000)}=\dfrac{45}{6\pi+40}\approx 0{,}765$ (thỏa điều kiện).\\
+$\max T=\dfrac{4\,500\,000^2}{4(300\,000\pi+2\,000\,000)}\approx 1\,720\,489$ đồng $\approx 1720$ nghìn đồng.
+}
+\end{ex}
+
+\begin{ex}
+Hai chiếc khinh khí cầu bay lên từ cùng một địa điểm. Chiếc thứ nhất cách điểm xuất phát $8$ km về phía Nam và $4$ km về phía Đông, đồng thời cách mặt đất $1$ km. Chiếc thứ hai nằm cách điểm xuất phát $10$ km về phía Bắc và $12$ km về phía Tây, đồng thời cách mặt đất $3$ km. Chọn hệ trục tọa độ $Oxyz$ với gốc tọa độ $O$ đặt tại điểm xuất phát của hai khinh khí cầu, mặt phẳng $(Oxy)$ trùng với mặt đất, trục $Ox$ hướng về phía Nam, trục $Oy$ hướng về phía Đông và trục $Oz$ hướng thẳng đứng lên trời (đơn vị đo lấy theo kilômét). Tính khoảng cách (km) giữa hai khinh khí cầu đó \textit{(không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng tới hàng phần mười)}.
+\shortans{24,2}
+\loigiai{
+Chiếc thứ nhất ở $A(8;4;1)$, chiếc thứ hai ở $B(-10;-12;3)$.\\
+$AB=\sqrt{(-18)^2+(-16)^2+2^2}=\sqrt{584}\approx 24{,}2$ (km).
+}
+\end{ex}
+
+\begin{ex}
+Một công ty vận tải muốn xây dựng một kho trung chuyển hàng hóa trên một khu đất bằng phẳng (được mô hình hóa là mặt phẳng $(Oxy)$) để phục vụ hai nhà máy $A$ và $B$. Biết rằng nhà máy $A$ có tọa độ là $(1;2;3)$ và nhà máy $B$ có tọa độ $(5;6;1)$ trong không gian $Oxyz$ với đơn vị đo là kilômét. Để tiết kiệm chi phí vận chuyển, công ty muốn tìm vị trí của kho trung chuyển $M$ trên mặt phẳng $(Oxy)$ sao cho tổng quãng đường vận chuyển từ $A$ đến $M$ và từ $M$ đến $B$ là nhỏ nhất. Giả sử điểm $M$ thỏa mãn điều kiện trên có tọa độ là $(a;b;c)$. Tính giá trị biểu thức $P=a+2b+3c$ \textit{(không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng nếu cần)}.
+\shortans{14}
+\loigiai{
+$A,B$ cùng phía với $(Oxy)$ (cao độ cùng dương). Gọi $B'(5;6;-1)$ đối xứng với $B$ qua $(Oxy)$.\\
+$MA+MB=MA+MB'\ge AB'$, dấu bằng khi $M=AB'\cap(Oxy)$.\\
+$\overrightarrow{AB'}=(4;4;-4)$, $AB'$: $(x;y;z)=(1+4t;2+4t;3-4t)$; $z=0\Rightarrow t=\dfrac{3}{4}\Rightarrow M(4;5;0)$.\\
+Vậy $P=4+2\cdot 5+3\cdot 0=14$.
+}
+\end{ex}

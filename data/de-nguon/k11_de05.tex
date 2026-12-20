@@ -1,0 +1,400 @@
+% Nguon: So GD&DT An Giang - Cum so 04 - De so 01 - De on tap cuoi hoc ki 1 khoi 11, mon Toan, nam hoc 2026-2027, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Tính giá trị của $\sin\dfrac{\pi}{6}$
+\choice
+{\True $\dfrac{1}{2}$}
+{$-\dfrac{\sqrt{3}}{2}$}
+{$-\sqrt{3}$}
+{$\dfrac{\sqrt{3}}{2}$}
+\loigiai{
+$\sin\dfrac{\pi}{6}=\dfrac{1}{2}$.
+}
+\end{ex}
+
+\begin{ex}
+Công thức nào sau đây là \textbf{đúng}?
+\choice
+{$\cos 2a=\cos^2 a+\sin^2 a$}
+{$\sin 2a=2\sin a$}
+{\True $\cos 2a=\cos^2 a-\sin^2 a$}
+{$\cos 2a=2\cos a$}
+\loigiai{
+Theo công thức nhân đôi: $\cos 2a=\cos^2 a-\sin^2 a$ và $\sin 2a=2\sin a\cos a$. Còn $\cos^2 a+\sin^2 a=1$ nên A sai; B, D sai.
+}
+\end{ex}
+
+\begin{ex}
+Đồ thị sau là của hàm số nào?
+\begin{center}
+\begin{tikzpicture}[x=0.6cm,y=0.9cm,font=\footnotesize,line join=round]
+\useasboundingbox (-7.2,-1.6) rectangle (10.4,1.6);
+\draw[->] (-7,0)--(10,0) node[above] {$x$};
+\draw[->] (0,-1.5)--(0,1.5) node[right] {$y$};
+\draw[dashed] (-7,1)--(10,1) (-7,-1)--(10,-1);
+\draw[dashed] (-3*pi/2,0)--(-3*pi/2,1) (pi/2,0)--(pi/2,1) (5*pi/2,0)--(5*pi/2,1);
+\draw[dashed] (-pi/2,0)--(-pi/2,-1) (3*pi/2,0)--(3*pi/2,-1);
+\draw[thick,smooth,samples=200,domain=-6.9:9.9] plot (\x,{sin(\x r)});
+\node[below right] at (0,0) {$O$};
+\node[above left] at (0,1) {$1$};
+\node[below left] at (0,-1) {$-1$};
+\node[below] at (-2*pi,0) {$-2\pi$};
+\node[below] at (-3*pi/2,0) {$-\frac{3\pi}{2}$};
+\node[below left] at (-pi,0) {$-\pi$};
+\node[above] at (-pi/2,0) {$-\frac{\pi}{2}$};
+\node[below] at (pi/2,0) {$\frac{\pi}{2}$};
+\node[above right] at (pi,0) {$\pi$};
+\node[below left] at (2*pi,0) {$2\pi$};
+\node[below] at (5*pi/2,0) {$\frac{5\pi}{2}$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$y=\cos x$}
+{$y=\tan x$}
+{$y=\cot x$}
+{\True $y=\sin x$}
+\loigiai{
+Đồ thị đi qua gốc tọa độ $O$, đạt giá trị lớn nhất bằng $1$ tại $x=\dfrac{\pi}{2}$, giá trị nhỏ nhất bằng $-1$ tại $x=-\dfrac{\pi}{2}$, tuần hoàn chu kì $2\pi$ nên là đồ thị hàm số $y=\sin x$.
+}
+\end{ex}
+
+\begin{ex}
+Cho dãy số $(u_n)$, biết $\begin{cases}u_1=1\\ u_{n+1}=u_n+2\end{cases}$ với $n\ge 1$. Khi đó: $u_3$ là
+\choice
+{$3$}
+{$7$}
+{\True $5$}
+{$13$}
+\loigiai{
+$u_2=u_1+2=3$, $u_3=u_2+2=5$.
+}
+\end{ex}
+
+\begin{ex}
+Một rạp chiếu phim bố trí ghế cho khán giả theo hình cánh quạt có $16$ hàng ghế dành cho khán giả. Hàng thứ nhất $20$ ghế, hàng thứ $2$ có $21$ ghế, cứ như thế hàng sau nhiều hơn hàng trước $1$ ghế. Hỏi rạp chiếu phim có bao nhiêu ghế?
+\choice
+{$35$}
+{$400$}
+{\True $440$}
+{$580$}
+\loigiai{
+Số ghế mỗi hàng lập thành cấp số cộng với $u_1=20$, $d=1$, $n=16$.\\
+Tổng số ghế: $S_{16}=\dfrac{16\left[2\cdot 20+15\cdot 1\right]}{2}=8\cdot 55=440$.
+}
+\end{ex}
+
+\begin{ex}
+Cho cấp số nhân $(u_n)$, biết $u_1=1$, và $q=-2$. Khi đó $u_5$
+\choice
+{$u_5=-16$}
+{$u_5=32$}
+{$u_5=-32$}
+{\True $u_5=16$}
+\loigiai{
+$u_5=u_1\cdot q^4=1\cdot(-2)^4=16$.
+}
+\end{ex}
+
+\begin{ex}
+Điều tra về chiều cao của học sinh khối lớp $11$, ta được mẫu số liệu sau:
+\begin{center}
+\begin{tabular}{|c|c|}
+\hline
+Chiều cao & Số học sinh \\\hline
+$[150;152)$ & $5$ \\\hline
+$[152;154)$ & $18$ \\\hline
+$[154;156)$ & $40$ \\\hline
+$[156;158)$ & $26$ \\\hline
+$[158;160)$ & $8$ \\\hline
+$[160;162)$ & $3$ \\\hline
+\end{tabular}
+\end{center}
+Nhóm chứa trung vị của mẫu số liệu trên là:
+\choice
+{$[150;152)$}
+{$[152;154)$}
+{\True $[154;156)$}
+{$[156;158)$}
+\loigiai{
+Cỡ mẫu $n=5+18+40+26+8+3=100$, $\dfrac{n}{2}=50$.\\
+Tần số tích lũy: $5$; $23$; $63$; \ldots\ Vì $23<50\le 63$ nên nhóm chứa trung vị là $[154;156)$.
+}
+\end{ex}
+
+\begin{ex}
+Bảng số liệu ghép nhóm sau cho biết chiều cao (cm) của $50$ học sinh lớp 11A.
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Khoảng chiều cao (cm) & $[145;150)$ & $[150;155)$ & $[155;160)$ & $[160;165)$ & $[165;170)$ \\\hline
+Số học sinh & $7$ & $14$ & $10$ & $10$ & $9$ \\\hline
+\end{tabular}
+\end{center}
+Tính mốt của mẫu số liệu ghép nhóm này (làm tròn đến hàng phần trăm)
+\choice
+{\True $153{,}18$}
+{$153{,}81$}
+{$154{,}18$}
+{$153{,}28$}
+\loigiai{
+Nhóm chứa mốt là $[150;155)$ (tần số lớn nhất $14$), với $u_m=150$, $n_{m-1}=7$, $n_m=14$, $n_{m+1}=10$, $h=5$.\\
+$M_o=150+\dfrac{14-7}{(14-7)+(14-10)}\cdot 5=150+\dfrac{35}{11}\approx 153{,}18$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $I$, $J$, $E$, $F$ lần lượt là trung điểm $SA$, $SB$, $SC$, $SD$. Đường thẳng nào không song song với $IJ$?
+\choice
+{$EF$}
+{$DC$}
+{\True $AD$}
+{$AB$}
+}{
+\begin{tikzpicture}[scale=0.8,font=\footnotesize,line join=round]
+\useasboundingbox (-0.4,-0.5) rectangle (4.3,4.3);
+\coordinate (B) at (0,0);
+\coordinate (C) at (2.8,0);
+\coordinate (D) at (4,1);
+\coordinate (A) at (1.2,1);
+\coordinate (S) at (2.2,3.9);
+\coordinate (I) at ($(S)!0.5!(A)$);
+\coordinate (J) at ($(S)!0.5!(B)$);
+\coordinate (E) at ($(S)!0.5!(C)$);
+\coordinate (F) at ($(S)!0.5!(D)$);
+\draw (S)--(B)--(C)--(D)--cycle (S)--(C) (E)--(F);
+\draw[dashed] (S)--(A) (B)--(A)--(D) (A)--(C) (B)--(D) (I)--(J);
+\foreach \p in {A,B,C,D,S,I,J,E,F} \fill (\p) circle (1pt);
+\node[above] at (S) {$S$};
+\node[below left] at (B) {$B$};
+\node[below] at (C) {$C$};
+\node[right] at (D) {$D$};
+\node[left] at (A) {$A$};
+\node[right] at (I) {$I$};
+\node[left] at (J) {$J$};
+\node[right] at (E) {$E$};
+\node[above right] at (F) {$F$};
+\end{tikzpicture}
+}
+\loigiai{
+$IJ$ là đường trung bình của tam giác $SAB$ nên $IJ\parallel AB$. Mà $AB\parallel DC$ (đáy là hình bình hành) và $EF\parallel DC$ (đường trung bình tam giác $SCD$) nên $IJ$ song song với $EF$, $DC$, $AB$.\\
+$AD$ cắt $AB$ tại $A$ nên $AD$ không song song với $IJ$.
+}
+\end{ex}
+
+\begin{ex}
+Cho đường thẳng $d$ và mặt phẳng $(P)$. Có bao nhiêu vị trí tương đối của $d$ và $(P)$?
+\choice
+{$2$}
+{\True $3$}
+{$1$}
+{$4$}
+\loigiai{
+Có $3$ vị trí tương đối: $d$ nằm trong $(P)$; $d$ song song với $(P)$; $d$ cắt $(P)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong hồ có chứa $6000$ lít nước ngọt. Người ta bơm nước biển có nồng độ muối là $30$ gam/lít vào hồ với tốc độ $15$ lít/phút. Biết rằng nồng độ muối của nước trong hồ sau $t$ phút kể từ khi bắt đầu bơm là $C(t)=\dfrac{30t}{400+t}$ (gam/lít). Nồng độ muối trong hồ là bao nhiêu nếu $t\to+\infty$?
+\choice
+{$2$}
+{$400$}
+{$1$}
+{\True $30$}
+\loigiai{
+$\lim\limits_{t\to+\infty}C(t)=\lim\limits_{t\to+\infty}\dfrac{30t}{400+t}=\lim\limits_{t\to+\infty}\dfrac{30}{\frac{400}{t}+1}=30$ (gam/lít).
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $f(x)$ thỏa mãn $\lim\limits_{x\to 1^-}f(x)=2$, $\lim\limits_{x\to 1^+}f(x)=2$, $f(1)=2$. Tìm mệnh đề đúng.
+\choice
+{Hàm số liên tục tại $x=-1$}
+{Hàm số không liên tục tại $x=-1$}
+{\True Hàm số liên tục tại $x=1$}
+{Hàm số không liên tục tại $x=1$}
+\loigiai{
+Ta có $\lim\limits_{x\to 1^-}f(x)=\lim\limits_{x\to 1^+}f(x)=2$ nên $\lim\limits_{x\to 1}f(x)=2=f(1)$. Vậy hàm số liên tục tại $x=1$.\\
+Giả thiết không cho thông tin gì về hàm số tại $x=-1$ nên A, B không khẳng định được.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Cho phương trình $\tan x=1$.
+\choiceTF
+{\True Phương trình có tập nghiệm là $x=\dfrac{\pi}{4}+k\pi$, $k\in\mathbb{Z}$}
+{\True Phương trình có $10$ nghiệm thuộc $(0;10\pi)$}
+{\True Các nghiệm của phương trình thuộc $(0;10\pi)$ là cấp số cộng}
+{Tổng các nghiệm của phương trình thuộc $(0;10\pi)$ là $90\pi$}
+\loigiai{
+a) Đúng. $\tan x=1\Leftrightarrow x=\dfrac{\pi}{4}+k\pi$, $k\in\mathbb{Z}$.\\
+b) Đúng. $0<\dfrac{\pi}{4}+k\pi<10\pi\Leftrightarrow -\dfrac{1}{4}<k<\dfrac{39}{4}$, mà $k\in\mathbb{Z}$ nên $k\in\{0;1;\ldots;9\}$: có $10$ nghiệm.\\
+c) Đúng. Các nghiệm $\dfrac{\pi}{4};\dfrac{5\pi}{4};\ldots;\dfrac{37\pi}{4}$ lập thành cấp số cộng với $u_1=\dfrac{\pi}{4}$, công sai $d=\pi$.\\
+d) Sai. Tổng các nghiệm là $S_{10}=\dfrac{10}{2}\left(\dfrac{\pi}{4}+\dfrac{37\pi}{4}\right)=\dfrac{95\pi}{2}\ne 90\pi$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình chóp $S.ABCD$ có $ABCD$ là hình vuông. Gọi $I$, $J$ lần lượt là trung điểm của $SA$ và $SC$.
+\begin{center}
+\begin{tikzpicture}[scale=0.9,font=\footnotesize,line join=round]
+\useasboundingbox (-0.4,-0.4) rectangle (4.9,4.3);
+\coordinate (B) at (0,0);
+\coordinate (C) at (3,0);
+\coordinate (D) at (4.4,1.2);
+\coordinate (A) at (1.4,1.2);
+\coordinate (S) at (1.8,4);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (I) at ($(S)!0.5!(A)$);
+\coordinate (J) at ($(S)!0.5!(C)$);
+\draw (S)--(B)--(C)--(D)--cycle (S)--(C);
+\draw[dashed] (S)--(A) (B)--(A)--(D) (A)--(C) (B)--(D) (I)--(J) (S)--(O);
+\foreach \p in {A,B,C,D,S,I,J,O} \fill (\p) circle (1pt);
+\node[above] at (S) {$S$};
+\node[left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[right] at (D) {$D$};
+\node[above left] at (A) {$A$};
+\node[left] at (I) {$I$};
+\node[right] at (J) {$J$};
+\node[below] at (O) {$O$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Gọi $N$ là điểm thuộc cạnh $SD$. Giao điểm của đường thẳng $BN$ và $(SAC)$ là điểm thuộc $SO$}
+{Giao tuyến của $(SAD)$ và $(SBC)$ là $SO$}
+{\True Đường thẳng $IJ$ song song $(ABCD)$}
+{$(BIJ)$ song song $(ABCD)$}
+\loigiai{
+a) Đúng. Gọi $O=AC\cap BD$. Ta có $BN\subset(SBD)$ và $(SBD)\cap(SAC)=SO$. Trong $(SBD)$, $BN$ cắt $SO$ tại $K$; khi đó $K\in SO\subset(SAC)$ nên $K=BN\cap(SAC)$ thuộc $SO$.\\
+b) Sai. Hai mặt phẳng $(SAD)$, $(SBC)$ có điểm chung $S$ và lần lượt chứa $AD\parallel BC$ nên giao tuyến là đường thẳng qua $S$ song song với $AD$, không phải $SO$ (vì $O\notin(SAD)$).\\
+c) Đúng. $IJ$ là đường trung bình của tam giác $SAC$ nên $IJ\parallel AC\subset(ABCD)$, mà $IJ\not\subset(ABCD)$ nên $IJ\parallel(ABCD)$.\\
+d) Sai. Mặt phẳng $(BIJ)$ và $(ABCD)$ có điểm chung $B$ nên không song song.
+}
+\end{ex}
+
+\begin{ex}
+Cho dãy số $(u_n)$ với $u_n=\dfrac{n^2-3n+2}{n^2-1}$, $(n\ge 2)$ và hàm số $f(x)=\begin{cases}2x+1 & \text{khi } x\le 1\\ m+2 & \text{khi } x>1\end{cases}$.
+\choiceTF
+{\True $\lim u_n=1$}
+{$\lim\dfrac{n^2-3n+2}{n^3-n}=-2$}
+{\True $\lim\limits_{x\to 1^-}f(x)=3$}
+{\True Với $m=1$ thì hàm số $f(x)$ liên tục tại $x=1$}
+\loigiai{
+a) Đúng. $\lim u_n=\lim\dfrac{1-\frac{3}{n}+\frac{2}{n^2}}{1-\frac{1}{n^2}}=1$.\\
+b) Sai. $\lim\dfrac{n^2-3n+2}{n^3-n}=\lim\dfrac{\frac{1}{n}-\frac{3}{n^2}+\frac{2}{n^3}}{1-\frac{1}{n^2}}=0\ne -2$.\\
+c) Đúng. $\lim\limits_{x\to 1^-}f(x)=\lim\limits_{x\to 1^-}(2x+1)=3$.\\
+d) Đúng. Với $m=1$: $\lim\limits_{x\to 1^+}f(x)=m+2=3$, $\lim\limits_{x\to 1^-}f(x)=3$, $f(1)=2\cdot 1+1=3$. Do đó $\lim\limits_{x\to 1}f(x)=f(1)$ nên $f(x)$ liên tục tại $x=1$.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Một nhân viên mới đi làm được công ty trả lương tháng đầu tiên là $8$ triệu đồng. Cứ sau mỗi năm làm việc, mức lương hằng tháng của người đó được tăng thêm $10\%$ so với năm trước đó. Hỏi vào năm làm việc thứ $5$, mức lương hằng tháng của nhân viên đó là bao nhiêu triệu đồng? (Làm tròn kết quả đến hàng phần chục).
+\shortans{11,7}
+\loigiai{
+Mức lương hằng tháng của các năm lập thành cấp số nhân với $u_1=8$, công bội $q=1{,}1$.\\
+Mức lương hằng tháng năm thứ $5$ là $u_5=8\cdot 1{,}1^4=11{,}7128\approx 11{,}7$ (triệu đồng).
+}
+\end{ex}
+
+\begin{ex}
+Biết rằng $\lim\limits_{x\to\frac{1}{2}}\dfrac{6x^2+x-2}{2x-1}=\dfrac{a}{b}$ với $a,b\in\mathbb{Z}$, $b>0$ và $\dfrac{a}{b}$ là phân số tối giản. Tính giá trị của biểu thức $P=a+2b$.
+\shortans{11}
+\loigiai{
+$\lim\limits_{x\to\frac{1}{2}}\dfrac{6x^2+x-2}{2x-1}=\lim\limits_{x\to\frac{1}{2}}\dfrac{(2x-1)(3x+2)}{2x-1}=\lim\limits_{x\to\frac{1}{2}}(3x+2)=\dfrac{7}{2}$.\\
+Suy ra $a=7$, $b=2$. Vậy $P=7+2\cdot 2=11$.
+}
+\end{ex}
+
+\PhanIV
+
+\begin{ex}
+Giải phương trình lượng giác sau: $\cos\left(2x-\dfrac{\pi}{3}\right)=-\dfrac{\sqrt{3}}{2}$.
+\loigiai{
+$\cos\left(2x-\dfrac{\pi}{3}\right)=-\dfrac{\sqrt{3}}{2}\Leftrightarrow\cos\left(2x-\dfrac{\pi}{3}\right)=\cos\dfrac{5\pi}{6}$\\
+$\Leftrightarrow\left[\begin{array}{l}2x-\dfrac{\pi}{3}=\dfrac{5\pi}{6}+k2\pi\\ 2x-\dfrac{\pi}{3}=-\dfrac{5\pi}{6}+k2\pi\end{array}\right.
+\Leftrightarrow\left[\begin{array}{l}2x=\dfrac{7\pi}{6}+k2\pi\\ 2x=-\dfrac{\pi}{2}+k2\pi\end{array}\right.
+\Leftrightarrow\left[\begin{array}{l}x=\dfrac{7\pi}{12}+k\pi\\ x=-\dfrac{\pi}{4}+k\pi\end{array}\right.\ (k\in\mathbb{Z})$.\\
+Vậy phương trình có nghiệm $x=\dfrac{7\pi}{12}+k\pi$, $x=-\dfrac{\pi}{4}+k\pi$, $k\in\mathbb{Z}$.
+}
+\end{ex}
+
+\begin{ex}
+Thống kê thời gian tự học mỗi ngày (đơn vị: phút) của $40$ học sinh lớp 11A được cho trong bảng ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Thời gian (phút)} & $[30;45)$ & $[45;60)$ & $[60;75)$ & $[75;90)$ & $[90;105)$ \\\hline
+\textbf{Số học sinh} & $5$ & $11$ & $14$ & $7$ & $3$ \\\hline
+\end{tabular}
+\end{center}
+Hãy tìm tứ phân vị $Q_1$, $Q_3$ của mẫu số liệu ghép nhóm trên (làm tròn kết quả đến hàng phần trăm).
+\loigiai{
+Cỡ mẫu $n=40$. Tần số tích lũy: $5$; $16$; $30$; $37$; $40$.\\
+$\bullet$ $\dfrac{n}{4}=10$, $5<10\le 16$ nên nhóm chứa $Q_1$ là $[45;60)$:
+$Q_1=45+\dfrac{10-5}{11}\cdot 15=45+\dfrac{75}{11}\approx 51{,}82$.\\
+$\bullet$ $\dfrac{3n}{4}=30$, $16<30\le 30$ nên nhóm chứa $Q_3$ là $[60;75)$:
+$Q_3=60+\dfrac{30-16}{14}\cdot 15=75{,}00$.\\
+Vậy $Q_1\approx 51{,}82$ (phút), $Q_3=75{,}00$ (phút).
+}
+\end{ex}
+
+\begin{ex}
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang với đáy lớn $AD$, đáy bé $BC$ và $AD=2BC$. Gọi $G$, $G'$ lần lượt là trọng tâm của tam giác $SAB$ và tam giác $SCD$.\\
+a) Tìm giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$.\\
+b) Chứng minh $GG'$ song song với $(ABCD)$.\\
+c) Gọi $M$ là trung điểm $SA$ và $(\alpha)$ là mặt phẳng đi qua $M$ song song với hai đường thẳng $AB$ và $SD$. Xác định thiết diện của hình chóp $S.ABCD$ cắt bởi mặt phẳng $(\alpha)$. Thiết diện đó là hình gì?
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=1,font=\footnotesize,line join=round]
+\useasboundingbox (-0.6,-0.5) rectangle (6.6,4.9);
+\coordinate (A) at (0,1.5);
+\coordinate (D) at (6,1.5);
+\coordinate (B) at (1,0);
+\coordinate (C) at (4,0);
+\coordinate (S) at (2,4.6);
+\coordinate (O) at (intersection of A--C and B--D);
+\coordinate (E) at ($(A)!0.5!(B)$);
+\coordinate (F) at ($(C)!0.5!(D)$);
+\coordinate (G) at ($(S)!2/3!(E)$);
+\coordinate (G') at ($(S)!2/3!(F)$);
+\coordinate (M) at ($(S)!0.5!(A)$);
+\coordinate (N) at ($(S)!0.5!(B)$);
+\coordinate (P) at ($(A)!0.5!(D)$);
+\draw (S)--(A)--(B)--(C)--(D)--cycle (S)--(B) (S)--(C) (S)--(E) (S)--(F);
+\draw[dashed] (A)--(D) (A)--(C) (B)--(D) (S)--(O) (E)--(F) (G)--(G');
+\draw[thick,blue] (M)--(N)--(C);
+\draw[thick,blue,dashed] (M)--(P)--(C);
+\foreach \p in {A,B,C,D,S,O,E,F,G,G',M,N,P} \fill (\p) circle (1pt);
+\node[above] at (S) {$S$};
+\node[left] at (A) {$A$};
+\node[right] at (D) {$D$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[below] at (O) {$O$};
+\node[left] at (E) {$E$};
+\node[right] at (F) {$F$};
+\node[left] at (G) {$G$};
+\node[right] at (G') {$G'$};
+\node[left] at (M) {$M$};
+\node[above right] at (N) {$N$};
+\node[above] at (P) {$P$};
+\end{tikzpicture}
+\end{center}
+a) Gọi $O=AC\cap BD$. Khi đó $O\in AC\subset(SAC)$ và $O\in BD\subset(SBD)$, lại có $S$ là điểm chung thứ hai. Vậy $(SAC)\cap(SBD)=SO$.\\
+b) Gọi $E$, $F$ lần lượt là trung điểm $AB$, $CD$. Vì $G$, $G'$ là trọng tâm các tam giác $SAB$, $SCD$ nên $\dfrac{SG}{SE}=\dfrac{SG'}{SF}=\dfrac{2}{3}$. Theo định lí Ta-lét trong tam giác $SEF$ suy ra $GG'\parallel EF$.\\
+Mà $EF\subset(ABCD)$ và $GG'\not\subset(ABCD)$ nên $GG'\parallel(ABCD)$.\\
+c) $\bullet$ $(\alpha)\parallel AB$, $M\in(\alpha)\cap(SAB)$ nên $(\alpha)\cap(SAB)$ là đường thẳng qua $M$ song song với $AB$, cắt $SB$ tại $N$ là trung điểm $SB$.\\
+$\bullet$ $(\alpha)\parallel SD$, $M\in(\alpha)\cap(SAD)$ nên $(\alpha)\cap(SAD)$ là đường thẳng qua $M$ song song với $SD$, cắt $AD$ tại $P$ là trung điểm $AD$.\\
+$\bullet$ $(\alpha)\parallel AB$, $P\in(\alpha)\cap(ABCD)$ nên $(\alpha)\cap(ABCD)$ là đường thẳng qua $P$ song song với $AB$. Vì $AP=\dfrac{AD}{2}=BC$ và $AP\parallel BC$ nên $ABCP$ là hình bình hành, do đó $PC\parallel AB$: đường thẳng này cắt $BC$ tại $C$.\\
+$\bullet$ $(\alpha)\cap(SBC)=NC$.\\
+Vậy thiết diện là tứ giác $MNCP$. Vì $MN\parallel AB$, $PC\parallel AB$ nên $MN\parallel PC$; hơn nữa $MN=\dfrac{1}{2}AB$, $PC=AB$ nên $MN\ne PC$. Vậy thiết diện $MNCP$ là hình thang (hai đáy $MN$, $PC$ với $PC=2MN$).
+}
+\end{ex}

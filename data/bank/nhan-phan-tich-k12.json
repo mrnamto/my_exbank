@@ -1,0 +1,4399 @@
+{
+ "ghichu": "Nhãn phân tích từng câu 18 đề khối 12 (bài theo danh mục lop12.json, mức B/H/V theo yêu cầu cần đạt CT GDPT 2018). doTinCay: cao | trung_binh | thap; canDuyet=true: giáo viên cần xem lại. Câu đúng/sai: items là nhãn 4 ý a-d, bai là bài chính, muc = mức xuất hiện nhiều nhất trong 4 ý (hoà lấy mức cao hơn). tools/extract-bank.mjs áp nhãn này thay cho nhãn từ khoá.",
+ "taoLuc": "2026-12-20",
+ "nguon": "phan-tich",
+ "nhan": {
+  "k12_de01-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p1-c02": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p1-c03": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p1-c04": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p1-c05": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p1-c06": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p1-c07": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p1-c08": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p1-c09": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p1-c10": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p1-c11": {
+   "bai": "12.C3.B10",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p1-c12": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p2-c01": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p2-c02": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B3",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p2-c03": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p2-c04": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": "2 ý thuộc Bài 9, 2 ý thuộc Bài 10"
+  },
+  "k12_de01-p3-c01": {
+   "bai": "12.C1.B2",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": "GTLN, GTNN trên tập xác định, theo quy trình chuẩn"
+  },
+  "k12_de01-p3-c02": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p3-c03": {
+   "bai": "12.C2.B6",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p3-c04": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p3-c05": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de01-p3-c06": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p1-c01": {
+   "bai": "12.C1.B4",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": "Sự tương giao (số giao điểm)"
+  },
+  "k12_de02-p1-c02": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p1-c03": {
+   "bai": "12.C2.B6",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p1-c04": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p1-c05": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p1-c06": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p1-c07": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p1-c08": {
+   "bai": "12.C1.B3",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p1-c09": {
+   "bai": "12.C1.B2",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p1-c10": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p1-c11": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p1-c12": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p2-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p2-c02": {
+   "bai": "12.C1.B4",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B4",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B4",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B4",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B4",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": "Ý c (tiếp tuyến) là kiến thức lớp 11"
+  },
+  "k12_de02-p2-c03": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p2-c04": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p3-c01": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p3-c02": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p3-c03": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p3-c04": {
+   "bai": "12.C2.B7",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p3-c05": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de02-p3-c06": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p1-c02": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": "Đọc dấu f' từ đồ thị f"
+  },
+  "k12_de03-p1-c03": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p1-c04": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p1-c05": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p1-c06": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p1-c07": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p1-c08": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p1-c09": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p1-c10": {
+   "bai": "12.C3.B10",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p1-c11": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p1-c12": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p2-c01": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "thap",
+   "canDuyet": true,
+   "ghiChu": "2 ý thuộc Bài 9, 2 ý thuộc Bài 10; chọn Bài 10 vì đề cho sẵn số trung bình"
+  },
+  "k12_de03-p2-c02": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p2-c03": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p2-c04": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B3",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p3-c01": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p3-c02": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p3-c03": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p3-c04": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p3-c05": {
+   "bai": "12.C2.B6",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de03-p3-c06": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "thap",
+   "canDuyet": true,
+   "ghiChu": "Bài góc nhìn: có thể giải bằng lượng giác, không cần đạo hàm; khó xếp bài"
+  },
+  "k12_de04-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p1-c02": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p1-c03": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p1-c04": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p1-c05": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p1-c06": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p1-c07": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p1-c08": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p1-c09": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p1-c10": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": "Xác định nhóm chứa Q1: Biết hay Hiểu tùy quy ước của tổ"
+  },
+  "k12_de04-p1-c11": {
+   "bai": "12.C3.B10",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p1-c12": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p2-c01": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p2-c02": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B3",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p2-c03": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p2-c04": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p3-c01": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p3-c02": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p3-c03": {
+   "bai": "12.C2.B7",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p3-c04": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p3-c05": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de04-p3-c06": {
+   "bai": "12.C2.B6",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p1-c02": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p1-c03": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p1-c04": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p1-c05": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p1-c06": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p1-c07": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p1-c08": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p1-c09": {
+   "bai": "12.C3.B10",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p1-c10": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p1-c11": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p1-c12": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p2-c01": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p2-c02": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B3",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p2-c03": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p2-c04": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p3-c01": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p3-c02": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p3-c03": {
+   "bai": "12.C2.B6",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p3-c04": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p3-c05": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de05-p3-c06": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p1-c02": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p1-c03": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p1-c04": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p1-c05": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p1-c06": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p1-c07": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p1-c08": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p1-c09": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p1-c10": {
+   "bai": "12.C3.B10",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p1-c11": {
+   "bai": "12.C3.B10",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p1-c12": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p2-c01": {
+   "bai": "12.C1.B2",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p2-c02": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C1.B3",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B4",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B4",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p2-c03": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p2-c04": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p3-c01": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p3-c02": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p3-c03": {
+   "bai": "12.C2.B6",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p3-c04": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de06-p3-c05": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": "Cân bằng lực tính theo tọa độ"
+  },
+  "k12_de06-p3-c06": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p1-c02": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p1-c03": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p1-c04": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p1-c05": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p1-c06": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p1-c07": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p1-c08": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p1-c09": {
+   "bai": "12.C3.B10",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p1-c10": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p1-c11": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": "So sánh độ phân tán từ bảng số đặc trưng"
+  },
+  "k12_de07-p1-c12": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p2-c01": {
+   "bai": "12.C1.B2",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p2-c02": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B3",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B4",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p2-c03": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p2-c04": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "thap",
+   "canDuyet": true,
+   "ghiChu": "2 ý thuộc Bài 9, 2 ý thuộc Bài 10, mức các ý ngang nhau"
+  },
+  "k12_de07-p3-c01": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p3-c02": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p3-c03": {
+   "bai": "12.C2.B6",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p3-c04": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p3-c05": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de07-p3-c06": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p1-c02": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p1-c03": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p1-c04": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p1-c05": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p1-c06": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p1-c07": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p1-c08": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p1-c09": {
+   "bai": "12.C3.B10",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p1-c10": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p1-c11": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p1-c12": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p2-c01": {
+   "bai": "12.C1.B4",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B4",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B3",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B4",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p2-c02": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p2-c03": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p2-c04": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B5",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p3-c01": {
+   "bai": "12.C1.B2",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p3-c02": {
+   "bai": "12.C2.B6",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p3-c03": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p3-c04": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p3-c05": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de08-p3-c06": {
+   "bai": "12.C2.B6",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p1-c02": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p1-c03": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p1-c04": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p1-c05": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p1-c06": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p1-c07": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p1-c08": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p1-c09": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p1-c10": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p1-c11": {
+   "bai": "12.C3.B10",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p1-c12": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p2-c01": {
+   "bai": "12.C1.B2",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p2-c02": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B5",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B3",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p2-c03": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": "Khoảng cách nhỏ nhất theo thời gian t"
+  },
+  "k12_de09-p2-c04": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p3-c01": {
+   "bai": "12.C1.B2",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p3-c02": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p3-c03": {
+   "bai": "12.C2.B6",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p3-c04": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p3-c05": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de09-p3-c06": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p1-c01": {
+   "bai": "12.C3.B10",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p1-c02": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p1-c03": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p1-c04": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p1-c05": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p1-c06": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p1-c07": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p1-c08": {
+   "bai": "12.C1.B2",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p1-c09": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p1-c10": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p1-c11": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p1-c12": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p2-c01": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B5",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p2-c02": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p2-c03": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p2-c04": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p3-c01": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p3-c02": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p3-c03": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p3-c04": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": "Trả lời ngắn nhưng chỉ cần nhận biết tâm đối xứng"
+  },
+  "k12_de10-p3-c05": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de10-p3-c06": {
+   "bai": "12.C2.B7",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p1-c02": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p1-c03": {
+   "bai": "12.C1.B2",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p1-c04": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p1-c05": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p1-c06": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p1-c07": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p1-c08": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p1-c09": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p1-c10": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p1-c11": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p1-c12": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p2-c01": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p2-c02": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C2.B6",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B6",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B6",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B6",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p2-c03": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p2-c04": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p3-c01": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p3-c02": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p3-c03": {
+   "bai": "12.C1.B4",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "thap",
+   "canDuyet": true,
+   "ghiChu": "Hàm phân thức trong mặt phẳng Oxy, dựng hình vuông: vận dụng cao, khó xếp bài"
+  },
+  "k12_de11-p3-c04": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p3-c05": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de11-p3-c06": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p1-c02": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p1-c03": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p1-c04": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p1-c05": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p1-c06": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p1-c07": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p1-c08": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p1-c09": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p1-c10": {
+   "bai": "12.C2.B6",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p1-c11": {
+   "bai": "12.C1.B2",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p1-c12": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p2-c01": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p2-c02": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p2-c03": {
+   "bai": "12.C2.B6",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C2.B6",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B6",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B6",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B6",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p2-c04": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B3",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p3-c01": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p3-c02": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p3-c03": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p3-c04": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p3-c05": {
+   "bai": "12.C1.B2",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de12-p3-c06": {
+   "bai": "12.C1.B1",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p1-c02": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p1-c03": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p1-c04": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p1-c05": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p1-c06": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p1-c07": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p1-c08": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p1-c09": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p1-c10": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": "Xác định nhóm chứa Q1: Biết hay Hiểu tùy quy ước của tổ"
+  },
+  "k12_de13-p1-c11": {
+   "bai": "12.C3.B10",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p1-c12": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p2-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p2-c02": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B3",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p2-c03": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p2-c04": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p3-c01": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p3-c02": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p3-c03": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": "Có thể giải bằng hình học thuần túy, không cần tọa độ"
+  },
+  "k12_de13-p3-c04": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p3-c05": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de13-p3-c06": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p1-c02": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p1-c03": {
+   "bai": "12.C1.B2",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p1-c04": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p1-c05": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p1-c06": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p1-c07": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p1-c08": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p1-c09": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p1-c10": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "thap",
+   "canDuyet": true,
+   "ghiChu": "Mốt của mẫu ghép nhóm là nội dung lớp 11, không thuộc chương III lớp 12"
+  },
+  "k12_de14-p1-c11": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p1-c12": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p2-c01": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p2-c02": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B3",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p2-c03": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p2-c04": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "thap",
+   "canDuyet": true,
+   "ghiChu": "Ý b, c (trung vị) là nội dung lớp 11"
+  },
+  "k12_de14-p3-c01": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p3-c02": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p3-c03": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p3-c04": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p3-c05": {
+   "bai": "12.C2.B6",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de14-p3-c06": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p1-c02": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p1-c03": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p1-c04": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p1-c05": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p1-c06": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p1-c07": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p1-c08": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p1-c09": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p1-c10": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p1-c11": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p1-c12": {
+   "bai": "12.C1.B2",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p2-c01": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p2-c02": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B3",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p2-c03": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B7",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p2-c04": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B5",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p3-c01": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p3-c02": {
+   "bai": "12.C1.B1",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p3-c03": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p3-c04": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p3-c05": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de15-p3-c06": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p1-c02": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": "Xác định nhóm chứa Q3: Biết hay Hiểu tùy quy ước của tổ"
+  },
+  "k12_de16-p1-c03": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p1-c04": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p1-c05": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p1-c06": {
+   "bai": "12.C2.B6",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p1-c07": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p1-c08": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p1-c09": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p1-c10": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p1-c11": {
+   "bai": "12.C3.B10",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "thap",
+   "canDuyet": true,
+   "ghiChu": "Số trung bình của mẫu ghép nhóm là nội dung lớp 11"
+  },
+  "k12_de16-p1-c12": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p2-c01": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B4",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p2-c02": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B10",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "B"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p2-c03": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B7",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "V"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p2-c04": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C1.B3",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B4",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B3",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "thap",
+   "canDuyet": true,
+   "ghiChu": "Chủ yếu là tiệm cận, tâm đối xứng của hàm phân thức; ý d là bài toán thực tiễn (Bài 5)"
+  },
+  "k12_de16-p3-c01": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p3-c02": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p3-c03": {
+   "bai": "12.C2.B6",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p3-c04": {
+   "bai": "12.C1.B2",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p3-c05": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de16-p3-c06": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p1-c02": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p1-c03": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p1-c04": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p1-c05": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p1-c06": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p1-c07": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p1-c08": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p1-c09": {
+   "bai": "12.C3.B10",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p1-c10": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p1-c11": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p1-c12": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p2-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B4",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B2",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p2-c02": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p2-c03": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B10",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p2-c04": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": [
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "V"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "V"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p3-c01": {
+   "bai": "12.C1.B1",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p3-c02": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p3-c03": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p3-c04": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p3-c05": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de17-p3-c06": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p1-c01": {
+   "bai": "12.C1.B1",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p1-c02": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p1-c03": {
+   "bai": "12.C1.B2",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p1-c04": {
+   "bai": "12.C1.B3",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p1-c05": {
+   "bai": "12.C1.B4",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p1-c06": {
+   "bai": "12.C2.B6",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p1-c07": {
+   "bai": "12.C2.B7",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p1-c08": {
+   "bai": "12.C2.B8",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p1-c09": {
+   "bai": "12.C3.B9",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p1-c10": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p1-c11": {
+   "bai": "12.C3.B10",
+   "muc": "B",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p1-c12": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p2-c01": {
+   "bai": "12.C1.B1",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B3",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B4",
+     "muc": "B"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p2-c02": {
+   "bai": "12.C1.B5",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C1.B5",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B1",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C1.B5",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p2-c03": {
+   "bai": "12.C2.B8",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C2.B7",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C2.B8",
+     "muc": "V"
+    }
+   ],
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p2-c04": {
+   "bai": "12.C3.B10",
+   "muc": "H",
+   "items": [
+    {
+     "bai": "12.C3.B9",
+     "muc": "B"
+    },
+    {
+     "bai": "12.C3.B9",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    },
+    {
+     "bai": "12.C3.B10",
+     "muc": "H"
+    }
+   ],
+   "doTinCay": "trung_binh",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p3-c01": {
+   "bai": "12.C3.B9",
+   "muc": "H",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p3-c02": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p3-c03": {
+   "bai": "12.C1.B5",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p3-c04": {
+   "bai": "12.C2.B6",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p3-c05": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  },
+  "k12_de18-p3-c06": {
+   "bai": "12.C2.B8",
+   "muc": "V",
+   "items": null,
+   "doTinCay": "cao",
+   "canDuyet": false,
+   "ghiChu": null
+  }
+ }
+}

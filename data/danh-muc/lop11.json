@@ -1,0 +1,266 @@
+{
+ "lop": 11,
+ "ten": "Toán 11 - Học kì 1 (bản nháp theo SGK Kết nối tri thức, chờ giáo viên thay)",
+ "ghichu": "tukhoa: từ khóa mạnh (3 điểm); tukhoaPhu: từ khóa yếu (1 điểm). Từ khóa so khớp chữ thường trên lời đề và mã TeX; viết 're:' ở đầu để dùng biểu thức chính quy. loaiCau: các loại câu dùng trong ma trận của khối; cauTruc: số câu chuẩn mỗi loại (để cảnh báo).",
+ "loaiCau": [
+  "TN",
+  "DS",
+  "TLN",
+  "TL"
+ ],
+ "cauTruc": {
+  "TN": 12,
+  "DS": 3,
+  "TLN": 2,
+  "TL": 3
+ },
+ "chuong": [
+  {
+   "ma": "11.C1",
+   "ten": "Chương I. Hàm số lượng giác và phương trình lượng giác",
+   "bai": [
+    {
+     "ma": "11.C1.B1",
+     "ten": "Bài 1. Giá trị lượng giác của góc lượng giác",
+     "tukhoa": [
+      "radian",
+      "góc lượng giác",
+      "đường tròn lượng giác",
+      "độ dài cung",
+      "^\\circ"
+     ],
+     "tukhoaPhu": [
+      "giá trị lượng giác",
+      "số đo",
+      "\\alpha"
+     ]
+    },
+    {
+     "ma": "11.C1.B2",
+     "ten": "Bài 2. Công thức lượng giác",
+     "tukhoa": [
+      "nhân đôi",
+      "công thức cộng",
+      "biến đổi tích",
+      "biến đổi tổng",
+      "re:\\\\(sin|cos)\\s*2\\s*\\\\?[a-z]",
+      "re:\\\\(sin|cos)\\s*\\\\left\\(\\s*[a-z]\\s*[+-]"
+     ],
+     "tukhoaPhu": [
+      "đẳng thức",
+      "rút gọn"
+     ]
+    },
+    {
+     "ma": "11.C1.B3",
+     "ten": "Bài 3. Hàm số lượng giác",
+     "tukhoa": [
+      "hàm số chẵn",
+      "hàm số lẻ",
+      "tuần hoàn",
+      "chu kì",
+      "chu kỳ",
+      "tập giá trị",
+      "tập xác định",
+      "điều kiện xác định"
+     ],
+     "tukhoaPhu": [
+      "re:y\\s*=\\s*-?\\d*\\s*\\\\(sin|cos|tan|cot)",
+      "đồ thị hàm số"
+     ]
+    },
+    {
+     "ma": "11.C1.B4",
+     "ten": "Bài 4. Phương trình lượng giác cơ bản",
+     "tukhoa": [
+      "phương trình lượng giác",
+      "k2\\pi",
+      "k\\pi",
+      "re:\\\\(sin|cos|tan|cot)\\s*[^$]*=\\s*-?\\\\?d?frac"
+     ],
+     "tukhoaPhu": [
+      "nghiệm",
+      "phương trình"
+     ]
+    }
+   ]
+  },
+  {
+   "ma": "11.C2",
+   "ten": "Chương II. Dãy số. Cấp số cộng và cấp số nhân",
+   "bai": [
+    {
+     "ma": "11.C2.B5",
+     "ten": "Bài 5. Dãy số",
+     "tukhoa": [
+      "dãy số tăng",
+      "dãy số giảm",
+      "bị chặn",
+      "số hạng tổng quát",
+      "dãy số"
+     ],
+     "tukhoaPhu": [
+      "u_n",
+      "u_1"
+     ]
+    },
+    {
+     "ma": "11.C2.B6",
+     "ten": "Bài 6. Cấp số cộng",
+     "tukhoa": [
+      "cấp số cộng",
+      "công sai"
+     ],
+     "tukhoaPhu": []
+    },
+    {
+     "ma": "11.C2.B7",
+     "ten": "Bài 7. Cấp số nhân",
+     "tukhoa": [
+      "cấp số nhân",
+      "công bội"
+     ],
+     "tukhoaPhu": []
+    }
+   ]
+  },
+  {
+   "ma": "11.C3",
+   "ten": "Chương III. Các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm",
+   "bai": [
+    {
+     "ma": "11.C3.B8",
+     "ten": "Bài 8. Mẫu số liệu ghép nhóm",
+     "tukhoa": [
+      "ghép nhóm",
+      "giá trị đại diện",
+      "độ dài nhóm",
+      "mẫu số liệu"
+     ],
+     "tukhoaPhu": [
+      "tần số",
+      "nhóm"
+     ]
+    },
+    {
+     "ma": "11.C3.B9",
+     "ten": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+     "tukhoa": [
+      "số trung bình",
+      "trung vị",
+      "mốt",
+      "tứ phân vị"
+     ],
+     "tukhoaPhu": [
+      "ghép nhóm"
+     ]
+    }
+   ]
+  },
+  {
+   "ma": "11.C4",
+   "ten": "Chương IV. Quan hệ song song trong không gian",
+   "bai": [
+    {
+     "ma": "11.C4.B10",
+     "ten": "Bài 10. Đường thẳng và mặt phẳng trong không gian",
+     "tukhoa": [
+      "giao tuyến",
+      "thiết diện",
+      "đồng phẳng",
+      "xác định một mặt phẳng",
+      "giao điểm của đường thẳng",
+      "tứ diện"
+     ],
+     "tukhoaPhu": [
+      "hình chóp",
+      "mặt phẳng"
+     ]
+    },
+    {
+     "ma": "11.C4.B11",
+     "ten": "Bài 11. Hai đường thẳng song song",
+     "tukhoa": [
+      "chéo nhau",
+      "hai đường thẳng song song",
+      "song song với nhau"
+     ],
+     "tukhoaPhu": [
+      "đường trung bình"
+     ]
+    },
+    {
+     "ma": "11.C4.B12",
+     "ten": "Bài 12. Đường thẳng và mặt phẳng song song",
+     "tukhoa": [
+      "song song với mặt phẳng",
+      "song song với mp",
+      "re:\\\\parallel\\s*\\(",
+      "re://\\s*\\("
+     ],
+     "tukhoaPhu": []
+    },
+    {
+     "ma": "11.C4.B13",
+     "ten": "Bài 13. Hai mặt phẳng song song",
+     "tukhoa": [
+      "hai mặt phẳng song song",
+      "lăng trụ",
+      "hình hộp",
+      "re:\\)\\s*\\\\parallel\\s*\\("
+     ],
+     "tukhoaPhu": [
+      "mặt phẳng song song"
+     ]
+    },
+    {
+     "ma": "11.C4.B14",
+     "ten": "Bài 14. Phép chiếu song song",
+     "tukhoa": [
+      "phép chiếu song song",
+      "hình biểu diễn"
+     ],
+     "tukhoaPhu": []
+    }
+   ]
+  },
+  {
+   "ma": "11.C5",
+   "ten": "Chương V. Giới hạn. Hàm số liên tục",
+   "bai": [
+    {
+     "ma": "11.C5.B15",
+     "ten": "Bài 15. Giới hạn của dãy số",
+     "tukhoa": [
+      "giới hạn của dãy",
+      "lùi vô hạn",
+      "re:\\\\lim(\\\\limits)?\\s*_\\{?\\s*n",
+      "re:n\\s*\\\\to"
+     ],
+     "tukhoaPhu": []
+    },
+    {
+     "ma": "11.C5.B16",
+     "ten": "Bài 16. Giới hạn của hàm số",
+     "tukhoa": [
+      "giới hạn của hàm số",
+      "re:x\\s*\\\\to"
+     ],
+     "tukhoaPhu": [
+      "giới hạn",
+      "\\lim"
+     ]
+    },
+    {
+     "ma": "11.C5.B17",
+     "ten": "Bài 17. Hàm số liên tục",
+     "tukhoa": [
+      "liên tục",
+      "gián đoạn"
+     ],
+     "tukhoaPhu": []
+    }
+   ]
+  }
+ ]
+}

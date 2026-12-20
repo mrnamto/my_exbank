@@ -1,0 +1,441 @@
+% Nguon: So GD&DT An Giang - Cum so 07 - De so 01 - De on tap cuoi hoc ki 1 khoi 12, mon Toan, nam hoc 2026-2027, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Cho hàm số $y=x^3+3x+2$. Mệnh đề nào dưới đây là \textbf{đúng?}
+\choice
+{Hàm số nghịch biến trên khoảng $(-\infty;0)$ và đồng biến trên khoảng $(0;+\infty)$}
+{\True Hàm số đồng biến trên khoảng $(-\infty;+\infty)$}
+{Hàm số nghịch biến trên khoảng $(-\infty;+\infty)$}
+{Hàm số đồng biến trên khoảng $(-\infty;0)$ và nghịch biến trên khoảng $(0;+\infty)$}
+\loigiai{
+$y'=3x^2+3>0$ với mọi $x\in\mathbb{R}$ nên hàm số đồng biến trên khoảng $(-\infty;+\infty)$.
+}
+\end{ex}
+
+\begin{ex}
+Thời gian hoàn thành giải chạy của các vận động viên được cho như bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+Thời gian (phút) & $[15;20)$ & $[20;25)$ & $[25;30)$ & $[30;35)$ \\\hline
+Số vận động viên & $7$ & $11$ & $4$ & $6$ \\\hline
+\end{tabular}
+\end{center}
+Nhóm chứa tứ phân vị thứ ba là nhóm nào sau đây?
+\choice
+{$[15;20)$}
+{$[20;25)$}
+{\True $[25;30)$}
+{$[30;35)$}
+\loigiai{
+Cỡ mẫu $n=7+11+4+6=28$, $\dfrac{3n}{4}=21$.\\
+Tần số tích lũy: $7$; $18$; $22$; $28$. Vì $18<21\le22$ nên nhóm chứa $Q_3$ là $[25;30)$.
+}
+\end{ex}
+
+\begin{ex}
+Đường cong của hình vẽ là đồ thị của hàm số nào dưới đây?
+\begin{center}
+\begin{tikzpicture}[scale=0.45,line join=round,font=\scriptsize]
+\useasboundingbox (-4.6,-4.6) rectangle (4.6,4.8);
+\draw[->] (-4.5,0)--(4.5,0) node[below] {$x$};
+\draw[->] (0,-4.5)--(0,4.6) node[right] {$y$};
+\foreach \t in {-4,-3,-2,-1,1,2,3,4} {\draw (\t,0.1)--(\t,-0.1); \draw (0.1,\t)--(-0.1,\t);}
+\node[below left] at (0,0) {$O$};
+\node[left] at (0,4) {$4$};
+\node[left] at (0,2) {$2$};
+\node[right] at (0,-2) {$-2$};
+\node[right] at (0,-4) {$-4$};
+\draw[thin] (-4.5,1)--(4.5,1);
+\draw[thin,dashed] (-1,-4.5)--(-1,4.5);
+\draw[thick,smooth,samples=60,domain=-4.5:-1.45] plot (\x,{(\x-1)/(\x+1)});
+\draw[thick,smooth,samples=60,domain=-0.65:4.5] plot (\x,{(\x-1)/(\x+1)});
+\end{tikzpicture}
+\end{center}
+\choice
+{$y=x^3-3x^2$}
+{$y=\dfrac{x^2+3x+1}{x+3}$}
+{$y=\dfrac{-2x+1}{2x+2}$}
+{\True $y=\dfrac{x-1}{x+1}$}
+\loigiai{
+Đồ thị có tiệm cận đứng $x=-1$, tiệm cận ngang $y=1$, cắt trục $Ox$ tại điểm có hoành độ $1$ và cắt trục $Oy$ tại điểm có tung độ $-1$.\\
+Hàm số $y=\dfrac{x-1}{x+1}$ có tiệm cận đứng $x=-1$, tiệm cận ngang $y=1$, $y(0)=-1$, $y(1)=0$. Thỏa mãn.\\
+Phương án C có tiệm cận ngang $y=-1$; phương án A, B không có tiệm cận ngang. Loại.
+}
+\end{ex}
+
+\begin{ex}
+Mỗi ngày bác Hương đều đi bộ để rèn luyện sức khỏe. Quãng đường đi bộ mỗi ngày (đơn vị: km) của bác Hương trong $20$ ngày được thống kê lại ở bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+Quãng đường (km) & $[2{,}7;3{,}0)$ & $[3{,}0;3{,}3)$ & $[3{,}3;3{,}6)$ & $[3{,}6;3{,}9)$ & $[3{,}9;4{,}2)$ & \\\hline
+Số ngày & $3$ & $6$ & $5$ & $4$ & $2$ & $\mathrm{N}=20$ \\\hline
+\end{tabular}
+\end{center}
+Phương sai của mẫu số liệu ghép nhóm trên gần nhất với số nào sau đây?
+\choice
+{$3{,}39$}
+{$0{,}36$}
+{\True $0{,}13$}
+{$11{,}62$}
+\loigiai{
+Giá trị đại diện: $2{,}85$; $3{,}15$; $3{,}45$; $3{,}75$; $4{,}05$.\\
+$\overline{x}=\dfrac{3\cdot2{,}85+6\cdot3{,}15+5\cdot3{,}45+4\cdot3{,}75+2\cdot4{,}05}{20}=3{,}39$.\\
+$s^2=\dfrac{3\cdot2{,}85^2+6\cdot3{,}15^2+5\cdot3{,}45^2+4\cdot3{,}75^2+2\cdot4{,}05^2}{20}-3{,}39^2=0{,}1314\approx0{,}13$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ có đồ thị hàm số như hình vẽ dưới đây.
+\begin{center}
+\begin{tikzpicture}[scale=0.45,line join=round,font=\scriptsize]
+\useasboundingbox (-3,-3.7) rectangle (5,7.3);
+\draw[->] (-3,0)--(5,0) node[below] {$x$};
+\draw[->] (0,-3.6)--(0,7.2) node[left] {$y$};
+\node[below right] at (0,0) {$O$};
+\draw[dashed,thin] (-2,0)--(-2,-3)--(0,-3);
+\draw[dashed,thin] (0,1)--(2,1)--(2,0);
+\draw[dashed,thin] (0,6)--(4,6)--(4,0);
+\node[above left] at (-2,0) {$-2$};
+\node[below] at (2,0) {$2$};
+\node[below] at (4,0) {$4$};
+\node[left] at (0,6) {$6$};
+\node[above left] at (0,2) {$2$};
+\node[left] at (0,1) {$1$};
+\node[right] at (0,-3) {$-3$};
+\draw[thick,smooth,samples=80,domain=-2.12:4.15] plot (\x,{0.25*\x*\x*\x-0.75*\x*\x+2});
+\fill (-2,-3) circle (2.5pt) (2,1) circle (2.5pt) (4,6) circle (2.5pt);
+\end{tikzpicture}
+\end{center}
+Giá trị lớn nhất và giá trị nhỏ nhất của hàm số trên đoạn $[0;4]$ lần lượt là $M,m$. Tính $M+2m$
+\choice
+{$6$}
+{$1$}
+{\True $8$}
+{$-7$}
+\loigiai{
+Từ đồ thị, trên đoạn $[0;4]$: $M=f(4)=6$, $m=f(2)=1$.\\
+Vậy $M+2m=6+2\cdot1=8$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình hộp $ABCD.A'B'C'D'$. Tổng $\overrightarrow{AB}+\overrightarrow{BB'}+\overrightarrow{A'D'}$ bằng
+\begin{center}
+\begin{tikzpicture}[scale=0.8,line join=round,font=\scriptsize]
+\useasboundingbox (-0.4,-0.3) rectangle (4,2.8);
+\coordinate (D) at (0,0);
+\coordinate (C) at (3,0);
+\coordinate (C1) at (3,1.8);
+\coordinate (D1) at (0,1.8);
+\coordinate (A) at (0.6,0.7);
+\coordinate (B) at (3.6,0.7);
+\coordinate (A1) at (0.6,2.5);
+\coordinate (B1) at (3.6,2.5);
+\draw[blue,thick] (D)--(C)--(C1)--(D1)--cycle (D1)--(A1)--(B1)--(C1) (C)--(B)--(B1);
+\draw[blue,thick,dashed] (D)--(A)--(B) (A)--(A1);
+\node[left] at (D) {$D$};
+\node[below right] at (C) {$C$};
+\node[above right] at (C1) {$C'$};
+\node[left] at (D1) {$D'$};
+\node[left] at (A) {$A$};
+\node[right] at (B) {$B$};
+\node[above left] at (A1) {$A'$};
+\node[right] at (B1) {$B'$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$\overrightarrow{0}$}
+{$\overrightarrow{A'C}$}
+{\True $\overrightarrow{AC'}$}
+{$\overrightarrow{AD'}$}
+\loigiai{
+Vì $A'B'C'D'$ là hình bình hành nên $\overrightarrow{A'D'}=\overrightarrow{B'C'}$.\\
+Do đó $\overrightarrow{AB}+\overrightarrow{BB'}+\overrightarrow{A'D'}=\overrightarrow{AB}+\overrightarrow{BB'}+\overrightarrow{B'C'}=\overrightarrow{AC'}$.
+}
+\end{ex}
+
+\begin{ex}
+Tiệm cận đứng của đồ thị hàm số $y=\dfrac{3x+2}{x-2}$ là đường thẳng có phương trình:
+\choice
+{$y=3$}
+{\True $x=2$}
+{$y=2$}
+{$x=3$}
+\loigiai{
+$\lim\limits_{x\to2^+}\dfrac{3x+2}{x-2}=+\infty$ nên đường thẳng $x=2$ là tiệm cận đứng của đồ thị hàm số.
+}
+\end{ex}
+
+\begin{ex}
+Kết quả đo chiều cao của $45$ học sinh lớp $12A$ được thống kê như sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Chiều cao (cm) & $[155;160)$ & $[160;165)$ & $[165;170)$ & $[170;175)$ & $[175;180)$ \\\hline
+Số học sinh & $10$ & $18$ & $9$ & $5$ & $3$ \\\hline
+\end{tabular}
+\end{center}
+Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng
+\choice
+{\True $25$}
+{$35$}
+{$30$}
+{$20$}
+\loigiai{
+Khoảng biến thiên $R=180-155=25$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho hai véc-tơ $\overrightarrow{a}=(-1;3;-2)$ và $\overrightarrow{b}=(-2;0;3)$. Tọa độ của véc-tơ $\overrightarrow{b}-\overrightarrow{a}$ là
+\choice
+{$(-1;-3;1)$}
+{$(1;3;-5)$}
+{\True $(-1;-3;5)$}
+{$(-3;3;1)$}
+\loigiai{
+$\overrightarrow{b}-\overrightarrow{a}=(-2+1;0-3;3+2)=(-1;-3;5)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho $\overrightarrow{u}=2\overrightarrow{i}+\overrightarrow{k}$. Toạ độ của vectơ $\overrightarrow{u}$ là
+\choice
+{$(2;1;0)$}
+{\True $(2;0;1)$}
+{$(-2;0;-1)$}
+{$(-2;-1;0)$}
+\loigiai{
+$\overrightarrow{u}=2\overrightarrow{i}+0\cdot\overrightarrow{j}+1\cdot\overrightarrow{k}$ nên $\overrightarrow{u}=(2;0;1)$.
+}
+\end{ex}
+
+\begin{ex}
+Kết quả thi đấu môn ném bóng của $100$ học sinh khối 12 được thống kê lại ở bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Cự li (m) & $[19;19{,}5)$ & $[19{,}5;20)$ & $[20;20{,}5)$ & $[20{,}5;21)$ & $[21;21{,}5)$ \\\hline
+Tần số & $13$ & $45$ & $24$ & $12$ & $6$ \\\hline
+\end{tabular}
+\end{center}
+Số trung bình của mẫu số liệu ghép nhóm là
+\choice
+{\True $20{,}015$}
+{$100$}
+{$21$}
+{$2001{,}5$}
+\loigiai{
+Giá trị đại diện: $19{,}25$; $19{,}75$; $20{,}25$; $20{,}75$; $21{,}25$.\\
+$\overline{x}=\dfrac{13\cdot19{,}25+45\cdot19{,}75+24\cdot20{,}25+12\cdot20{,}75+6\cdot21{,}25}{100}=20{,}015$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ có đồ thị là đường cong trong hình vẽ. Giá trị cực tiểu của hàm số bằng:
+\begin{center}
+\begin{tikzpicture}[scale=0.5,line join=round,font=\scriptsize]
+\useasboundingbox (-4.6,-3) rectangle (6.2,3.3);
+\draw[->,blue] (-4.6,0)--(6,0);
+\draw[->,blue] (0,-3)--(0,3.2);
+\draw[dotted] (-3,0)--(-3,2)--(0,2);
+\draw[dotted] (-1,0)--(-1,-2)--(0,-2);
+\node[below] at (-3,0) {$-3$};
+\node[above] at (-1,0) {$-1$};
+\node[above right] at (1,0) {$1$};
+\node[below left] at (0,0) {$0$};
+\node[right] at (0,2) {$2$};
+\node[below right] at (0,-2) {$-2$};
+\draw[blue,thick,smooth,samples=30,domain=-3.45:-3] plot (\x,{2-25*(\x+3)*(\x+3)});
+\draw[blue,thick,smooth,samples=60,domain=-3:-1] plot (\x,{2*cos(90*(\x+3))});
+\draw[blue,thick,smooth,samples=60,domain=-1:1] plot (\x,{-0.85-1.15*cos(90*(\x+1))});
+\draw[blue,thick,smooth,samples=30,domain=1:1.6] plot (\x,{0.3-8*(\x-1)*(\x-1)});
+\end{tikzpicture}
+\end{center}
+\choice
+{\True $-2$}
+{$-3$}
+{$2$}
+{$-1$}
+\loigiai{
+Từ đồ thị, hàm số đạt cực tiểu tại $x=-1$ và giá trị cực tiểu là $y_{CT}=-2$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Cho hàm số $y=f(x)=x^3-3x-2$ có đồ thị $(C)$
+\choiceTF
+{\True Hàm số nghịch biến trên khoảng $(-1;1)$}
+{Điểm $M(-1;3)\in(C)$}
+{\True Giá trị nhỏ nhất của hàm số trên đoạn $[-1;1]$ bằng $-4$}
+{Giá trị cực tiểu của hàm số là $y_{CT}=1$}
+\loigiai{
+$f'(x)=3x^2-3=0\Leftrightarrow x=\pm1$.\\
+a) \textbf{Đúng}. $f'(x)<0$ với mọi $x\in(-1;1)$ nên hàm số nghịch biến trên $(-1;1)$.\\
+b) \textbf{Sai}. $f(-1)=-1+3-2=0\ne3$ nên $M\notin(C)$.\\
+c) \textbf{Đúng}. $f(-1)=0$, $f(1)=1-3-2=-4$. Vậy $\min\limits_{[-1;1]}f(x)=-4$.\\
+d) \textbf{Sai}. $f'(x)$ đổi dấu từ âm sang dương tại $x=1$ nên $y_{CT}=f(1)=-4$.
+}
+\end{ex}
+
+\begin{ex}
+Kết quả kiểm tra cuối kỳ môn Toán của học sinh lớp 12A được cho ở mẫu số liệu ghép nhóm như sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Điểm số} & $[0;2)$ & $[2;4)$ & $[4;6)$ & $[6;8)$ & $[8;10)$ \\\hline
+Lớp 12A & $3$ & $5$ & $5$ & $25$ & $2$ \\\hline
+\end{tabular}
+\end{center}
+\choiceTF
+{Giá trị đại diện của nhóm $[6;8)$ là $25$}
+{\True Giả sử độ lệch chuẩn của mẫu số liệu lớp 12B là $2{,}13$. Nếu so sánh theo độ lệch chuẩn thì điểm kiểm tra cuối kỳ của học sinh lớp 12A ít phân tán hơn lớp 12B}
+{Độ lệch chuẩn của mẫu số liệu lớp 12A là: $2{,}04$ \textit{(làm tròn đến hàng phần trăm)}}
+{\True Trung bình điểm kiểm tra của lớp 12A là $5{,}9$}
+\loigiai{
+Cỡ mẫu $n=40$. Giá trị đại diện các nhóm: $1$; $3$; $5$; $7$; $9$.\\
+a) \textbf{Sai}. Giá trị đại diện của nhóm $[6;8)$ là $\dfrac{6+8}{2}=7$.\\
+d) \textbf{Đúng}. $\overline{x}=\dfrac{3\cdot1+5\cdot3+5\cdot5+25\cdot7+2\cdot9}{40}=\dfrac{236}{40}=5{,}9$.\\
+c) \textbf{Sai}. $s^2=\dfrac{3\cdot1^2+5\cdot3^2+5\cdot5^2+25\cdot7^2+2\cdot9^2}{40}-5{,}9^2=39-34{,}81=4{,}19$, nên $s=\sqrt{4{,}19}\approx2{,}05$.\\
+b) \textbf{Đúng}. $2{,}05<2{,}13$ nên điểm của lớp 12A ít phân tán hơn lớp 12B.
+}
+\end{ex}
+
+\begin{ex}
+Một ống dẫn nước $OAB$ được cố định vào một bức tường đồng thời được đặt trong hệ tọa độ $Oxyz$ và có các kích thước như hình vẽ.
+\begin{center}
+\begin{tikzpicture}[x={(-0.42cm,-0.26cm)},y={(0.5cm,0cm)},z={(0cm,0.28cm)},line join=round,font=\scriptsize]
+\useasboundingbox (-3.3cm,-2.6cm) rectangle (6.6cm,2.5cm);
+\coordinate (O) at (0,0,0);
+\coordinate (C) at (4,0,5);
+\coordinate (A) at (0,10,0);
+\coordinate (B) at (3,10,-5.196);
+\coordinate (B0) at (3,10,0);
+\fill[gray!20] (-1,0,-4)--(6.5,0,-4)--(6.5,0,6.5)--(-1,0,6.5)--cycle;
+\draw (-1,0,-4)--(6.5,0,-4)--(6.5,0,6.5)--(-1,0,6.5)--cycle;
+\draw[->] (O)--(7.6,0,0) node[left] {$x$};
+\draw[->] (O)--(0,0,8.3) node[left] {$z$};
+\draw[->] (A)--(0,12.4,0) node[below] {$y$};
+\draw[very thick] (O)--(A)--(B);
+\draw (C)--(B);
+\draw[dashed] (A)--(B0)--(B);
+\draw[dashed] (C)--(4,0,0) (C)--(0,0,5);
+\fill (O) circle (1.3pt) (A) circle (1.3pt) (B) circle (1.3pt) (C) circle (1.3pt);
+\node[above right] at (O) {$O$};
+\node[left] at (C) {$C$};
+\node[above right] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[above] at (0,5,0) {$10$ dm};
+\node[right] at (1.5,10,-2.6) {$6$ dm};
+\node[above right] at (2,0,5.4) {$4$ dm};
+\node[left] at (4,0,2.5) {$5$ dm};
+\node[below left] at (1.1,10,-0.6) {$60^\circ$};
+\end{tikzpicture}
+\end{center}
+\textbf{\textit{Lưu ý: Các kích thước trong hình mô phỏng có thể không đúng tỉ lệ thực tế}}\\
+Đoạn ống $OA$ nằm trên tia $Oy$ (vuông góc với tường), có chiều dài $OA=10dm$. Đoạn ống $AB$ nối tiếp với $OA$, có chiều dài bằng $6$ $dm$. Ống $AB$ vuông góc với $OA$ và hướng xuống dưới, tạo với mặt phẳng nằm ngang $(Oxy)$ một góc $60^0$. Đầu $B$ của ống nước được giữ cố định bởi một thanh sắt nối với điểm $C$ trên tường. Biết điểm $C(4;0;5)$. (Đơn vị trên các trục là $dm$).
+\choiceTF
+{\True Tọa độ của điểm $A(0;10;0)$}
+{\True Hình chiếu vuông góc của điểm $B$ lên mặt phẳng $(Oyz)$ là điểm $H\left(0;10;-3\sqrt{3}\right)$}
+{Độ dài thanh sắt $BC$ là $14{,}1$ $dm$}
+{Tọa độ của vectơ $\overrightarrow{AC}=(5;10;4)$}
+\loigiai{
+a) \textbf{Đúng}. $A$ thuộc tia $Oy$ và $OA=10$ nên $A(0;10;0)$.\\
+b) \textbf{Đúng}. $AB\perp Oy$ nên $\overrightarrow{AB}$ có hoành độ thứ hai bằng $0$. $AB$ hướng xuống và tạo với $(Oxy)$ góc $60^\circ$ nên độ hạ cao là $6\sin60^\circ=3\sqrt{3}$, hình chiếu của $AB$ trên $(Oxy)$ dài $6\cos60^\circ=3$ (hướng theo chiều dương $Ox$, cùng phía với điểm $C(4;0;5)$ mà thanh sắt nối tới).\\
+Suy ra $B\left(3;10;-3\sqrt{3}\right)$, hình chiếu của $B$ lên $(Oyz)$ là $H\left(0;10;-3\sqrt{3}\right)$.\\
+c) \textbf{Sai}. $\overrightarrow{BC}=\left(1;-10;5+3\sqrt{3}\right)$, $BC=\sqrt{1+100+\left(5+3\sqrt{3}\right)^2}\approx14{,}3$ $dm$.\\
+d) \textbf{Sai}. $\overrightarrow{AC}=(4;-10;5)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)=\dfrac{x^2-2x+4}{x-1}$ có đồ thị $(C)$.
+\choiceTF
+{Đồ thị hàm số $f(x)$ có đường tiệm cận xiên là $y=x-3$}
+{\True Tâm đối xứng của đồ thị hàm số là $I(1;0)$}
+{\True Đồ thị $(C)$ có đường tiệm cận đứng $x=1$}
+{\True Một cơ sở sản xuất sữa có chi phí trung bình để sản xuất một sản phẩm được xác định bởi công thức $f(x)$ (nghìn đồng), trong đó $x$ (đơn vị nghìn sản phẩm) là sản lượng mỗi ngày, với $x>1$. Để chi phí trung bình trên mỗi sản phẩm thấp nhất, cơ sở cần sản xuất khoảng $2732$ sản phẩm mỗi ngày (làm tròn kết quả đến hàng đơn vị)}
+\loigiai{
+$f(x)=x-1+\dfrac{3}{x-1}$.\\
+a) \textbf{Sai}. $\lim\limits_{x\to\pm\infty}\left[f(x)-(x-1)\right]=0$ nên tiệm cận xiên là $y=x-1$.\\
+c) \textbf{Đúng}. $\lim\limits_{x\to1^+}f(x)=+\infty$ nên $x=1$ là tiệm cận đứng.\\
+b) \textbf{Đúng}. Tâm đối xứng là giao của hai tiệm cận $x=1$ và $y=x-1$, tức $I(1;0)$.\\
+d) \textbf{Đúng}. Với $x>1$: $f'(x)=1-\dfrac{3}{(x-1)^2}=0\Leftrightarrow x=1+\sqrt{3}$; $f'(x)$ đổi dấu từ âm sang dương tại đó nên $f(x)$ nhỏ nhất khi $x=1+\sqrt{3}\approx2{,}732$ (nghìn sản phẩm), tức khoảng $2732$ sản phẩm.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Tại một khu vực sản xuất nông nghiệp thuộc vùng Tứ giác Long Xuyên, tỉnh An Giang, do ảnh hưởng của mưa lớn và dòng chảy từ thượng nguồn, độ sâu của nước trong một tuyến kênh nội đồng thay đổi theo thời gian. Theo dự báo, trong $20$ giờ kể từ $8$ giờ sáng, độ sâu của nước trong kênh được mô hình hóa bởi hàm số $h(t)=1{,}5+0{,}06t+0{,}0125t^2-\dfrac{t^3}{1200}\ (0\le t\le20)$, trong đó $h(t)$ tính bằng mét và $t$ tính bằng giờ. Theo phương án điều tiết nước, đơn vị quản lý dự kiến mở cống khi độ sâu của nước trong kênh đạt giá trị lớn nhất theo dự báo. Để các hộ dân chủ động bảo vệ diện tích hoa màu, đơn vị quản lý cần thông báo trước thời điểm mở cống $5$ giờ. Hỏi đơn vị quản lý cần thông báo cho các hộ dân vào lúc mấy giờ?
+\shortans{15}
+\loigiai{
+$h'(t)=0{,}06+0{,}025t-\dfrac{t^2}{400}=0\Leftrightarrow t^2-10t-24=0\Leftrightarrow t=12$ (nhận) hoặc $t=-2$ (loại).\\
+$h(0)=1{,}5$; $h(12)=2{,}58$; $h(20)\approx1{,}03$. Độ sâu lớn nhất khi $t=12$, tức lúc $8+12=20$ giờ.\\
+Thời điểm thông báo: $20-5=15$ giờ.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ tọa độ $Oxyz$, cho ba điểm $A(1;2;-1)$, $B(3;-1;2)$, $C(2;1;3)$. Điểm $M$ thỏa mãn $\overrightarrow{AM}=\overrightarrow{AB}+2\overrightarrow{AC}$. Tính độ dài đoạn thẳng $BM$ (làm tròn kết quả đến hàng phần trăm).
+\shortans{8,49}
+\loigiai{
+$\overrightarrow{AB}=(2;-3;3)$, $\overrightarrow{AC}=(1;-1;4)$ nên $\overrightarrow{AM}=(4;-5;11)$, suy ra $M(5;-3;10)$.\\
+$\overrightarrow{BM}=(2;-2;8)$, $BM=\sqrt{4+4+64}=\sqrt{72}\approx8{,}49$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình lập phương $(ABCD.A'B'C'D')$ có cạnh bằng $4$. Tính tích vô hướng $\overrightarrow{AC}.\overrightarrow{B'C}$.
+\shortans{16}
+\loigiai{
+Chọn hệ trục với $A(0;0;0)$, $B(4;0;0)$, $D(0;4;0)$, $A'(0;0;4)$. Khi đó $C(4;4;0)$, $B'(4;0;4)$.\\
+$\overrightarrow{AC}=(4;4;0)$, $\overrightarrow{B'C}=(0;4;-4)$.\\
+$\overrightarrow{AC}\cdot\overrightarrow{B'C}=0+16+0=16$.
+}
+\end{ex}
+
+\begin{ex}
+Hàm số $y=(x+1).e^x$ đạt giá trị nhỏ nhất là $-\dfrac{a}{e^b}$ với a, b $\in$ N. Tính $a+b$.
+\shortans{3}
+\loigiai{
+$y'=e^x+(x+1)e^x=(x+2)e^x=0\Leftrightarrow x=-2$.\\
+$y'<0$ trên $(-\infty;-2)$, $y'>0$ trên $(-2;+\infty)$ nên $\min\limits_{\mathbb{R}}y=y(-2)=-e^{-2}=-\dfrac{1}{e^2}$.\\
+Vậy $a=1$, $b=2$, $a+b=3$.
+}
+\end{ex}
+
+\begin{ex}
+Thời gian hoàn thành bài kiểm tra môn Toán của học sinh lớp 12A được cho trong bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Thời gian (phút) & $[25;30)$ & $[30;35)$ & $[35;40)$ & $[40;45)$ & $[45;50)$ \\\hline
+Số học sinh & $9$ & $17$ & $8$ & $6$ & $5$ \\\hline
+\end{tabular}
+\end{center}
+Hãy xác định khoảng tứ phân vị của mẫu số liệu ghép nhóm trên \textit{(kết quả làm tròn đến hàng phần mười)}.
+\shortans{9,2}
+\loigiai{
+Cỡ mẫu $n=45$. Tần số tích lũy: $9$; $26$; $34$; $40$; $45$.\\
+$\dfrac{n}{4}=11{,}25$ nên $Q_1$ thuộc nhóm $[30;35)$: $Q_1=30+\dfrac{11{,}25-9}{17}\cdot5\approx30{,}662$.\\
+$\dfrac{3n}{4}=33{,}75$ nên $Q_3$ thuộc nhóm $[35;40)$: $Q_3=35+\dfrac{33{,}75-26}{8}\cdot5\approx39{,}844$.\\
+$\Delta_Q=Q_3-Q_1\approx9{,}2$.
+}
+\end{ex}
+
+\begin{ex}
+Tại một cánh đồng ở An Giang, một thiết bị bay không người lái (drone) được sử dụng để khảo sát tình hình sinh trưởng của cây lúa. Trong hệ tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), thiết bị xuất phát từ vị trí $A(10;20;5)$, bay theo hướng của vectơ $\overrightarrow{u}=(3;4;0)$ một quãng đường $50m$, sau đó bay thẳng đứng lên cao thêm $10m$ đến vị trí $B$. Tính khoảng cách từ vị trí $B$ đến vị trí xuất phát $A$ (làm tròn kết quả đến hàng đơn vị).
+\shortans{51}
+\loigiai{
+$|\overrightarrow{u}|=5$ nên vectơ dịch chuyển $50m$ theo hướng $\overrightarrow{u}$ là $10\overrightarrow{u}=(30;40;0)$; bay lên thêm $10m$ là dịch chuyển $(0;0;10)$.\\
+$\overrightarrow{AB}=(30;40;10)$, $AB=\sqrt{900+1600+100}=\sqrt{2600}\approx51$ (m).
+}
+\end{ex}

@@ -1,0 +1,394 @@
+% Nguon: So GD&DT An Giang - Cum so 05 - De on tap cuoi hoc ki 1 khoi 11 (co dap an gach chan), mon Toan, nam hoc 2026-2027, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M,N$ lần lượt là trung điểm của $SA,SB$ (\textit{hình bên dưới}). Mặt phẳng $(MNO)$ song song với mặt phẳng nào sau đây?
+\begin{center}
+\begin{tikzpicture}[scale=1.1,line join=round]
+\useasboundingbox (-1.2,1.0) rectangle (4.8,4.7);
+\coordinate (S) at (0.9,4.3);
+\coordinate (A) at (1,2.35);
+\coordinate (B) at (4.3,2.35);
+\coordinate (C) at (2.8,1.3);
+\coordinate (D) at (-0.8,1.3);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (M) at ($(S)!0.5!(A)$);
+\coordinate (N) at ($(S)!0.5!(B)$);
+\draw (S)--(D)--(C)--(B)--cycle (S)--(C);
+\draw[dashed] (S)--(A) (D)--(A)--(B) (A)--(C) (B)--(D) (M)--(N)--(O)--cycle;
+\foreach \p/\g in {S/above,A/above left,B/right,C/below,D/below left,O/below,M/left,N/above right}
+  {\fill (\p) circle (1pt); \node[\g] at (\p) {$\p$};}
+\end{tikzpicture}
+\end{center}
+\choice
+{$(SAD)$}
+{$(ABCD)$}
+{\True $(SCD)$}
+{$(SBC)$}
+\loigiai{
+$MN$ là đường trung bình của tam giác $SAB$ nên $MN\parallel AB\parallel CD$, suy ra $MN\parallel(SCD)$.\\
+$MO$ là đường trung bình của tam giác $SAC$ ($O$ là trung điểm $AC$) nên $MO\parallel SC$, suy ra $MO\parallel(SCD)$.\\
+Mặt phẳng $(MNO)$ chứa hai đường thẳng cắt nhau $MN$, $MO$ cùng song song với $(SCD)$ nên $(MNO)\parallel(SCD)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang hai đáy $AB,CD$ (\textit{hình bên}). Khẳng định nào sau đây đúng?
+\begin{center}
+\begin{tikzpicture}[scale=0.85,line join=round]
+\useasboundingbox (-2.5,-0.5) rectangle (2.5,3.4);
+\coordinate (S) at (0,3);
+\coordinate (A) at (-2,1);
+\coordinate (B) at (2,1);
+\coordinate (C) at (0.8,0);
+\coordinate (D) at (-0.8,0);
+\draw (S)--(A)--(D)--(C)--(B)--cycle (S)--(D) (S)--(C);
+\draw[dashed] (A)--(B);
+\foreach \p/\g in {S/above,A/left,B/right,C/below,D/below}
+  {\fill (\p) circle (1pt); \node[\g] at (\p) {$\p$};}
+\end{tikzpicture}
+\end{center}
+\choice
+{$AD\parallel SB$}
+{$SA\parallel CD$}
+{\True $AB\parallel CD$}
+{$SA\parallel SC$}
+\loigiai{
+$ABCD$ là hình thang có hai đáy $AB$, $CD$ nên $AB\parallel CD$.\\
+Các cặp $AD$ và $SB$; $SA$ và $CD$ chéo nhau; $SA$ và $SC$ cắt nhau tại $S$.
+}
+\end{ex}
+
+\begin{ex}
+Cho giới hạn $\lim\limits_{x\to 2}\dfrac{x^3+ax+b}{x^2-4}=\dfrac{9}{4}$, với $a,b\in\mathbb{Z}$. Tính $S=a^2+b^2$.
+\choice
+{\True $S=13$}
+{$S=11$}
+{$S=25$}
+{$S=5$}
+\loigiai{
+Mẫu số dần về $0$ khi $x\to 2$ nên để giới hạn hữu hạn thì $8+2a+b=0\Rightarrow b=-8-2a$.\\
+Khi đó $x^3+ax+b=x^3-8+a(x-2)=(x-2)\left(x^2+2x+4+a\right)$ nên
+$\lim\limits_{x\to 2}\dfrac{x^2+2x+4+a}{x+2}=\dfrac{12+a}{4}=\dfrac{9}{4}\Rightarrow a=-3$, $b=-2$.\\
+Vậy $S=a^2+b^2=9+4=13$.
+}
+\end{ex}
+
+\begin{ex}
+Trong hội chợ Tết, một công ty sữa muốn xếp $1000$ hộp sữa theo thứ tự từ trên xuống dưới như sau: Hàng thứ nhất có $1$ hộp sữa, hàng thứ hai có $3$ hộp sữa, hàng thứ ba có $5$ hộp sữa, \ldots\ cứ như thế, số lượng hộp sữa của hàng sau lớn hơn số lượng hộp sữa của hàng trước nó là $2$ hộp sữa (\textit{mô hình như hình dưới}). Nếu xếp đúng theo quy luật trên khi đạt được số hàng nhiều nhất thì sẽ thừa ra bao nhiêu hộp sữa?
+\begin{center}
+\begin{tikzpicture}[scale=0.5]
+\useasboundingbox (-3.7,-0.2) rectangle (3.7,4.2);
+\foreach \r in {1,2,3,4}{
+  \pgfmathtruncatemacro{\k}{2*\r-1}
+  \foreach \i in {1,...,\k}{
+    \pgfmathsetmacro{\xx}{-\k/2+\i-1}
+    \pgfmathsetmacro{\yy}{4-\r}
+    \draw[fill=gray!15] (\xx+0.05,\yy) rectangle (\xx+0.95,\yy+0.95);
+    \draw (\xx+0.05,\yy+0.85)--(\xx+0.95,\yy+0.85);
+  }
+}
+\end{tikzpicture}
+\end{center}
+\choice
+{$61$}
+{$961$}
+{$0$}
+{\True $39$}
+\loigiai{
+Số hộp sữa ở các hàng lập thành cấp số cộng $1;3;5;\ldots$ với $u_1=1$, $d=2$. Tổng số hộp của $n$ hàng đầu là $S_n=1+3+\cdots+(2n-1)=n^2$.\\
+Ta cần $n^2\le 1000\Rightarrow n\le 31$ (vì $31^2=961$, $32^2=1024$). Xếp được nhiều nhất $31$ hàng, dùng $961$ hộp.\\
+Số hộp sữa thừa ra là $1000-961=39$.
+}
+\end{ex}
+
+\begin{ex}
+Cho cấp số cộng $(u_n)$ thỏa $\begin{cases}u_2-u_3+u_5=10\\ u_4+u_6=26\end{cases}$. Tính $S=u_1+u_4+u_7+\ldots+u_{2026}$.
+\choice
+{\True $S=2054026$}
+{$S=6734134$}
+{$S=6730444$}
+{$S=2047950$}
+\loigiai{
+Ta có $\begin{cases}u_1+3d=10\\ 2u_1+8d=26\end{cases}\Leftrightarrow\begin{cases}u_1=1\\ d=3\end{cases}$.\\
+Các số hạng $u_1,u_4,u_7,\ldots,u_{2026}$ lập thành cấp số cộng có số hạng đầu $u_1=1$, công sai $3d=9$, gồm $\dfrac{2026-1}{3}+1=676$ số hạng; $u_{2026}=1+2025\cdot 3=6076$.\\
+Vậy $S=\dfrac{676\cdot(1+6076)}{2}=2054026$.
+}
+\end{ex}
+
+\begin{ex}
+Cho $\alpha=\dfrac{\pi}{4}$. Khẳng định nào sau đây đúng?
+\choice
+{\True $\tan\alpha=1$}
+{$\sin\alpha=1$}
+{$\cos 2\alpha=-1$}
+{$\cos\alpha=1$}
+\loigiai{
+$\tan\dfrac{\pi}{4}=1$; còn $\sin\dfrac{\pi}{4}=\cos\dfrac{\pi}{4}=\dfrac{\sqrt2}{2}$, $\cos\dfrac{\pi}{2}=0$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $f(x)=\begin{cases}\dfrac{x^2-16}{x-4} & \text{khi } x\ne 4\\[2mm] \dfrac{7}{4}x+1 & \text{khi } x=4\end{cases}$. Khẳng định nào sau đây \textbf{sai}?
+\choice
+{$f(3)=7$}
+{\True $\lim\limits_{x\to 4}f(x)=5$}
+{$f(4)=8$}
+{Hàm số liên tục tại $x=4$}
+\loigiai{
+$f(3)=\dfrac{9-16}{3-4}=7$; $f(4)=\dfrac{7}{4}\cdot 4+1=8$.\\
+$\lim\limits_{x\to 4}f(x)=\lim\limits_{x\to 4}\dfrac{(x-4)(x+4)}{x-4}=\lim\limits_{x\to 4}(x+4)=8=f(4)$ nên hàm số liên tục tại $x=4$.\\
+Vậy khẳng định sai là $\lim\limits_{x\to 4}f(x)=5$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình tứ diện $ABCD$, gọi $E,F$ là hai điểm thuộc hai cạnh $AB,AD$ sao cho $EF$ không song song với $BD$ (\textbf{\textit{hình bên dưới}}). Khẳng định nào sau đây đúng?
+\begin{center}
+\begin{tikzpicture}[scale=0.85,line join=round]
+\useasboundingbox (-2.5,-1.4) rectangle (3.5,3.4);
+\coordinate (A) at (0,3);
+\coordinate (B) at (-2,0.4);
+\coordinate (D) at (3,0.4);
+\coordinate (C) at (0.1,-1);
+\coordinate (E) at ($(A)!0.38!(B)$);
+\coordinate (F) at ($(A)!0.62!(D)$);
+\draw (A)--(B)--(C)--(D)--cycle (A)--(C) (E)--(C)--(F);
+\draw[dashed] (B)--(D) (E)--(F);
+\foreach \p/\g in {A/above,B/left,C/below,D/right,E/above left,F/above right}
+  {\fill (\p) circle (1pt); \node[\g] at (\p) {$\p$};}
+\end{tikzpicture}
+\end{center}
+\choice
+{$(CEF)\cap(BCD)=CD$}
+{$(CEF)\cap(BCD)=CH$ (với $H=CD\cap EF$)}
+{$(CEF)\cap(BCD)=CF$}
+{\True $(CEF)\cap(BCD)=CI$ (với $I=BD\cap EF$)}
+\loigiai{
+$C$ là một điểm chung của $(CEF)$ và $(BCD)$.\\
+Trong mặt phẳng $(ABD)$, $EF$ không song song với $BD$ nên gọi $I=BD\cap EF$. Khi đó $I\in EF\subset(CEF)$ và $I\in BD\subset(BCD)$ nên $I$ là điểm chung thứ hai.\\
+Vậy $(CEF)\cap(BCD)=CI$.
+}
+\end{ex}
+
+\begin{ex}
+Tính giới hạn $I=\lim\dfrac{2n^2-3n+4}{n^2+2n+5}$.
+\choice
+{$I=\dfrac{1}{2}$}
+{$I=0$}
+{$I=+\infty$}
+{\True $I=2$}
+\loigiai{
+$I=\lim\dfrac{2-\dfrac{3}{n}+\dfrac{4}{n^2}}{1+\dfrac{2}{n}+\dfrac{5}{n^2}}=\dfrac{2}{1}=2$.
+}
+\end{ex}
+
+\begin{ex}
+Tìm tập xác định $\mathrm{D}$ của hàm số $y=\dfrac{\sin x-1}{\cos x+1}$.
+\choice
+{$\mathrm{D}=\mathbb{R}$}
+{\True $\mathrm{D}=\mathbb{R}\setminus\{\pi+k2\pi,k\in\mathbb{Z}\}$}
+{$\mathrm{D}=\mathbb{R}\setminus\{k\pi,k\in\mathbb{Z}\}$}
+{$\mathrm{D}=\mathbb{R}\setminus\left\{\dfrac{\pi}{2}+k2\pi,k\in\mathbb{Z}\right\}$}
+\loigiai{
+Hàm số xác định khi $\cos x+1\ne 0\Leftrightarrow\cos x\ne -1\Leftrightarrow x\ne\pi+k2\pi$, $k\in\mathbb{Z}$.\\
+Vậy $\mathrm{D}=\mathbb{R}\setminus\{\pi+k2\pi,k\in\mathbb{Z}\}$.
+}
+\end{ex}
+
+\begin{ex}
+Cho mẫu số liệu ghép nhóm về thời gian (phút) đi từ nhà đến nơi làm việc của các nhân viên một công ty như sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|c|}
+\hline
+Thời gian & $[15;20)$ & $[20;25)$ & $[25;30)$ & $[30;35)$ & $[35;40)$ & $[40;45)$ & $[45;50)$ \\
+\hline
+Số nhân viên & $6$ & $14$ & $25$ & $37$ & $21$ & $13$ & $9$ \\
+\hline
+\end{tabular}
+\end{center}
+Cỡ mẫu của bảng số liệu trên là:
+\choice
+{$37$}
+{$130$}
+{$100$}
+{\True $125$}
+\loigiai{
+Cỡ mẫu $n=6+14+25+37+21+13+9=125$.
+}
+\end{ex}
+
+\begin{ex}
+Cho cấp số nhân $(u_n)$ có $u_1=-3$ và $q=2$. Tính tổng $10$ số hạng đầu tiên của cấp số nhân.
+\choice
+{$S_{10}=3069$}
+{\True $S_{10}=-3069$}
+{$S_{10}=1023$}
+{$S_{10}=-1025$}
+\loigiai{
+$S_{10}=u_1\cdot\dfrac{1-q^{10}}{1-q}=-3\cdot\dfrac{1-2^{10}}{1-2}=-3\cdot 1023=-3069$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Cho phương trình $\tan\left(x-\dfrac{\pi}{3}\right)=1$ (1). Xét tính đúng sai của các mệnh đề sau:
+\choiceTF
+{\True Phương trình (1) tương đương với phương trình $\tan\left(x-\dfrac{\pi}{3}\right)=\tan\dfrac{\pi}{4}$ (1)}
+{\True $x=\dfrac{-5\pi}{12}$ là nghiệm của phương trình (1)}
+{\True Nghiệm phương trình (1) có dạng $x=\dfrac{7\pi}{12}+k\pi$ $(k\in\mathbb{Z})$}
+{\True Tổng các nghiệm thuộc đoạn $[-10\pi;20\pi]$ của phương trình (1) bằng $\dfrac{305\pi}{2}$}
+\loigiai{
+a) Đúng. Vì $\tan\dfrac{\pi}{4}=1$.\\
+b) Đúng. Với $x=-\dfrac{5\pi}{12}$ thì $x-\dfrac{\pi}{3}=-\dfrac{3\pi}{4}$ và $\tan\left(-\dfrac{3\pi}{4}\right)=1$.\\
+c) Đúng. (1) $\Leftrightarrow x-\dfrac{\pi}{3}=\dfrac{\pi}{4}+k\pi\Leftrightarrow x=\dfrac{7\pi}{12}+k\pi$ $(k\in\mathbb{Z})$.\\
+d) Đúng. $-10\pi\le\dfrac{7\pi}{12}+k\pi\le 20\pi\Leftrightarrow -\dfrac{127}{12}\le k\le\dfrac{233}{12}$, $k\in\mathbb{Z}\Rightarrow k\in\{-10;-9;\ldots;19\}$ ($30$ giá trị).\\
+Tổng các nghiệm: $30\cdot\dfrac{7\pi}{12}+\pi\cdot(-10-9-\cdots+19)=\dfrac{35\pi}{2}+135\pi=\dfrac{305\pi}{2}$.
+}
+\end{ex}
+
+\begin{ex}
+Trong tuần lễ bảo vệ môi trường, các học sinh khối 11 tiến hành thu nhặt vỏ chai nhựa để tái chế. Nhà trường thống kê kết quả thu nhặt vỏ chai của học sinh khối 11 ở bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Số vỏ chai nhựa & $[11;16)$ & $[16;21)$ & $[21;26)$ & $[26;31)$ & $[31;36)$ \\
+\hline
+Số học sinh & $53$ & $82$ & $48$ & $39$ & $18$ \\
+\hline
+\end{tabular}
+\end{center}
+Xét tính đúng sai của các mệnh đề sau:
+\choiceTF
+{\True Cỡ mẫu của bảng số liệu trên là $n=240$}
+{Giá trị đại diện của nhóm $[21;26)$ là $34$}
+{\True Số chai nhựa trung bình mỗi học sinh nhặt được là $21$ (\textit{kết quả làm tròn đến hàng đơn vị})}
+{\True Trung vị của mẫu số liệu là $20{,}1$ (\textit{kết quả làm tròn đến hàng phần mười})}
+\loigiai{
+a) Đúng. $n=53+82+48+39+18=240$.\\
+b) Sai. Giá trị đại diện của nhóm $[21;26)$ là $\dfrac{21+26}{2}=23{,}5$.\\
+c) Đúng. Giá trị đại diện các nhóm: $13{,}5$; $18{,}5$; $23{,}5$; $28{,}5$; $33{,}5$.\\
+$\overline{x}=\dfrac{53\cdot 13{,}5+82\cdot 18{,}5+48\cdot 23{,}5+39\cdot 28{,}5+18\cdot 33{,}5}{240}=\dfrac{5075}{240}\approx 21{,}15\approx 21$.\\
+d) Đúng. $\dfrac{n}{2}=120$; tần số tích lũy: $53$; $135$; \ldots\ nên nhóm chứa trung vị là $[16;21)$.\\
+$M_e=16+\dfrac{120-53}{82}\cdot 5=16+\dfrac{335}{82}\approx 20{,}1$.
+}
+\end{ex}
+
+\begin{ex}
+Cho cấp số cộng $(u_n)$ có $u_1=2$ và $d=3$. Xét tính đúng sai của các mệnh đề sau:
+\choiceTF
+{\True Số hạng $u_2=5$}
+{\True Tổng của $100$ số hạng đầu của cấp số cộng bằng $15050$}
+{Số hạng tổng quát của cấp số cộng $u_n=3n+1$}
+{\True Tổng $S=u_2+u_5+u_8+u_{11}+u_{14}+u_{17}+u_{20}+u_{23}+u_{26}+u_{30}=458$}
+\loigiai{
+a) Đúng. $u_2=u_1+d=2+3=5$.\\
+b) Đúng. $S_{100}=\dfrac{100\left[2u_1+99d\right]}{2}=50\cdot(4+297)=15050$.\\
+c) Sai. $u_n=u_1+(n-1)d=2+3(n-1)=3n-1$.\\
+d) Đúng. Với $u_n=3n-1$: $u_2+u_5+\cdots+u_{26}=5+14+23+32+41+50+59+68+77=369$ và $u_{30}=89$.\\
+Vậy $S=369+89=458$.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Từ một hình vuông có diện tích bằng $10.000\,\text{cm}^2$, người ta chia mỗi cạnh của hình vuông thành ba phần bằng nhau và nối các điểm chia một cách thích hợp để có hình vuông mới (\textbf{\textit{như hình vẽ bên dưới}}). Tiếp tục quá trình này đến vô hạn. Gọi $S_n$ là diện tích của hình vuông được tạo thành ở bước thứ $\boldsymbol{n}$ $(n\in\{1;2;3;\ldots\})$. Tính tổng $S=S_1+S_2+S_3+\ldots+S_{50}$ (\textit{kết quả tính theo đơn vị mét vuông, làm tròn đến hàng phần trăm}).
+\begin{center}
+\begin{tikzpicture}[scale=1,line join=round]
+\useasboundingbox (-0.1,-0.1) rectangle (3.1,3.1);
+\draw (0.000,0.000) -- (3.000,0.000) -- (3.000,3.000) -- (0.000,3.000) -- cycle;
+\draw (1.000,0.000) -- (3.000,1.000) -- (2.000,3.000) -- (0.000,2.000) -- cycle;
+\draw (1.667,0.333) -- (2.667,1.667) -- (1.333,2.667) -- (0.333,1.333) -- cycle;
+\draw (2.000,0.778) -- (2.222,2.000) -- (1.000,2.222) -- (0.778,1.000) -- cycle;
+\foreach \p in {(0,0),(3,0),(3,3),(0,3),(1,0),(3,1),(2,3),(0,2),(1.667,0.333),(2.667,1.667),(1.333,2.667),(0.333,1.333),(2,0.778),(2.222,2),(1,2.222),(0.778,1)}
+  \fill \p circle (1.2pt);
+\end{tikzpicture}
+\end{center}
+\shortans{1,25}
+\loigiai{
+Diện tích hình vuông ban đầu là $10.000\,\text{cm}^2=1\,\text{m}^2$, cạnh $1\,\text{m}$.\\
+Nếu hình vuông có cạnh $a$ thì hình vuông mới (có các đỉnh là các điểm chia) có cạnh bằng\\ $\sqrt{\left(\dfrac{a}{3}\right)^2+\left(\dfrac{2a}{3}\right)^2}=\dfrac{a\sqrt5}{3}$, nên diện tích bằng $\dfrac{5}{9}$ diện tích hình vuông cũ.\\
+Do đó $(S_n)$ là cấp số nhân với $S_1=\dfrac{5}{9}$, công bội $q=\dfrac{5}{9}$.\\
+$S=S_1\cdot\dfrac{1-q^{50}}{1-q}=\dfrac{5}{9}\cdot\dfrac{1-\left(\frac{5}{9}\right)^{50}}{\frac{4}{9}}=\dfrac{5}{4}\left[1-\left(\dfrac{5}{9}\right)^{50}\right]\approx 1{,}25\ (\text{m}^2)$.
+}
+\end{ex}
+
+\begin{ex}
+Hằng ngày, mực nước của một con kênh lên xuống theo thủy triều. Độ sâu $h$ (mét) của mực nước trong kênh tính theo thời gian $t$ (giờ) trong một ngày $(0\le t\le 24)$ cho bởi hàm số $h(t)=a\cos\left(\dfrac{\pi}{6}t\right)+b$ có đồ thị như hình bên dưới ($a,b$ là các số thực dương). Gọi $S$ là tập hợp tất cả các thời điểm $t$ trong ngày để độ sâu của mực nước là $12$ mét. Tổng tất cả phần tử của $S$ bằng.
+\begin{center}
+\begin{tikzpicture}[xscale=0.17,yscale=0.18,>=stealth]
+\useasboundingbox (-3,-2.2) rectangle (27,18);
+\draw[->] (-2,0)--(26,0) node[below] {$t$};
+\draw[->] (0,-1)--(0,17.5) node[left] {$h$};
+\node[below left] at (0,0) {$O$};
+\draw[dashed,thin] (0,15)--(24,15)--(24,0) (0,9)--(6,9)--(6,0);
+\node[left] at (0,15) {\small $15$};
+\node[left] at (0,9) {\small $9$};
+\node[below] at (6,0) {\small $6$};
+\node[below] at (24,0) {\small $24$};
+\draw[thick,smooth,samples=100,domain=0:24] plot (\x,{3*cos(30*\x)+12});
+\fill (6,9) circle (8pt) (24,15) circle (8pt);
+\end{tikzpicture}
+\end{center}
+\shortans{48}
+\loigiai{
+Từ đồ thị: giá trị lớn nhất của $h$ là $15$, giá trị nhỏ nhất là $9$, mà $a>0$ nên $\begin{cases}a+b=15\\ -a+b=9\end{cases}\Leftrightarrow\begin{cases}a=3\\ b=12\end{cases}$.\\
+(Kiểm tra: $h(0)=15$, $h(6)=3\cos\pi+12=9$, khớp đồ thị.)\\
+$h(t)=12\Leftrightarrow\cos\left(\dfrac{\pi}{6}t\right)=0\Leftrightarrow\dfrac{\pi}{6}t=\dfrac{\pi}{2}+k\pi\Leftrightarrow t=3+6k$, $k\in\mathbb{Z}$.\\
+Với $0\le t\le 24$ ta được $t\in\{3;9;15;21\}$. Tổng các phần tử của $S$ là $3+9+15+21=48$.
+}
+\end{ex}
+
+\PhanIV
+
+\begin{ex}
+Giải phương trình $\sin\left(x-\dfrac{\pi}{4}\right)=\dfrac{\sqrt3}{2}$.
+\loigiai{
+$\sin\left(x-\dfrac{\pi}{4}\right)=\dfrac{\sqrt3}{2}=\sin\dfrac{\pi}{3}\Leftrightarrow\left[\begin{aligned}&x-\dfrac{\pi}{4}=\dfrac{\pi}{3}+k2\pi\\&x-\dfrac{\pi}{4}=\pi-\dfrac{\pi}{3}+k2\pi\end{aligned}\right.\Leftrightarrow\left[\begin{aligned}&x=\dfrac{7\pi}{12}+k2\pi\\&x=\dfrac{11\pi}{12}+k2\pi\end{aligned}\right.$ $(k\in\mathbb{Z})$.\\
+Vậy phương trình có nghiệm $x=\dfrac{7\pi}{12}+k2\pi$, $x=\dfrac{11\pi}{12}+k2\pi$ $(k\in\mathbb{Z})$.
+}
+\end{ex}
+
+\begin{ex}
+Tính giới hạn $\lim\limits_{x\to 2}\dfrac{x^2-6x+8}{x-2}$.
+\loigiai{
+$\lim\limits_{x\to 2}\dfrac{x^2-6x+8}{x-2}=\lim\limits_{x\to 2}\dfrac{(x-2)(x-4)}{x-2}=\lim\limits_{x\to 2}(x-4)=-2$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$.\\
+a) Chứng minh $BC\parallel(SAD)$.\\
+b) Gọi $M$ là trung điểm $SO$ và $N$ là điểm thuộc cạnh $AB$ sao cho $AB=4NB$. Xác định giao điểm của $MN$ và $(SAD)$.
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.9,line join=round]
+\useasboundingbox (-2.4,-0.6) rectangle (4.6,5.4);
+\coordinate (A) at (0,0);
+\coordinate (B) at (4,0);
+\coordinate (D) at (-1.2,1.8);
+\coordinate (C) at ($(B)+(D)-(A)$);
+\coordinate (S) at (1,5);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (N) at ($(A)!0.75!(B)$);
+\coordinate (E) at ($(A)!1.5!(D)$);
+\coordinate (M) at ($(S)!0.5!(O)$);
+\coordinate (I) at ($(S)!0.25!(E)$);
+\draw (S)--(A)--(B)--(C)--cycle (S)--(B);
+\draw[dashed] (S)--(D) (A)--(D)--(C) (A)--(C) (B)--(D) (S)--(O) (N)--(E) (M)--(N) (D)--(E) (S)--(E) (M)--(I);
+\foreach \p/\g in {S/above,A/below left,B/below right,C/right,D/left,O/below,N/below,E/left,M/right,I/left}
+  {\fill (\p) circle (1pt); \node[\g] at (\p) {$\p$};}
+\end{tikzpicture}
+\end{center}
+a) $ABCD$ là hình bình hành nên $BC\parallel AD$. Mà $AD\subset(SAD)$ và $BC\not\subset(SAD)$ nên $BC\parallel(SAD)$.\\
+b) Trong mặt phẳng $(ABCD)$, gọi $E=NO\cap AD$. Ta có $MN\subset(SNO)$ (vì $M\in SO$).\\
+$S$ và $E$ là hai điểm chung của $(SNO)$ và $(SAD)$ nên $(SNO)\cap(SAD)=SE$.\\
+Trong mặt phẳng $(SNE)$, gọi $I=MN\cap SE$. Khi đó $I\in MN$ và $I\in SE\subset(SAD)$.\\
+Vậy giao điểm của $MN$ và $(SAD)$ là $I=MN\cap SE$, với $E=NO\cap AD$.\\
+\textit{Nhận xét:} Gọi $N'=NO\cap CD$ thì $O$ là trung điểm $NN'$, $DN'=BN=\dfrac{1}{4}AB$; từ đó tính được $DE=\dfrac{1}{2}AD$, $EO=2NO$ và $SI=\dfrac{1}{4}SE$.
+}
+\end{ex}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ngân hàng đề Toán - Tạo đề theo ma trận</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231565C0'/><text x='16' y='23' font-size='18' text-anchor='middle' fill='white' font-family='Georgia'>Σ</text></svg>" />
+    <script>
+      window.MathJax = {
+        tex: { inlineMath: [['$', '$']], displayMath: [], processEscapes: true },
+        loader: { paths: { mathjax: new URL('vendor/mathjax', document.baseURI).href, fonts: new URL('vendor/@mathjax', document.baseURI).href } },
+        options: { enableMenu: false, enableEnrichment: false, enableSpeech: false, enableBraille: false, enableExplorer: false },
+        startup: { typeset: false },
+        output: { displayOverflow: 'linebreak', linebreaks: { inline: true } },
+      };
+    </script>
+    <script defer src="./vendor/mathjax/tex-svg.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./src/main.jsx"></script>
+  </body>
+</html>

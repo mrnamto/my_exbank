@@ -1,0 +1,413 @@
+% Nguon: SGD&DT An Giang - Cum so 02 - De so 01 - De on tap cuoi HK1 Toan 12 (2026-2027)
+% Chuyen tu anh bang Gemini, Claude da doi chieu voi anh va bo sung dap an Phan II
+% Loi giai va 3 hinh TikZ (P1 C3, P1 C5, P2 C3) do Claude bo sung theo loi de (khong co anh goc)
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Cho hàm số $y = f(x)$ có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}
+	\tkzTabInit[lgt=1.2, espcl=2.5]
+	{$x$/1, $y'$/1, $y$/2.5}
+	{$-\infty$, $-1$, $1$, $+\infty$}
+	\tkzTabLine{,+,z,-,z,+,}
+	\tkzTabVar{-/$-\infty$, +/$4$, -/$0$, +/$+\infty$}
+\end{tikzpicture}
+\end{center}
+Hàm số đã cho nghịch biến trên khoảng nào dưới đây?
+\choice
+{$(-\infty; -1)$}
+{\True $(-1; 1)$}
+{$(1; +\infty)$}
+{$(0; 4)$}
+\loigiai{
+Từ bảng biến thiên, $y'<0$ trên khoảng $(-1;1)$ nên hàm số nghịch biến trên khoảng $(-1;1)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y = x^3 - 3x^2 - 9x + 5$. Điểm cực tiểu của hàm số đã cho là
+\choice
+{$x = -1$}
+{$x = 1$}
+{\True $x = 3$}
+{$x = -3$}
+\loigiai{
+$y'=3x^2-6x-9$; $y'=0\Leftrightarrow x=-1$ hoặc $x=3$.\\
+$y'$ đổi dấu từ âm sang dương khi đi qua $x=3$ nên điểm cực tiểu của hàm số là $x=3$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y = f(x)$ liên tục trên đoạn $[-2; 3]$ và có đồ thị như hình vẽ bên dưới.
+\begin{center}
+\begin{tikzpicture}[x=0.9cm,y=0.72cm,line join=round,font=\footnotesize,>=stealth]
+\useasboundingbox (-3,-2.8) rectangle (4,3.9);
+\draw[->] (-2.8,0)--(3.8,0) node[below] {$x$};
+\draw[->] (0,-2.6)--(0,3.7) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[dashed] (-2,0)--(-2,-1)--(0,-1) (-1,0)--(-1,3)--(0,3) (1,0)--(1,-2)--(0,-2) (3,0)--(3,2)--(0,2);
+\node[above left] at (-2,0) {$-2$};
+\node[below] at (-1,0) {$-1$};
+\node[above] at (1,0) {$1$};
+\node[below] at (3,0) {$3$};
+\node[right] at (0,3) {$3$};
+\node[above right] at (0,2) {$2$};
+\node[below left] at (0,-1) {$-1$};
+\node[left] at (0,-2) {$-2$};
+\draw[thick,smooth,samples=30,domain=-2:-1] plot (\x,{3-3.75*(\x+1)*(\x+1)+0.25*(\x+1)*(\x+1)*(\x+1)});
+\draw[thick,smooth,samples=40,domain=-1:1] plot (\x,{0.5-1.25*(3*\x-\x*\x*\x)});
+\draw[thick,smooth,samples=30,domain=1:3] plot (\x,{-2+(\x-1)*(\x-1)});
+\fill (-2,-1) circle (1.5pt) (3,2) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y = f(x)$ trên đoạn $[-2; 3]$. Giá trị của $M - m$ bằng
+\choice
+{$1$}
+{$3$}
+{\True $5$}
+{$4$}
+\loigiai{
+Từ đồ thị, trên đoạn $[-2;3]$ ta có $M=\max\limits_{[-2;3]}f(x)=f(-1)=3$ và $m=\min\limits_{[-2;3]}f(x)=f(1)=-2$.\\
+Vậy $M-m=3-(-2)=5$.
+}
+\end{ex}
+
+\begin{ex}
+Tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y = \dfrac{2x - 1}{x + 3}$ lần lượt có phương trình là
+\choice
+{\True $x = -3$ và $y = 2$}
+{$x = 3$ và $y = 2$}
+{$x = -3$ và $y = -2$}
+{$x = 2$ và $y = -3$}
+\loigiai{
+$\lim\limits_{x\to -3^+}y=-\infty$ nên tiệm cận đứng là $x=-3$; $\lim\limits_{x\to\pm\infty}y=2$ nên tiệm cận ngang là $y=2$.
+}
+\end{ex}
+
+\begin{ex}
+Đồ thị ở hình bên dưới là của hàm số nào trong các hàm số sau?
+\begin{center}
+\begin{tikzpicture}[scale=0.55,line join=round,font=\footnotesize,>=stealth]
+\useasboundingbox (-4.2,-3.3) rectangle (3.8,4.4);
+\draw[->] (-4,0)--(3.6,0) node[below] {$x$};
+\draw[->] (0,-3.2)--(0,4.2) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[dashed] (-1,-3.2)--(-1,4.2) (-4,1)--(3.6,1);
+\node[below left] at (-1,0) {$-1$};
+\node[above left] at (0,1) {$1$};
+\node[below] at (1,0) {$1$};
+\node[right] at (0,-1) {$-1$};
+\begin{scope}
+\clip (-4,-3.2) rectangle (3.6,4.2);
+\draw[thick,smooth,samples=60,domain=-0.6:3.5] plot (\x,{(\x-1)/(\x+1)});
+\draw[thick,smooth,samples=60,domain=-4:-1.45] plot (\x,{(\x-1)/(\x+1)});
+\end{scope}
+\fill (1,0) circle (1.5pt) (0,-1) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+\choice
+{$y = \dfrac{x + 1}{x - 1}$}
+{$y = \dfrac{2x - 1}{x + 1}$}
+{$y = \dfrac{-x + 1}{x + 1}$}
+{\True $y = \dfrac{x - 1}{x + 1}$}
+\loigiai{
+Đồ thị có tiệm cận đứng $x=-1$ và tiệm cận ngang $y=1$, cắt trục hoành tại $(1;0)$, cắt trục tung tại $(0;-1)$.\\
+Hàm số $y=\dfrac{x+1}{x-1}$ có tiệm cận đứng $x=1$; $y=\dfrac{2x-1}{x+1}$ có tiệm cận ngang $y=2$; $y=\dfrac{-x+1}{x+1}$ có tiệm cận ngang $y=-1$ nên đều loại.\\
+Hàm số $y=\dfrac{x-1}{x+1}$ có tiệm cận đứng $x=-1$, tiệm cận ngang $y=1$, đi qua $(1;0)$ và $(0;-1)$: thỏa mãn.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình hộp $ABCD.A'B'C'D'$. Vectơ $\overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{AA'}$ bằng vectơ nào dưới đây?
+\choice
+{$\overrightarrow{AC}$}
+{\True $\overrightarrow{AC'}$}
+{$\overrightarrow{CA'}$}
+{$\overrightarrow{BD'}$}
+\loigiai{
+Theo quy tắc hình hộp: $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho điểm $M(2; -5; 3)$. Hình chiếu vuông góc của điểm $M$ lên mặt phẳng $(Oxy)$ có tọa độ là
+\choice
+{\True $(2; -5; 0)$}
+{$(2; 0; 3)$}
+{$(0; -5; 3)$}
+{$(0; 0; 3)$}
+\loigiai{
+Hình chiếu vuông góc của $M(a;b;c)$ lên mặt phẳng $(Oxy)$ là $(a;b;0)$. Vậy hình chiếu của $M$ là $(2;-5;0)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho hai vectơ $\vec{u} = (1; -2; 3)$ và $\vec{v} = (2; 1; -1)$. Tọa độ của vectơ $\vec{u} + 2\vec{v}$ là
+\choice
+{$(3; -1; 2)$}
+{$(4; -3; 5)$}
+{\True $(5; 0; 1)$}
+{$(5; -1; 1)$}
+\loigiai{
+$2\vec{v}=(4;2;-2)$ nên $\vec{u}+2\vec{v}=(1+4;-2+2;3-2)=(5;0;1)$.
+}
+\end{ex}
+
+\begin{ex}
+Thống kê thời gian tự học mỗi ngày (đơn vị: phút) của $40$ học sinh lớp 12A được cho trong bảng ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Thời gian (phút) & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ \\
+\hline
+Số học sinh & $5$ & $10$ & $12$ & $8$ & $5$ \\
+\hline
+\end{tabular}
+\end{center}
+Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng
+\choice
+{$40$}
+{\True $50$}
+{$10$}
+{$70$}
+\loigiai{
+Khoảng biến thiên $R=70-20=50$ (phút).
+}
+\end{ex}
+
+\begin{ex}
+Bảng sau thống kê chiều cao (đơn vị: cm) của $40$ học sinh nam khối 12:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Chiều cao (cm) & $[150; 155)$ & $[155; 160)$ & $[160; 165)$ & $[165; 170)$ & $[170; 175)$ \\
+\hline
+Số học sinh & $4$ & $8$ & $16$ & $8$ & $4$ \\
+\hline
+\end{tabular}
+\end{center}
+Tứ phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm trên bằng
+\choice
+{$157{,}5$}
+{$156{,}25$}
+{\True $158{,}75$}
+{$160{,}25$}
+\loigiai{
+Cỡ mẫu $n=40$, $\dfrac{n}{4}=10$. Tần số tích lũy: $4$; $12$; \ldots\ nên nhóm chứa $Q_1$ là $[155;160)$.\\
+$Q_1=155+\dfrac{10-4}{8}\cdot 5=158{,}75$.
+}
+\end{ex}
+
+\begin{ex}
+Phát biểu nào sau đây là đúng khi nói về phương sai $s^2$ và độ lệch chuẩn $s$ của một mẫu số liệu ghép nhóm?
+\choice
+{Phương sai luôn có đơn vị đo giống với đơn vị của mẫu số liệu}
+{Độ lệch chuẩn có thể nhận giá trị âm nếu các số liệu đều âm}
+{Phương sai bằng bình phương của khoảng biến thiên}
+{\True Độ lệch chuẩn là căn bậc hai số học của phương sai và dùng để đo mức độ phân tán quanh số trung bình}
+\loigiai{
+Phương sai có đơn vị là bình phương đơn vị của số liệu; độ lệch chuẩn luôn không âm; phương sai không bằng bình phương khoảng biến thiên.\\
+Độ lệch chuẩn $s=\sqrt{s^2}$ là căn bậc hai số học của phương sai, dùng để đo mức độ phân tán của mẫu số liệu quanh số trung bình. Chọn phương án cuối.
+}
+\end{ex}
+
+\begin{ex}
+Cho bảng thống kê thời gian chờ khám bệnh (đơn vị: phút) của $20$ bệnh nhân tại một phòng khám:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+Thời gian (phút) & $[0; 2)$ & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ \\
+\hline
+Số bệnh nhân & $4$ & $6$ & $6$ & $4$ \\
+\hline
+\end{tabular}
+\end{center}
+Phương sai của mẫu số liệu ghép nhóm trên bằng
+\choice
+{$4{,}0$}
+{\True $4{,}2$}
+{$3{,}8$}
+{$2{,}05$}
+\loigiai{
+Giá trị đại diện các nhóm: $1$; $3$; $5$; $7$.\\
+$\overline{x}=\dfrac{4\cdot1+6\cdot3+6\cdot5+4\cdot7}{20}=4$.\\
+$s^2=\dfrac{4(1-4)^2+6(3-4)^2+6(5-4)^2+4(7-4)^2}{20}=\dfrac{84}{20}=4{,}2$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Cho hàm số $f(x) = x^3 - 3x + 2$.
+\choiceTF
+{\True Đạo hàm của hàm số đã cho là $f'(x) = 3x^2 - 3$}
+{Hàm số $f(x)$ đồng biến trên khoảng $(-1; 1)$}
+{\True Giá trị cực đại của hàm số đã cho bằng $4$}
+{\True Giá trị lớn nhất của hàm số $f(x)$ trên đoạn $[0; 3]$ bằng $20$}
+\loigiai{
+a) Đúng. $f'(x)=3x^2-3$.\\
+b) Sai. $f'(x)=3(x^2-1)<0$ với mọi $x\in(-1;1)$ nên hàm số nghịch biến trên $(-1;1)$.\\
+c) Đúng. $f'(x)=0\Leftrightarrow x=\pm1$; $f'(x)$ đổi dấu từ dương sang âm khi qua $x=-1$ nên giá trị cực đại là $f(-1)=-1+3+2=4$.\\
+d) Đúng. Trên $[0;3]$: $f(0)=2$, $f(1)=0$, $f(3)=27-9+2=20$. Vậy $\max\limits_{[0;3]}f(x)=20$.
+}
+\end{ex}
+
+\begin{ex}
+Một xưởng sản xuất mô hình hóa chi phí trung bình cho mỗi sản phẩm (đơn vị: nghìn đồng) khi sản xuất $x$ (trăm sản phẩm, $x > 0$) bằng hàm số $f(x) = \dfrac{x^2 + 4x + 9}{x}$.
+\choiceTF
+{\True Đồ thị hàm số $y = f(x)$ có đường tiệm cận đứng là $x = 0$}
+{Hàm số $f(x)$ nghịch biến trên khoảng $(0; 9)$}
+{Khi xưởng sản xuất $100$ sản phẩm ($x = 1$), chi phí trung bình mỗi sản phẩm là $16$ nghìn đồng}
+{\True Chi phí trung bình mỗi sản phẩm đạt mức thấp nhất là $10$ nghìn đồng khi xưởng sản xuất $300$ sản phẩm}
+\loigiai{
+$f(x)=x+4+\dfrac{9}{x}$, $f'(x)=1-\dfrac{9}{x^2}=\dfrac{x^2-9}{x^2}$.\\
+a) Đúng. $\lim\limits_{x\to0^+}f(x)=+\infty$ nên $x=0$ là tiệm cận đứng.\\
+b) Sai. $f'(x)<0$ trên $(0;3)$ và $f'(x)>0$ trên $(3;9)$ nên hàm số không nghịch biến trên $(0;9)$.\\
+c) Sai. $f(1)=\dfrac{1+4+9}{1}=14$ (nghìn đồng).\\
+d) Đúng. Trên $(0;+\infty)$, $f'(x)=0\Leftrightarrow x=3$; $f'(x)$ đổi dấu từ âm sang dương tại $x=3$ nên $\min\limits_{(0;+\infty)}f(x)=f(3)=3+4+3=10$ (nghìn đồng), khi sản xuất $300$ sản phẩm.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$ (đơn vị trên mỗi trục là mét), một căn phòng hình hộp chữ nhật có nền nhà nằm trên mặt phẳng $(Oxy)$, một góc phòng tại gốc $O(0; 0; 0)$, các góc nền nhà còn lại là $A(6; 0; 0)$, $B(6; 4; 0)$, $C(0; 4; 0)$ và góc trần nhà phía trên $O$ là $O'(0; 0; 3)$. Một bóng đèn được treo tại tâm $I$ của trần nhà và một cảm biến gắn tại vị trí $M(1; 2; 1)$.
+\begin{center}
+\begin{tikzpicture}[x={(-0.55cm,-0.25cm)},y={(1cm,0cm)},z={(0cm,0.8cm)},line join=round,font=\footnotesize,>=stealth]
+\useasboundingbox (-4.7cm,-2.4cm) rectangle (6cm,3.7cm);
+\coordinate (O) at (0,0,0); \coordinate (A) at (6,0,0); \coordinate (B) at (6,4,0); \coordinate (C) at (0,4,0);
+\coordinate (O') at (0,0,3); \coordinate (A') at (6,0,3); \coordinate (B') at (6,4,3); \coordinate (C') at (0,4,3);
+\coordinate (I) at (3,2,3); \coordinate (M) at (1,2,1);
+\draw[dashed] (O)--(A) (O)--(C) (O)--(O');
+\draw (A)--(B)--(C)--(C')--(O')--(A')--(B')--(C') (A)--(A') (B)--(B');
+\draw[->] (A)--(7.6,0,0) node[below left] {$x$};
+\draw[->] (C)--(0,5.6,0) node[below] {$y$};
+\draw[->] (O')--(0,0,4.2) node[right] {$z$};
+\draw[dotted] (A')--(C') (O')--(B');
+\fill (I) circle (1.5pt) (M) circle (1.5pt);
+\node[above left] at (O) {$O$};
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[left] at (O') {$O'$};
+\node[below left] at (B') {$B'$};
+\node[above right] at (I) {$I$};
+\node[right] at (M) {$M$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Tọa độ góc trần nhà $B'$ đối diện với góc $O$ là $(6; 4; 3)$}
+{\True Bóng đèn treo tại tâm $I$ của trần nhà có tọa độ $(3; 2; 3)$}
+{Hai vectơ $\overrightarrow{OM}$ và $\overrightarrow{OI}$ vuông góc với nhau}
+{\True Một sợi dây dẫn nối từ bóng đèn $I$ đi xuống chạm mặt sàn $(Oxy)$ tại điểm $K$ rồi nối lên cảm biến $M$ có độ dài ngắn nhất bằng $2\sqrt{5}\text{ m}$}
+\loigiai{
+a) Đúng. $\overrightarrow{OB'}=\overrightarrow{OB}+\overrightarrow{OO'}$ nên $B'(6;4;3)$.\\
+b) Đúng. $I$ là trung điểm của $O'B'$ với $O'(0;0;3)$, $B'(6;4;3)$ nên $I(3;2;3)$.\\
+c) Sai. $\overrightarrow{OM}=(1;2;1)$, $\overrightarrow{OI}=(3;2;3)$, $\overrightarrow{OM}\cdot\overrightarrow{OI}=3+4+3=10\neq0$.\\
+d) Đúng. Gọi $M'(1;2;-1)$ là điểm đối xứng của $M$ qua $(Oxy)$; khi đó $KM=KM'$ với mọi $K\in(Oxy)$.\\
+$IK+KM=IK+KM'\geq IM'=\sqrt{(1-3)^2+(2-2)^2+(-1-3)^2}=\sqrt{20}=2\sqrt5$.\\
+Dấu bằng xảy ra khi $K$ là giao điểm của đoạn $IM'$ với $(Oxy)$ (tồn tại vì $I$, $M'$ nằm khác phía đối với $(Oxy)$). Vậy độ dài ngắn nhất là $2\sqrt5$ m.
+}
+\end{ex}
+
+\begin{ex}
+Bảng sau thống kê quãng đường đi bộ mỗi ngày (đơn vị: km) của $40$ người cao tuổi trong một câu lạc bộ sức khỏe:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+Quãng đường (km) & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ \\
+\hline
+Số người & $6$ & $14$ & $12$ & $8$ \\
+\hline
+\end{tabular}
+\end{center}
+\choiceTF
+{\True Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng $8\text{ km}$}
+{Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng $2{,}5\text{ km}$ (làm tròn đến hàng phần mười)}
+{Quãng đường đi bộ trung bình mỗi ngày (tính theo giá trị đại diện) là $6{,}5\text{ km}$}
+{\True Phương sai của mẫu số liệu ghép nhóm trên bằng $3{,}79$}
+\loigiai{
+Giá trị đại diện các nhóm: $3$; $5$; $7$; $9$. Tần số tích lũy: $6$; $20$; $32$; $40$.\\
+a) Đúng. $R=10-2=8$ (km).\\
+b) Sai. $\dfrac{n}{4}=10$, nhóm chứa $Q_1$ là $[4;6)$: $Q_1=4+\dfrac{10-6}{14}\cdot2=\dfrac{32}{7}$.\\
+$\dfrac{3n}{4}=30$, nhóm chứa $Q_3$ là $[6;8)$: $Q_3=6+\dfrac{30-20}{12}\cdot2=\dfrac{23}{3}$.\\
+$\Delta_Q=\dfrac{23}{3}-\dfrac{32}{7}=\dfrac{65}{21}\approx3{,}1$ (km).\\
+c) Sai. $\overline{x}=\dfrac{6\cdot3+14\cdot5+12\cdot7+8\cdot9}{40}=\dfrac{244}{40}=6{,}1$ (km).\\
+d) Đúng. $s^2=\dfrac{6\cdot3^2+14\cdot5^2+12\cdot7^2+8\cdot9^2}{40}-6{,}1^2=41-37{,}21=3{,}79$.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y = x + \sqrt{8 - x^2}$. Tính giá trị của biểu thức $M^2 + m^2$.
+\shortans{24}
+\loigiai{
+Tập xác định $D=[-2\sqrt2;2\sqrt2]$.\\
+$y'=1-\dfrac{x}{\sqrt{8-x^2}}$; $y'=0\Leftrightarrow\sqrt{8-x^2}=x\Leftrightarrow\begin{cases}x\geq0\\8-x^2=x^2\end{cases}\Leftrightarrow x=2$.\\
+$y(-2\sqrt2)=-2\sqrt2$, $y(2)=4$, $y(2\sqrt2)=2\sqrt2$.\\
+Suy ra $M=4$, $m=-2\sqrt2$. Vậy $M^2+m^2=16+8=24$.
+}
+\end{ex}
+
+\begin{ex}
+Một người chèo thuyền từ điểm $A$ bên bờ sông thẳng đến điểm $B$ ở bờ đối diện (chiều rộng sông bằng $3\text{ km}$), sau đó chạy bộ dọc bờ sông đến đích $C$ cách hình chiếu vuông góc $H$ của $A$ trên bờ bên kia một đoạn $HC = 8\text{ km}$. Biết vận tốc chèo thuyền là $6\text{ km/h}$ và vận tốc chạy bộ là $10\text{ km/h}$. Tính thời gian ngắn nhất để người đó đi từ $A$ đến $C$ (đơn vị: giờ).
+\shortans{1{,}2}
+\loigiai{
+Đặt $HB=x$ (km), $0\leq x\leq8$. Khi đó $AB=\sqrt{x^2+9}$, $BC=8-x$.\\
+Thời gian: $t(x)=\dfrac{\sqrt{x^2+9}}{6}+\dfrac{8-x}{10}$.\\
+$t'(x)=\dfrac{x}{6\sqrt{x^2+9}}-\dfrac{1}{10}=0\Leftrightarrow 10x=6\sqrt{x^2+9}\Leftrightarrow 64x^2=324\Leftrightarrow x=\dfrac{9}{4}$.\\
+$t(0)=1{,}3$; $t\left(\dfrac94\right)=\dfrac{3{,}75}{6}+\dfrac{5{,}75}{10}=1{,}2$; $t(8)=\dfrac{\sqrt{73}}{6}\approx1{,}42$.\\
+Vậy thời gian ngắn nhất là $1{,}2$ giờ.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $3$. Tính độ dài của vectơ $\vec{u} = 2\overrightarrow{AB} + 2\overrightarrow{AD} + \overrightarrow{AA'}$.
+\shortans{9}
+\loigiai{
+Ba vectơ $\overrightarrow{AB}$, $\overrightarrow{AD}$, $\overrightarrow{AA'}$ đôi một vuông góc và có độ dài bằng $3$.\\
+$|\vec{u}|^2=4AB^2+4AD^2+AA'^2=4\cdot9+4\cdot9+9=81$. Vậy $|\vec{u}|=9$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho hai điểm $A(1; 0; 2)$ và $B(3; 2; 0)$. Xét điểm $M$ di động trên mặt phẳng $(Oxy)$, tính giá trị nhỏ nhất của biểu thức $P = MA^2 + MB^2$.
+\shortans{8}
+\loigiai{
+Gọi $M(x;y;0)\in(Oxy)$.\\
+$P=(x-1)^2+y^2+4+(x-3)^2+(y-2)^2=2(x-2)^2+2(y-1)^2+8\geq8$.\\
+Dấu bằng xảy ra khi $M(2;1;0)$. Vậy giá trị nhỏ nhất của $P$ là $8$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$ (đơn vị trên mỗi trục là ki-lô-mét), một máy bay đang ở vị trí $A(100; 200; 10)$ bay theo quỹ đạo thẳng với vectơ vận tốc không đổi $\vec{v} = (300; 400; 0)$ ($\text{km/h}$). Sau $30$ phút, máy bay đến vị trí $B$. Tính khoảng cách từ gốc tọa độ $O$ đến $B$ (đơn vị: km, làm tròn kết quả đến hàng đơn vị).
+\shortans{472}
+\loigiai{
+Sau $30$ phút $=0{,}5$ giờ: $\overrightarrow{AB}=0{,}5\vec{v}=(150;200;0)$ nên $B(250;400;10)$.\\
+$OB=\sqrt{250^2+400^2+10^2}=\sqrt{222600}\approx472$ (km).
+}
+\end{ex}
+
+\begin{ex}
+Bảng sau thống kê chiều cao (đơn vị: cm) của $40$ học sinh nữ lớp 12:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Chiều cao (cm) & $[150; 155)$ & $[155; 160)$ & $[160; 165)$ & $[165; 170)$ & $[170; 175)$ \\
+\hline
+Số học sinh & $4$ & $8$ & $12$ & $10$ & $6$ \\
+\hline
+\end{tabular}
+\end{center}
+Tính khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu ghép nhóm trên.
+\shortans{9{,}25}
+\loigiai{
+Cỡ mẫu $n=40$. Tần số tích lũy: $4$; $12$; $24$; $34$; $40$.\\
+$\dfrac{n}{4}=10$, nhóm chứa $Q_1$ là $[155;160)$: $Q_1=155+\dfrac{10-4}{8}\cdot5=158{,}75$.\\
+$\dfrac{3n}{4}=30$, nhóm chứa $Q_3$ là $[165;170)$: $Q_3=165+\dfrac{30-24}{10}\cdot5=168$.\\
+$\Delta_Q=Q_3-Q_1=168-158{,}75=9{,}25$ (cm).
+}
+\end{ex}

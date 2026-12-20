@@ -1,0 +1,526 @@
+% Nguon: So GD&DT An Giang - Cum so 03 - De on tap cuoi hoc ki 1 khoi 12, mon Toan, nam hoc 2026-2027, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.2,espcl=2.5]
+{$x$/0.8, $f'(x)$/0.8, $f(x)$/2}
+{$-\infty$, $0$, $3$, $+\infty$}
+\tkzTabLine{,+,z,-,z,+,}
+\tkzTabVar{-/$-\infty$, +/$2$, -/$-4$, +/$+\infty$}
+\end{tikzpicture}
+\end{center}
+Giá trị cực tiểu của hàm số đã cho bằng
+\choice
+{$0$}
+{$2$}
+{\True $-4$}
+{$3$}
+\loigiai{
+Hàm số đạt cực tiểu tại $x=3$, giá trị cực tiểu $y_{\text{CT}}=f(3)=-4$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ có đồ thị như hình vẽ bên.
+\begin{center}
+\begin{tikzpicture}[scale=0.42,line join=round,font=\footnotesize]
+\useasboundingbox (-4.2,-4.8) rectangle (4.6,5.4);
+\draw[->] (-4,0)--(4.2,0) node[below] {$x$};
+\draw[->] (0,-4.6)--(0,5.2) node[left] {$y$};
+\draw[dashed] (-2,0)--(-2,-4)--(0,-4) (0,4)--(3,4)--(3,0) (0,-1)--(1,-1)--(1,0);
+\draw[thick,red,smooth] plot coordinates {(-3.50,3.40) (-3.38,1.78) (-3.25,0.42) (-3.12,-0.71) (-3.00,-1.63) (-2.88,-2.36) (-2.75,-2.92) (-2.62,-3.34) (-2.50,-3.64) (-2.38,-3.83) (-2.25,-3.94) (-2.12,-3.99) (-2.00,-4.00) (-1.83,-3.92) (-1.67,-3.70) (-1.50,-3.38) (-1.33,-2.96) (-1.17,-2.50) (-1.00,-2.00) (-0.83,-1.50) (-0.67,-1.04) (-0.50,-0.62) (-0.33,-0.30) (-0.17,-0.08) (0.00,0.00) (0.08,-0.02) (0.17,-0.07) (0.25,-0.16) (0.33,-0.26) (0.42,-0.38) (0.50,-0.50) (0.58,-0.62) (0.67,-0.74) (0.75,-0.84) (0.83,-0.93) (0.92,-0.98) (1.00,-1.00) (1.08,-1.00) (1.17,-0.98) (1.25,-0.96) (1.33,-0.93) (1.42,-0.88) (1.50,-0.81) (1.58,-0.73) (1.67,-0.63) (1.75,-0.51) (1.83,-0.36) (1.92,-0.19) (2.00,0.00) (2.08,0.22) (2.17,0.47) (2.25,0.74) (2.33,1.04) (2.42,1.35) (2.50,1.69) (2.58,2.04) (2.67,2.41) (2.75,2.79) (2.83,3.18) (2.92,3.59) (3.00,4.00)};
+\node[above left] at (0,0) {$O$};
+\node[above] at (-2,0) {$-2$};
+\node[above] at (1,0) {$1$};
+\node[below right] at (2,0) {$2$};
+\node[below right] at (3,0) {$3$};
+\node[left] at (0,4) {$4$};
+\node[left] at (0,-1) {$-1$};
+\node[left] at (0,-4) {$-4$};
+\end{tikzpicture}
+\end{center}
+Hàm số đã cho đồng biến trên khoảng
+\choice
+{$(-4;0)$}
+{$(-2;3)$}
+{$(-1;1)$}
+{\True $(1;3)$}
+\loigiai{
+Từ đồ thị, hàm số đồng biến trên các khoảng $(-2;0)$ và $(1;3)$, nghịch biến trên $(-\infty;-2)$ và $(0;1)$.\\
+Vậy hàm số đồng biến trên khoảng $(1;3)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ liên tục trên đoạn $\mathbb{R}$ và có bảng biến thiên dưới đây.
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.2,espcl=2]
+{$x$/0.8, $y'$/0.8, $y$/2}
+{$-\infty$, $3$, $5$, $7$, $+\infty$}
+\tkzTabLine{,+,z,-,z,+,z,-,}
+\tkzTabVar{-/$-\infty$, +/$3$, -/$1$, +/$5$, -/$-\infty$}
+\end{tikzpicture}
+\end{center}
+Giá trị nhỏ nhất của hàm số $y=f(x)$ trên đoạn $[3;7]$ là
+\choice
+{$3$}
+{\True $1$}
+{$5$}
+{$4$}
+\loigiai{
+Trên đoạn $[3;7]$: $f(3)=3$, $f(5)=1$, $f(7)=5$ và hàm số nghịch biến trên $(3;5)$, đồng biến trên $(5;7)$.\\
+Vậy $\min\limits_{[3;7]}f(x)=f(5)=1$.
+}
+\end{ex}
+
+\begin{ex}
+Hình vẽ bên là đồ thị của hàm số $y=\dfrac{ax+b}{cx+d}$.
+\begin{center}
+\begin{tikzpicture}[scale=0.5,line join=round,font=\footnotesize]
+\useasboundingbox (-4.2,-3.4) rectangle (5.4,4.6);
+\draw[->] (-4,0)--(5.2,0) node[below] {$x$};
+\draw[->] (0,-3.3)--(0,4.4) node[left] {$y$};
+\draw (-4,1)--(5,1);
+\draw (1,-3.3)--(1,4.4);
+\draw[thick,red,smooth,samples=100,domain=-4:0.55] plot (\x,{1+1.5/(\x-1)});
+\draw[thick,red,smooth,samples=100,domain=1.36:5] plot (\x,{1+1.5/(\x-1)});
+\fill (0,1) circle (1.5pt) (1,0) circle (1.5pt) (0,-0.5) circle (1.5pt);
+\node[above left] at (0,1) {$1$};
+\node[above left] at (0,0) {$O$};
+\node[above right] at (1,0) {$1$};
+\node[left] at (0,-0.6) {$-\frac{1}{2}$};
+\end{tikzpicture}
+\end{center}
+Đường tiệm cận đứng của đồ thị hàm số có phương trình là
+\choice
+{\True $x=1$}
+{$x=2$}
+{$y=1$}
+{$y=2$}
+\loigiai{
+Từ đồ thị, khi $x\to1^+$ thì $y\to+\infty$, khi $x\to1^-$ thì $y\to-\infty$.\\
+Vậy tiệm cận đứng của đồ thị hàm số là $x=1$.
+}
+\end{ex}
+
+\begin{ex}
+Cho đồ thị hàm số bậc ba như hình bên dưới. Trong các điểm dưới đây, điểm nào là tâm đối xứng của đồ thị?
+\begin{center}
+\begin{tikzpicture}[scale=0.55,line join=round,font=\footnotesize]
+\useasboundingbox (-2.6,-3.2) rectangle (3.2,3.4);
+\draw[->] (-2.5,0)--(3,0) node[below] {$x$};
+\draw[->] (0,-3.1)--(0,3.2) node[left] {$y$};
+\draw[dashed] (-1,0)--(-1,2)--(0,2) (1,0)--(1,-2)--(0,-2);
+\draw[thick,red,smooth,samples=100,domain=-2.1:2.1] plot (\x,{\x*\x*\x-3*\x});
+\node[above left] at (-2,0) {$-2$};
+\node[below] at (-1,0) {$-1$};
+\node[below left] at (0,0) {$O$};
+\node[above] at (1,0) {$1$};
+\node[right] at (0,2) {$2$};
+\node[left] at (0,-2) {$-2$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$A(-1;2)$}
+{\True $O(0;0)$}
+{$C(1;-2)$}
+{$D(-2;0)$}
+\loigiai{
+Đồ thị có hai điểm cực trị $(-1;2)$ và $(1;-2)$; tâm đối xứng của đồ thị hàm số bậc ba là trung điểm của đoạn nối hai điểm cực trị, tức là $O(0;0)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình hộp $ABCD.A'B'C'D'$. Mệnh đề nào sau đây \textbf{\textit{đúng}}?
+\begin{center}
+\begin{tikzpicture}[scale=0.9,line join=round,font=\footnotesize]
+\useasboundingbox (-0.4,-0.4) rectangle (4.5,3.0);
+\coordinate (A) at (1.3,2.7); \coordinate (D) at (4.05,2.7);
+\coordinate (B) at (0.43,2.12); \coordinate (C) at (3.22,2.12);
+\coordinate (A') at (0.83,0.58); \coordinate (D') at (3.63,0.58);
+\coordinate (B') at (0,0); \coordinate (C') at (2.77,0);
+\draw (A)--(D)--(C)--(B)--cycle (B)--(B')--(C')--(C) (D)--(D')--(C');
+\draw[dashed] (A)--(A') (A')--(B') (A')--(D');
+\node[above] at (A) {$A$}; \node[above right] at (D) {$D$};
+\node[above left] at (B) {$B$}; \node[above] at (C) {$C$};
+\node[above right] at (A') {$A'$}; \node[right] at (D') {$D'$};
+\node[below left] at (B') {$B'$}; \node[below] at (C') {$C'$};
+\end{tikzpicture}
+\end{center}
+\choice
+{\True $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}$}
+{$\overrightarrow{AB}+\overrightarrow{AC}+\overrightarrow{AA'}=\overrightarrow{AD}$}
+{$\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AC}=\overrightarrow{AC'}$}
+{$\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AC'}=\overrightarrow{AC}$}
+\loigiai{
+Theo quy tắc hình hộp: $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$ giả sử $\overrightarrow{a}=2\overrightarrow{i}+3\overrightarrow{j}-\overrightarrow{k}$, khi đó tọa độ của $\overrightarrow{a}$ là
+\choice
+{$(-2;3;1)$}
+{$(2;-3;-1)$}
+{\True $(2;3;-1)$}
+{$(2;3;1)$}
+\loigiai{
+$\overrightarrow{a}=x\overrightarrow{i}+y\overrightarrow{j}+z\overrightarrow{k}\Leftrightarrow\overrightarrow{a}=(x;y;z)$ nên $\overrightarrow{a}=(2;3;-1)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho $A(2;-1;0)$ và $B(1;1;-3)$. Vectơ $\overrightarrow{AB}$ có tọa độ là
+\choice
+{\True $(-1;2;-3)$}
+{$(1;-2;3)$}
+{$(-1;-2;3)$}
+{$(1;-2;3)$}
+\loigiai{
+$\overrightarrow{AB}=(1-2;1-(-1);-3-0)=(-1;2;-3)$.
+}
+\end{ex}
+
+\begin{ex}
+Thời gian chạy bộ mỗi ngày trong thời gian gần đây của bạn Thuận được thống kê ở bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Thời gian (phút) & $[20;25)$ & $[25;30)$ & $[30;35)$ & $[35;40)$ & $[40;45)$ \\
+\hline
+Số ngày & $6$ & $6$ & $4$ & $1$ & $1$ \\
+\hline
+\end{tabular}
+\end{center}
+Khoảng biến thiên của mẫu số liệu ghép nhóm là
+\choice
+{$20$}
+{$30$}
+{$15$}
+{\True $25$}
+\loigiai{
+Khoảng biến thiên: $R=45-20=25$.
+}
+\end{ex}
+
+\begin{ex}
+Khảo sát thời gian tập thể dục trong ngày của một số học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Thời gian (phút) & $[0;20)$ & $[20;40)$ & $[40;60)$ & $[60;80)$ & $[80;100)$ \\
+\hline
+Số học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\
+\hline
+\end{tabular}
+\end{center}
+Nhóm chứa tứ phân vị thứ nhất là
+\choice
+{$[0;20)$}
+{\True $[20;40)$}
+{$[40;60)$}
+{$[60;80)$}
+\loigiai{
+Cỡ mẫu $n=5+9+12+10+6=42$; tứ phân vị thứ nhất là $\dfrac{x_{10}+x_{11}}{2}$.\\
+Nhóm $[0;20)$ chứa $x_1,\ldots,x_5$; nhóm $[20;40)$ chứa $x_6,\ldots,x_{14}$.\\
+Vậy nhóm chứa tứ phân vị thứ nhất là $[20;40)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong các khẳng định sau, khẳng định nào sai?
+\choice
+{Phương sai luôn luôn là số không âm}
+{Phương sai là bình phương của độ lệch chuẩn}
+{Phương sai càng lớn thì độ phân tán của các giá trị quanh số trung bình càng lớn}
+{\True Phương sai là căn bậc hai của độ lệch chuẩn}
+\loigiai{
+Độ lệch chuẩn là căn bậc hai của phương sai, tức phương sai là bình phương của độ lệch chuẩn. Vậy khẳng định ``Phương sai là căn bậc hai của độ lệch chuẩn'' sai.
+}
+\end{ex}
+
+\begin{ex}
+Dũng là học sinh rất giỏi chơi rubik, bạn có thể giải nhiều loại khối rubik khác nhau. Trong một lần tập luyện giải khối rubik $3\times3$, bạn Dũng đã tự thống kê lại thời gian giải rubik trong 25 lần giải liên tiếp ở bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Thời gian giải rubik (giây) & $[8;10)$ & $[10;12)$ & $[12;14)$ & $[14;16)$ & $[16;18)$ \\
+\hline
+Số lần & $4$ & $6$ & $8$ & $4$ & $3$ \\
+\hline
+\end{tabular}
+\end{center}
+Độ lệch chuẩn của mẫu số liệu ghép nhóm có giá trị gần nhất với giá trị nào dưới đây?
+\choice
+{$5{,}98$}
+{$6$}
+{\True $2{,}44$}
+{$2{,}5$}
+\loigiai{
+Giá trị đại diện các nhóm: $9;\ 11;\ 13;\ 15;\ 17$.\\
+$\overline{x}=\dfrac{4\cdot9+6\cdot11+8\cdot13+4\cdot15+3\cdot17}{25}=12{,}68$.\\
+$s^2=\dfrac{4\cdot9^2+6\cdot11^2+8\cdot13^2+4\cdot15^2+3\cdot17^2}{25}-12{,}68^2=5{,}9776$.\\
+$s=\sqrt{5{,}9776}\approx2{,}44$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Cho hàm số $y=f(x)$ liên tục trên đoạn $[-1;3]$ và có đồ thị như hình vẽ.
+\begin{center}
+\begin{tikzpicture}[scale=0.5,line join=round,font=\footnotesize]
+\useasboundingbox (-1.8,-4.6) rectangle (4.4,3.2);
+\draw[->] (-1.6,0)--(4.2,0) node[below] {$x$};
+\draw[->] (0,-4.5)--(0,3) node[right] {$y$};
+\draw[dashed] (-1,2)--(0,2) (0,1)--(3,1) (1,0)--(1,-2)--(0,-2) (2,0)--(2,-4)--(0,-4) (-1,0)--(-1,2);
+\draw[thick,smooth,samples=60,domain=-1:1] plot (\x,{-2*\x*\x*\x+3*\x*\x-3});
+\draw[thick] (1,-2)--(2,-4)--(3,1);
+\node[below left] at (-1,0) {$-1$};
+\node[below left] at (0,0) {$O$};
+\node[above] at (1,0) {$1$};
+\node[above] at (2,0) {$2$};
+\node[below right] at (3,0) {$3$};
+\node[right] at (0,2) {$2$};
+\node[above right] at (0,1) {$1$};
+\node[left] at (0,-2) {$-2$};
+\node[left] at (0,-3) {$-3$};
+\node[left] at (0,-4) {$-4$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Hàm số $y=f(x)$ đồng biến trên khoảng $(0;1)$}
+{Hàm số đạt cực đại tại $x=2$}
+{$\max\limits_{[0;2]}f(x)=1$}
+{\True Gọi $M,m$ lần lượt là giá trị lớn nhất và nhỏ nhất của hàm số trên đoạn $[-1;3]$. Giá trị của $M+m$ là $-2$}
+\loigiai{
+a) Đúng. Trên khoảng $(0;1)$ đồ thị đi lên nên hàm số đồng biến.\\
+b) Sai. Hàm số đạt cực đại tại $x=1$; tại $x=2$ hàm số đạt cực tiểu.\\
+c) Sai. Trên đoạn $[0;2]$ giá trị lớn nhất là $f(1)=-2$.\\
+d) Đúng. Trên đoạn $[-1;3]$: $M=f(-1)=2$, $m=f(2)=-4$ nên $M+m=-2$.
+}
+\end{ex}
+
+\begin{ex}
+Tại một xí nghiệp chuyên sản xuất vật liệu xây dựng, nếu trong một ngày xí nghiệp sản xuất $x\left(\text{m}^3\right)$ sản phẩm thì phải bỏ ra các khoản chi phí bao gồm: $4$ triệu đồng chi phí cố định; $0{,}2$ triệu đồng chi phí cho mỗi mét khối sản phẩm và $0{,}001x^2$ triệu đồng chi phí bảo dưỡng máy móc. Biết rằng, mỗi ngày xí nghiệp sản xuất được tối đa $100\,\text{m}^3$ sản phẩm. Gọi $C(x)$ là tổng chi phí để xí nghiệp sản xuất $x\left(\text{m}^3\right)$ sản phẩm trong một ngày và $\overline{C}(x)$ là chi phí trung bình trên mỗi mét khối sản phẩm.
+\choiceTF
+{\True Hàm số biểu diễn chi phí trung bình là $\overline{C}=0{,}001x+\dfrac{4}{x}+0{,}2$ với $0<x\le100$}
+{Đồ thị hàm số $y=\overline{C}(x)$ có đường tiệm cận đứng là $x=1$}
+{Đồ thị hàm số $y=\overline{C}(x)$ đạt cực đại tại $x=20\sqrt{10}$}
+{\True Chi phí trung bình thấp nhất trên mỗi mét khối sản phẩm bằng $0{,}326$ triệu đồng \textit{(kết quả làm tròn ba chữ số thập phân)}}
+\loigiai{
+a) Đúng. $C(x)=4+0{,}2x+0{,}001x^2$ nên $\overline{C}(x)=\dfrac{C(x)}{x}=0{,}001x+\dfrac{4}{x}+0{,}2$, $0<x\le100$.\\
+b) Sai. $\lim\limits_{x\to0^+}\overline{C}(x)=+\infty$ nên tiệm cận đứng là $x=0$.\\
+c) Sai. $\overline{C}'(x)=0{,}001-\dfrac{4}{x^2}=0\Leftrightarrow x=20\sqrt{10}\approx63{,}25$; $\overline{C}'(x)<0$ trên $\left(0;20\sqrt{10}\right)$ và $\overline{C}'(x)>0$ trên $\left(20\sqrt{10};100\right]$ nên hàm số đạt cực tiểu tại $x=20\sqrt{10}$.\\
+d) Đúng. $\min\limits_{(0;100]}\overline{C}(x)=\overline{C}\left(20\sqrt{10}\right)=0{,}2+\dfrac{2\sqrt{10}}{50}\approx0{,}326$ (triệu đồng).
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.62]{
+Hai chiếc flycam được điều khiển cùng bay lên tại một địa điểm. Sau một thời gian bay, chiếc flycam thứ nhất cách mặt đất $5$ m, cách điểm xuất phát $6$ m về phía Đông và $3$ m về phía Nam. Chiếc flycam thứ hai cách mặt đất $5$ m, cách điểm xuất phát $2$ m về phía Bắc và $4$ m về phía Tây. Chọn hệ trục tọa độ $Oxyz$ với gốc $O$ đặt tại điểm xuất phát của hai chiếc flycam, mặt phẳng $(Oxy)$ trùng với mặt đất có trục $Ox$ hướng về phía Đông, trục $Oy$ hướng về phía Nam và trục $Oz$ hướng thẳng đứng lên trời, đơn vị đo theo mét.
+}{
+\begin{tikzpicture}[x={(0.25cm,0cm)},y={(-0.18cm,-0.22cm)},z={(0cm,0.25cm)},line join=round,font=\footnotesize]
+\useasboundingbox (-1.9cm,-1.8cm) rectangle (2.6cm,2.1cm);
+\draw[->] (-6,0,0)--(8,0,0) node[below] {$x$};
+\draw[->] (0,-5,0)--(0,6,0) node[below] {$y$};
+\draw[->] (0,0,0)--(0,0,7) node[left] {$z$};
+\node[below left] at (0,0,0) {$O$};
+\node[above] at (-5.5,0,0) {Tây};
+\node[above] at (8,0,0) {Đông};
+\node[right] at (0,-4.5,0) {Bắc};
+\node[right] at (0,5,0) {Nam};
+\draw[dashed] (6,3,5)--(6,3,0) (6,0,0)--(6,3,0)--(0,3,0);
+\draw[dashed] (-4,-2,5)--(-4,-2,0) (-4,0,0)--(-4,-2,0)--(0,-2,0);
+\fill (6,3,5) circle (1.5pt) node[right] {$A$};
+\fill (-4,-2,5) circle (1.5pt) node[left] {$B$};
+\end{tikzpicture}
+}
+\choiceTF
+{\True Tọa độ của chiếc flycam thứ nhất là $A(6;3;5)$}
+{Flycam thứ nhất cách điểm xuất phát một khoảng cách là $8$ m}
+{\True Điểm đối xứng của $A$ qua mặt phẳng tọa độ $(Oxy)$ là $A'(6;3;-5)$}
+{Trên mặt đất, người ta xác định một vị trí sao cho tổng khoảng cách từ đó đến hai chiếc flycam ngắn nhất. Tổng khoảng cách ngắn nhất đó bằng $16$ m}
+\loigiai{
+a) Đúng. Đông là chiều dương $Ox$, Nam là chiều dương $Oy$ nên $A(6;3;5)$.\\
+b) Sai. $OA=\sqrt{6^2+3^2+5^2}=\sqrt{70}\approx8{,}37$ m.\\
+c) Đúng. Điểm đối xứng của $A(6;3;5)$ qua $(Oxy)$ là $A'(6;3;-5)$.\\
+d) Sai. Bắc là chiều âm $Oy$, Tây là chiều âm $Ox$ nên $B(-4;-2;5)$. $A$, $B$ cùng phía với mặt đất $(Oxy)$, $A'(6;3;-5)$ đối xứng với $A$ qua $(Oxy)$.\\
+Với $M$ thuộc $(Oxy)$: $MA+MB=MA'+MB\ge A'B=\sqrt{10^2+5^2+10^2}=15$ m. Tổng khoảng cách ngắn nhất là $15$ m.
+}
+\end{ex}
+
+\begin{ex}
+Khối lượng của 30 củ khoai tây được thu hoạch ở một nông trại được thống kê như bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Khối lượng (gam) & $[70;80)$ & $[80;90)$ & $[90;100)$ & $[100;110)$ & $[110;120)$ \\
+\hline
+Tần số & $3$ & $6$ & $12$ & $6$ & $3$ \\
+\hline
+\end{tabular}
+\end{center}
+\choiceTF
+{\True Khoảng biến thiên của mẫu số liệu ghép nhóm trên là $50$}
+{Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên là $10$}
+{Số trung bình cộng của mẫu số liệu ghép nhóm trên là $90$}
+{\True Phương sai của mẫu số liệu ghép nhóm trên là $120$}
+\loigiai{
+a) Đúng. $R=120-70=50$.\\
+b) Sai. $n=30$. $Q_1$ thuộc nhóm $[80;90)$: $Q_1=80+\dfrac{7{,}5-3}{6}\cdot10=87{,}5$.\\
+$Q_3$ thuộc nhóm $[100;110)$: $Q_3=100+\dfrac{22{,}5-21}{6}\cdot10=102{,}5$. Khoảng tứ phân vị $\Delta_Q=102{,}5-87{,}5=15$.\\
+c) Sai. Giá trị đại diện: $75;\ 85;\ 95;\ 105;\ 115$.\\
+$\overline{x}=\dfrac{3\cdot75+6\cdot85+12\cdot95+6\cdot105+3\cdot115}{30}=95$.\\
+d) Đúng. $s^2=\dfrac{3\cdot(-20)^2+6\cdot(-10)^2+12\cdot0^2+6\cdot10^2+3\cdot20^2}{30}=\dfrac{3600}{30}=120$.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Một hộ làm nghề dệt vải lụa tơ tằm sản xuất mỗi ngày được $x$ mét vải lụa $(1\le x\le18)$. Tổng chi phí sản xuất $x$ mét vải lụa (tính bằng nghìn đồng) cho bởi hàm chi phí:
+\begin{center}
+$C(x)=x^3-3x^2-20x+500$.
+\end{center}
+Giả sử hộ làm nghề dệt này bán hết sản phẩm mỗi ngày với giá 220 nghìn đồng/mét. Gọi $B(x)$ là số tiền bán được và $L(x)$ là lợi nhuận thu được khi bán $x$ mét vải lụa. Hộ làm nghề dệt này cần sản xuất và bán ra mỗi ngày bao nhiêu mét vải lụa để thu được lợi nhuận tối đa. Hãy tính lợi nhuận tối đa đó.
+\shortans{1200}
+\loigiai{
+$B(x)=220x$, $L(x)=B(x)-C(x)=-x^3+3x^2+240x-500$, $1\le x\le18$.\\
+$L'(x)=-3x^2+6x+240=0\Leftrightarrow x=10$ (nhận) hoặc $x=-8$ (loại).\\
+$L(1)=-258$, $L(10)=1200$, $L(18)=-1040$.\\
+Vậy cần sản xuất và bán $10$ mét vải lụa mỗi ngày, lợi nhuận tối đa là $1200$ nghìn đồng.
+}
+\end{ex}
+
+\begin{ex}
+Người ta cắt 4 góc của một tấm nhôm hình vuông 4 hình vuông bằng nhau và gấp lại để được một cái hộp như hình vẽ. Biết tấm nhôm ban đầu có cạnh là 36cm. Hỏi thể tích lớn nhất mà khối hộp có thể đạt được là bao nhiêu ? (\textit{làm tròn đến hàng đơn vị})
+\begin{center}
+\begin{tikzpicture}[scale=0.8,line join=round]
+\useasboundingbox (-0.2,-0.2) rectangle (5.6,1.9);
+\coordinate (A) at (0,0); \coordinate (B) at (3.5,0);
+\coordinate (C) at (5.2,0.6); \coordinate (D) at (1.7,0.6);
+\coordinate (A1) at (0,1); \coordinate (B1) at (3.5,1);
+\coordinate (C1) at (5.2,1.6); \coordinate (D1) at (1.7,1.6);
+\draw[thick] (A)--(B)--(C)--(C1)--(D1)--(A1)--cycle (A1)--(B1)--(C1) (B)--(B1);
+\draw[thick,dashed] (A)--(D)--(C) (D)--(D1);
+\foreach \p in {A,B,C,D,A1,B1,C1,D1} \fill (\p) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+\shortans{3456}
+\loigiai{
+Gọi $x$ (cm) là cạnh hình vuông bị cắt, $0<x<18$. Hộp có đáy là hình vuông cạnh $36-2x$, chiều cao $x$.\\
+$V(x)=x(36-2x)^2$; $V'(x)=(36-2x)(36-6x)=0\Leftrightarrow x=6$ (vì $0<x<18$).\\
+$V'(x)>0$ trên $(0;6)$, $V'(x)<0$ trên $(6;18)$ nên $\max V=V(6)=6\cdot24^2=3456\ \left(\text{cm}^3\right)$.
+}
+\end{ex}
+
+\begin{ex}
+Một máy bay đang cất cánh từ phi trường. Với hệ toạ độ $Oxyz$ được thiết lập như hình vẽ, cho biết $M$ là vị trí của máy bay, $OM=14$; $\widehat{NOB}=32^\circ$; $\widehat{MOC}=65^\circ$. Biết điểm $M(a;b;c)$. Tính tổng $a+2b+3c$ (kết quả làm tròn kết quả đến hàng đơn vị)
+\begin{center}
+\begin{tikzpicture}[x={(-0.2cm,-0.13cm)},y={(0.24cm,0cm)},z={(0cm,0.24cm)},line join=round,font=\footnotesize]
+\useasboundingbox (-2.9cm,-2cm) rectangle (4.3cm,2.6cm);
+\draw[->] (0,0,0)--(12,0,0) node[below] {$x$};
+\draw[->] (0,0,0)--(0,16,0) node[below] {$y$};
+\draw[->] (0,0,0)--(0,0,9) node[right] {$z$};
+\coordinate (O) at (0,0,0);
+\coordinate (M) at (6.72,10.76,5.92);
+\coordinate (N) at (6.72,10.76,0);
+\coordinate (A) at (6.72,0,0);
+\coordinate (B) at (0,10.76,0);
+\coordinate (C) at (0,0,5.92);
+\draw[thick,->] (O)--(M);
+\draw (M)--(N);
+\draw[dashed] (A)--(N)--(B) (O)--(N) (C)--(M);
+\draw[very thick,->] (O)--(2.5,0,0) node[below] {$\overrightarrow{i}$};
+\draw[very thick,->] (O)--(0,2.5,0) node[below] {$\overrightarrow{j}$};
+\draw[very thick,->] (O)--(0,0,2.5) node[right] {$\overrightarrow{k}$};
+\fill (M) circle (1.5pt);
+\node[left] at (O) {$O$};
+\node[above left] at (M) {$M$};
+\node[below] at (N) {$N$};
+\node[above] at (A) {$A$};
+\node[above] at (B) {$B$};
+\node[left] at (C) {$C$};
+\end{tikzpicture}
+\end{center}
+\shortans{46}
+\loigiai{
+$N$ là hình chiếu của $M$ trên $(Oxy)$; $A$, $B$, $C$ là hình chiếu của $M$ trên $Ox$, $Oy$, $Oz$.\\
+$c=OC=OM\cos65^\circ=14\cos65^\circ\approx5{,}917$; $ON=OM\sin65^\circ=14\sin65^\circ$.\\
+$a=OA=ON\sin32^\circ\approx6{,}724$; $b=OB=ON\cos32^\circ\approx10{,}760$.\\
+$a+2b+3c\approx6{,}724+2\cdot10{,}760+3\cdot5{,}917\approx46$.
+}
+\end{ex}
+
+\begin{ex}
+Lương tháng của một số nhân viên một văn phòng được ghi lại như sau (đơn vị: triệu đồng):
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+Lương tháng (triệu đồng) & $[6;8)$ & $[8;10)$ & $[10;12)$ & $[12;14)$ \\
+\hline
+Số nhân viên & $3$ & $6$ & $8$ & $7$ \\
+\hline
+\end{tabular}
+\end{center}
+Tìm khoảng tứ phân vị của mẫu số liệu ghép nhóm trên. (kết quả viết dưới dạng số thập phân, làm tròn đến hàng phần trăm).
+\shortans{3,29}
+\loigiai{
+Cỡ mẫu $n=24$.\\
+$Q_1=\dfrac{x_6+x_7}{2}$ thuộc nhóm $[8;10)$: $Q_1=8+\dfrac{6-3}{6}\cdot2=9$.\\
+$Q_3=\dfrac{x_{18}+x_{19}}{2}$ thuộc nhóm $[12;14)$: $Q_3=12+\dfrac{18-17}{7}\cdot2=\dfrac{86}{7}$.\\
+$\Delta_Q=Q_3-Q_1=\dfrac{86}{7}-9=\dfrac{23}{7}\approx3{,}29$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với một hệ trục toạ độ cho trước (đơn vị đo lấy theo kilômét), ra đa phát hiện một chiếc máy bay di chuyển với vận tốc và hướng không đổi từ điểm $A(800;500;7)$ đến điểm $B(940;550;9)$ trong 10 phút. Nếu máy bay tiếp tục giữ nguyên vận tốc và hướng bay thì toạ độ của máy bay sau 5 phút tiếp theo là $C(x;y;z)$. Tính $x+y+z$.
+\shortans{1595}
+\loigiai{
+$\overrightarrow{AB}=(140;50;2)$. Vận tốc và hướng không đổi nên $\overrightarrow{BC}=\dfrac{5}{10}\overrightarrow{AB}=(70;25;1)$.\\
+Suy ra $C(1010;575;10)$ và $x+y+z=1010+575+10=1595$.
+}
+\end{ex}
+
+\begin{ex}
+Một chiếc đèn trang trí hình tròn được treo song song với mặt phẳng trần nhà nằm ngang bởi ba sợi dây không giãn $OA,OB,OC$ đôi một vuông góc (như hình vẽ dưới đây). Biết lực căng dây tương ứng trên mỗi dây $OA,OB,OC$ lần lượt là $\overrightarrow{F_1},\overrightarrow{F_2},\overrightarrow{F_3}$ thỏa mãn $\left|\overrightarrow{F_1}\right|=\left|\overrightarrow{F_2}\right|=\left|\overrightarrow{F_3}\right|=16$ (N). Tính trọng lượng (đơn vị: N) của chiếc đèn đó. (Làm tròn kết quả đến hàng phần chục).
+\begin{center}
+\begin{tikzpicture}[scale=0.85,line join=round,font=\footnotesize]
+\useasboundingbox (-1.4,-4.2) rectangle (1.6,0.3);
+\draw[blue,line width=2pt] (-1.1,0)--(1.2,0);
+\coordinate (O) at (0,0);
+\coordinate (A) at (-0.78,-2.6);
+\coordinate (B) at (-0.3,-2.38);
+\coordinate (C) at (0.8,-2.6);
+\coordinate (I) at (0,-2.6);
+\fill[blue!15] (0,-2.75) ellipse (0.8 and 0.25);
+\draw[blue] (-0.8,-2.6)--(-0.8,-2.75) (0.8,-2.6)--(0.8,-2.75);
+\draw[blue] (-0.8,-2.75) arc (180:360:0.8 and 0.25);
+\filldraw[blue,fill=blue!20] (I) ellipse (0.8 and 0.25);
+\draw[blue] (O)--(A) (O)--(B) (O)--(C);
+\draw[blue,thick,->] (O)--($(O)!0.45!(A)$) node[left] {$\overrightarrow{F_1}$};
+\draw[blue,thick,->] (O)--($(O)!0.5!(B)$) node[right] {$\overrightarrow{F_2}$};
+\draw[blue,thick,->] (O)--($(O)!0.4!(C)$) node[right] {$\overrightarrow{F_3}$};
+\draw[red,dashed] (I)--(C);
+\fill[red] (I) circle (1.5pt);
+\draw[blue,thick,->] (I)--(0,-4) node[right] {$\overrightarrow{P}$};
+\node[above right] at (O) {$O$};
+\node[right] at (A) {$A$};
+\node[above left] at (B) {$B$};
+\node[right] at (C) {$C$};
+\end{tikzpicture}
+\end{center}
+\shortans{27,7}
+\loigiai{
+Hợp lực $\overrightarrow{F}=\overrightarrow{F_1}+\overrightarrow{F_2}+\overrightarrow{F_3}$ cân bằng với trọng lực $\overrightarrow{P}$ của đèn.\\
+Vì ba dây đôi một vuông góc nên $\left|\overrightarrow{F}\right|^2=\left|\overrightarrow{F_1}\right|^2+\left|\overrightarrow{F_2}\right|^2+\left|\overrightarrow{F_3}\right|^2=3\cdot16^2$.\\
+Suy ra $P=\left|\overrightarrow{F}\right|=16\sqrt{3}\approx27{,}7$ (N).
+}
+\end{ex}

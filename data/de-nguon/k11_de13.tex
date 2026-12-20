@@ -1,0 +1,396 @@
+% Nguon: So GD&DT An Giang - Cum so 09 - De so 01 - De on tap cuoi hoc ki 1 khoi 11, mon Toan, nam hoc 2026-2027, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Cho dãy số $(u_n)$ với $u_n=\dfrac{2}{n+1}$. Ba số hạng đầu của dãy số là
+\choice
+{$\dfrac{2}{3};1;2$}
+{$1;\dfrac{2}{3};\dfrac{4}{3}$}
+{$2;1;\dfrac{2}{3}$}
+{\True $1;\dfrac{2}{3};\dfrac{1}{2}$}
+\loigiai{
+$u_1=\dfrac{2}{2}=1$, $u_2=\dfrac{2}{3}$, $u_3=\dfrac{2}{4}=\dfrac{1}{2}$.
+}
+\end{ex}
+
+\begin{ex}
+Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1=2$ và công bội $q=3$. Giá trị của $u_4$ bằng
+\choice
+{$123$}
+{$17$}
+{\True $54$}
+{$23$}
+\loigiai{
+$u_4=u_1\cdot q^3=2\cdot 3^3=54$.
+}
+\end{ex}
+
+\begin{ex}
+Điều kiện xác định của hàm số $y=\dfrac{1-\cos x}{\sin x-1}$ là
+\choice
+{$\sin x-1\ge 0$}
+{\True $\sin x-1\ne 0$}
+{$\sin x-1>0$}
+{$1-\cos x\ne 0$}
+\loigiai{
+Hàm số xác định khi mẫu số khác $0$, tức là $\sin x-1\ne 0$.
+}
+\end{ex}
+
+\begin{ex}
+Khảo sát thời gian tập thể dục của $40$ học sinh khối $11$ thu được mẫu số liệu ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Thời gian (phút) & $[0;20)$ & $[20;40)$ & $[40;60)$ & $[60;80)$ & $[80;100)$ \\\hline
+Số học sinh & $5$ & $9$ & $10$ & $10$ & $6$ \\\hline
+\end{tabular}
+\end{center}
+Nhóm chứa tứ phân vị thứ nhất của mẫu số liệu trên là
+\choice
+{$[40;60)$}
+{\True $[20;40)$}
+{$[60;80)$}
+{$[80;100)$}
+\loigiai{
+Cỡ mẫu $n=40$, $\dfrac{n}{4}=10$.\\
+Tần số tích lũy: $5$; $14$; $24$; $34$; $40$. Vì $5<10\le 14$ nên nhóm chứa tứ phân vị thứ nhất là $[20;40)$.
+}
+\end{ex}
+
+\begin{ex}
+Hình nào sau đây là hình tứ diện?
+\choice
+{\True \begin{tikzpicture}[scale=0.9,font=\scriptsize,line join=round]
+\useasboundingbox (-0.1,-0.3) rectangle (1.9,2.3);
+\coordinate (S) at (0.6,2);\coordinate (A) at (0.2,0.6);\coordinate (C) at (1.6,0.6);\coordinate (B) at (1.1,0);
+\draw (S)--(A)--(B)--(C)--cycle (S)--(B);
+\draw[dashed] (A)--(C);
+\node[above] at (S) {$S$};\node[left] at (A) {$A$};\node[right] at (C) {$C$};\node[below] at (B) {$B$};
+\end{tikzpicture}}
+{\begin{tikzpicture}[scale=0.9,font=\scriptsize,line join=round]
+\useasboundingbox (-0.4,-0.3) rectangle (1.9,2.3);
+\coordinate (S) at (0.6,2);\coordinate (A) at (0.5,0.6);\coordinate (D) at (1.6,0.6);\coordinate (B) at (-0.1,0);\coordinate (C) at (1,0);
+\draw (S)--(B)--(C)--(D)--cycle (S)--(C);
+\draw[dashed] (S)--(A) (B)--(A)--(D);
+\node[above] at (S) {$S$};\node[above right] at (A) {$A$};\node[right] at (D) {$D$};\node[left] at (B) {$B$};\node[below] at (C) {$C$};
+\end{tikzpicture}}
+{\begin{tikzpicture}[scale=0.9,font=\scriptsize,line join=round]
+\useasboundingbox (-0.4,-0.1) rectangle (1.9,2.3);
+\coordinate (B) at (0.5,2);\coordinate (C) at (1.5,2);\coordinate (A) at (0,1.6);\coordinate (D) at (1,1.6);
+\coordinate (B') at (0.5,0.6);\coordinate (C') at (1.5,0.6);\coordinate (A') at (0,0.2);\coordinate (D') at (1,0.2);
+\draw (A)--(B)--(C)--(D)--cycle (A)--(A')--(D')--(D) (D')--(C')--(C);
+\draw[dashed] (B)--(B')--(C') (B')--(A');
+\node[above] at (B) {$B$};\node[right] at (C) {$C$};\node[left] at (A) {$A$};\node[above] at (D) {$D$};
+\node[above right] at (B') {$B'$};\node[right] at (C') {$C'$};\node[left] at (A') {$A'$};\node[right] at (D') {$D'$};
+\end{tikzpicture}}
+{\begin{tikzpicture}[scale=0.9,font=\scriptsize,line join=round]
+\useasboundingbox (-0.3,-0.3) rectangle (2.1,2.3);
+\coordinate (A') at (0.4,2);\coordinate (C') at (1.8,2);\coordinate (B') at (0.7,1.6);
+\coordinate (A) at (0,0.6);\coordinate (C) at (1.4,0.6);\coordinate (B) at (0.3,0.1);
+\draw (A')--(C')--(B')--cycle (A')--(A)--(B)--(C)--(C') (B')--(B);
+\draw[dashed] (A)--(C);
+\node[above] at (A') {$A'$};\node[right] at (C') {$C'$};\node[above right] at (B') {$B'$};
+\node[left] at (A) {$A$};\node[right] at (C) {$C$};\node[below] at (B) {$B$};
+\end{tikzpicture}}
+\loigiai{
+Hình tứ diện có bốn mặt là bốn tam giác. Hình A là tứ diện $SABC$.\\
+Hình B là hình chóp tứ giác, hình C là hình hộp, hình D là hình lăng trụ tam giác.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Giao tuyến của hai mặt phẳng $(SAB)$ và $(SBO)$ là
+\begin{center}
+\begin{tikzpicture}[scale=0.9,font=\scriptsize,line join=round]
+\useasboundingbox (-0.4,-0.4) rectangle (2.4,3.3);
+\coordinate (S) at (0.3,3);\coordinate (A) at (0.4,1);\coordinate (D) at (2,1);
+\coordinate (B) at (0,0);\coordinate (C) at (1.6,0);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\draw (S)--(B)--(C)--(D)--cycle (S)--(C);
+\draw[dashed] (S)--(A) (B)--(A)--(D) (A)--(C) (B)--(D) (S)--(O);
+\foreach \p in {S,A,B,C,D,O} \fill (\p) circle (1pt);
+\node[above] at (S) {$S$};\node[left] at (A) {$A$};\node[right] at (D) {$D$};
+\node[below left] at (B) {$B$};\node[below right] at (C) {$C$};\node[below] at (O) {$O$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$SO$}
+{$SC$}
+{$SD$}
+{\True $SB$}
+\loigiai{
+$S$ và $B$ cùng thuộc hai mặt phẳng $(SAB)$ và $(SBO)$ nên giao tuyến của hai mặt phẳng là $SB$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình lăng trụ $ABC.A'B'C'$. $\Delta A'B'C'$ là hình chiếu của $\Delta ABC$ qua phép chiếu song song theo phương $BB'$, khi đó hình chiếu của $A$ trên $(A'B'C')$ là điểm
+\begin{center}
+\begin{tikzpicture}[scale=1.1,font=\scriptsize,line join=round]
+\useasboundingbox (-0.3,-0.3) rectangle (2.1,2.3);
+\coordinate (A') at (0.4,2);\coordinate (C') at (1.8,2);\coordinate (B') at (0.7,1.6);
+\coordinate (A) at (0,0.6);\coordinate (C) at (1.4,0.6);\coordinate (B) at (0.3,0.1);
+\draw (A')--(C')--(B')--cycle (A')--(A)--(B)--(C)--(C') (B')--(B);
+\draw[dashed] (A)--(C);
+\node[above] at (A') {$A'$};\node[right] at (C') {$C'$};\node[above right] at (B') {$B'$};
+\node[left] at (A) {$A$};\node[right] at (C) {$C$};\node[below] at (B) {$B$};
+\end{tikzpicture}
+\end{center}
+\choice
+{\True $A'$}
+{$B'$}
+{$C'$}
+{$C$}
+\loigiai{
+Vì $AA'\parallel BB'$ và $A'\in(A'B'C')$ nên hình chiếu của $A$ trên $(A'B'C')$ theo phương $BB'$ là điểm $A'$.
+}
+\end{ex}
+
+\begin{ex}
+Số mặt của hình chóp tứ giác (\textit{tham khảo hình vẽ}) là
+\begin{center}
+\begin{tikzpicture}[scale=0.9,font=\scriptsize,line join=round]
+\useasboundingbox (-0.4,-0.3) rectangle (2.1,2.3);
+\coordinate (S) at (0.6,2);\coordinate (A) at (0.5,0.6);\coordinate (D) at (1.6,0.6);\coordinate (B) at (-0.1,0);\coordinate (C) at (1,0);
+\draw (S)--(B)--(C)--(D)--cycle (S)--(C);
+\draw[dashed] (S)--(A) (B)--(A)--(D);
+\node[above] at (S) {$S$};\node[above right] at (A) {$A$};\node[right] at (D) {$D$};\node[left] at (B) {$B$};\node[below] at (C) {$C$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$7$}
+{\True $5$}
+{$6$}
+{$4$}
+\loigiai{
+Hình chóp tứ giác $S.ABCD$ có $4$ mặt bên $(SAB)$, $(SBC)$, $(SCD)$, $(SDA)$ và $1$ mặt đáy $(ABCD)$ nên có $5$ mặt.
+}
+\end{ex}
+
+\begin{ex}
+Giới hạn nào sau đây bằng $2$?
+\choice
+{$\lim\limits_{n\to+\infty}\dfrac{2n-3}{3n+1}$}
+{$\lim\limits_{n\to+\infty}\dfrac{2n-3}{-n+5}$}
+{\True $\lim\limits_{n\to+\infty}\dfrac{2n-3}{n+5}$}
+{$\lim\limits_{n\to+\infty}\left(-\dfrac{7}{3}\right)^n$}
+\loigiai{
+$\lim\limits_{n\to+\infty}\dfrac{2n-3}{n+5}=\lim\limits_{n\to+\infty}\dfrac{2-\dfrac{3}{n}}{1+\dfrac{5}{n}}=2$.\\
+Các giới hạn A, B lần lượt bằng $\dfrac{2}{3}$, $-2$; dãy $\left(-\dfrac{7}{3}\right)^n$ không có giới hạn hữu hạn vì $\left|-\dfrac{7}{3}\right|>1$.
+}
+\end{ex}
+
+\begin{ex}
+Tính $L=\lim\limits_{x\to 2}\dfrac{2x+1}{x-1}$.
+\choice
+{$L=-1$}
+{$L=2$}
+{$L=1$}
+{\True $L=5$}
+\loigiai{
+$L=\dfrac{2\cdot 2+1}{2-1}=5$.
+}
+\end{ex}
+
+\begin{ex}
+Tính $\lim\limits_{x\to-\infty}\left(9x^3-x^2-2026\right)$.
+\choice
+{$+\infty$}
+{\True $-\infty$}
+{$9$}
+{$-2026$}
+\loigiai{
+$9x^3-x^2-2026=x^3\left(9-\dfrac{1}{x}-\dfrac{2026}{x^3}\right)$.\\
+Vì $\lim\limits_{x\to-\infty}x^3=-\infty$ và $\lim\limits_{x\to-\infty}\left(9-\dfrac{1}{x}-\dfrac{2026}{x^3}\right)=9>0$ nên giới hạn bằng $-\infty$.
+}
+\end{ex}
+
+\begin{ex}
+Hình nào trong các hình dưới đây là đồ thị của hàm số \textbf{không} liên tục tại $x=1$?
+\choice
+{\begin{tikzpicture}[scale=0.45,font=\tiny,line join=round,>=stealth]
+\useasboundingbox (-2.4,-1.6) rectangle (2.6,4.1);
+\draw[->] (-2.2,0)--(2.4,0) node[below] {$x$};
+\draw[->] (0,-1.5)--(0,3.9) node[left] {$y$};
+\draw[dotted] (-1,0)--(-1,-1)--(0,-1) (1,0)--(1,3)--(0,3);
+\draw[thick,smooth,samples=60,domain=-2.05:2.05] plot (\x,{-\x*\x*\x+3*\x+1});
+\node[below left] at (0,0) {$O$};\node[above] at (-1,0) {$-1$};\node[below] at (1,0) {$1$};
+\node[right] at (0,-1) {$-1$};\node[left] at (0,3) {$3$};
+\end{tikzpicture}}
+{\True \begin{tikzpicture}[scale=0.45,font=\tiny,line join=round,>=stealth]
+\useasboundingbox (-2.4,-1.6) rectangle (2.8,4.1);
+\draw[->] (-2.2,0)--(2.6,0) node[below] {$x$};
+\draw[->] (0,-1.5)--(0,3.9) node[left] {$y$};
+\draw[dotted] (0,1)--(1,1) (0,2)--(2,2)--(2,0);
+\draw[thick,smooth,domain=-1.9:1] plot (\x,{\x*\x});
+\draw[thick,domain=1:2.4] plot (\x,{2*\x-2});
+\fill (1,1) circle (2pt);
+\node[above left] at (0,0) {$O$};
+\foreach \t in {-2,-1,1,2} \node[below] at (\t,0) {$\t$};
+\node[left] at (0,1) {$1$};\node[left] at (0,2) {$2$};\node[left] at (0,-1) {$-1$};
+\end{tikzpicture}}
+{\begin{tikzpicture}[scale=0.45,font=\tiny,line join=round,>=stealth]
+\useasboundingbox (-2.4,-1.6) rectangle (2.6,4.1);
+\draw[->] (-2.2,0)--(2.4,0) node[below] {$x$};
+\draw[->] (0,-1.5)--(0,3.9) node[left] {$y$};
+\draw[dotted] (0,1)--(1,1)--(1,0);
+\draw[thick,smooth,domain=-1.9:1.9] plot (\x,{\x*\x});
+\node[below left] at (0,0) {$O$};\node[below] at (1,0) {$1$};\node[left] at (0,1) {$1$};
+\end{tikzpicture}}
+{\begin{tikzpicture}[scale=0.45,font=\tiny,line join=round,>=stealth]
+\useasboundingbox (-2.4,-1.6) rectangle (3.4,4.1);
+\draw[->] (-1.5,0)--(3.2,0) node[below] {$x$};
+\draw[->] (0,-1.5)--(0,3.9) node[left] {$y$};
+\draw[dotted] (0,1)--(1,1)--(1,0);
+\draw[thick,domain=-1.4:2.8] plot (\x,{-\x+2});
+\node[below left] at (0,0) {$O$};\node[below] at (1,0) {$1$};\node[below left] at (2,0) {$2$};
+\node[left] at (0,1) {$1$};\node[left] at (0,2) {$2$};
+\end{tikzpicture}}
+\loigiai{
+Ở hình B: khi $x\to 1^-$ đồ thị tiến đến điểm $(1;1)$, khi $x\to 1^+$ đồ thị tiến đến điểm $(1;0)$, nên $\lim\limits_{x\to 1^-}f(x)=1\ne 0=\lim\limits_{x\to 1^+}f(x)$. Đồ thị bị ngắt quãng tại $x=1$, do đó hàm số không liên tục tại $x=1$.\\
+Các đồ thị A, C, D là những đường liền nét tại $x=1$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Cho hàm số $f(x)=\dfrac{3x^2-10x+3}{x^2-5x+6}$.
+\choiceTF
+{\True $\lim\limits_{x\to+\infty}f(x)=3$}
+{$\lim\limits_{x\to 3}\left(3x^2-10x+3\right)=3$ và $\lim\limits_{x\to 3}\left(x^2-5x+6\right)=0$}
+{$\lim\limits_{x\to 3}\dfrac{3x^2-10x+3}{x^2-5x+6}=\lim\limits_{x\to 3}\dfrac{(x-3)\left(x-\dfrac{1}{3}\right)}{(x-3)(x-2)}$}
+{\True $\lim\limits_{x\to 3}f(x)=8$}
+\loigiai{
+a) Đúng. $\lim\limits_{x\to+\infty}f(x)=\lim\limits_{x\to+\infty}\dfrac{3-\dfrac{10}{x}+\dfrac{3}{x^2}}{1-\dfrac{5}{x}+\dfrac{6}{x^2}}=3$.\\
+b) Sai. $\lim\limits_{x\to 3}\left(3x^2-10x+3\right)=27-30+3=0$ (không bằng $3$).\\
+c) Sai. $3x^2-10x+3=3(x-3)\left(x-\dfrac{1}{3}\right)=(x-3)(3x-1)$, đẳng thức đã cho thiếu hệ số $3$.\\
+d) Đúng. $\lim\limits_{x\to 3}f(x)=\lim\limits_{x\to 3}\dfrac{(x-3)(3x-1)}{(x-3)(x-2)}=\lim\limits_{x\to 3}\dfrac{3x-1}{x-2}=\dfrac{8}{1}=8$.
+}
+\end{ex}
+
+\begin{ex}
+Trong hội chợ Tết, một công ty sữa muốn xếp các hộp sữa theo thứ tự từ trên xuống dưới như sau: hàng thứ nhất có $1$ hộp sữa, hàng thứ hai có $3$ hộp sữa, hàng thứ ba có $5$ hộp sữa, \ldots{} cứ như thế, số lượng hộp sữa của hàng sau lớn hơn số lượng hộp sữa của hàng trước nó là $2$ hộp sữa. Gọi $u_n$ là số hộp sữa ở hàng thứ $n$.
+\choiceTF
+{$u_3=3$}
+{\True Dãy số $(u_n)$ là cấp số cộng có số hạng đầu $u_1=1$ và công sai $d=2$}
+{Số hộp sữa ở hàng thứ $20$ lớn hơn $40$ hộp sữa}
+{\True Người ta xếp hết $900$ hộp sữa thì số hàng được xếp theo cách trên là $30$}
+\loigiai{
+a) Sai. $u_3=5$.\\
+b) Đúng. Mỗi hàng sau nhiều hơn hàng trước $2$ hộp nên $(u_n)$ là cấp số cộng với $u_1=1$, $d=2$.\\
+c) Sai. $u_{20}=u_1+19d=1+19\cdot 2=39<40$.\\
+d) Đúng. Tổng số hộp sữa của $n$ hàng đầu: $S_n=\dfrac{n\left[2u_1+(n-1)d\right]}{2}=\dfrac{n\left[2+2(n-1)\right]}{2}=n^2$.\\
+$S_n=900\Leftrightarrow n^2=900\Leftrightarrow n=30$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm cạnh $SA$, $SD$ (\textit{tham khảo hình vẽ}).
+\choiceTF
+{\True Đường thẳng $MN$ song song với đường thẳng $BC$}
+{Đường thẳng $OM$ song song với mặt phẳng $(SAC)$}
+{\True Mặt phẳng $(OMN)$ song song với mặt phẳng $(SBC)$}
+{\True Giao tuyến của $2$ mặt phẳng $(MCD)$ và $(SAB)$ là đường thẳng $d$ đi qua $M$ và song song $AB$}
+}{
+\begin{tikzpicture}[scale=0.95,font=\scriptsize,line join=round]
+\useasboundingbox (-0.4,-0.4) rectangle (3.3,3.8);
+\coordinate (S) at (0.4,3.5);\coordinate (A) at (0.8,1.3);\coordinate (B) at (2.9,1.3);
+\coordinate (D) at (0,0);\coordinate (C) at ($(B)+(D)-(A)$);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (M) at ($(S)!0.5!(A)$);\coordinate (N) at ($(S)!0.5!(D)$);
+\draw (S)--(D)--(C)--(B)--cycle (S)--(C);
+\draw[dashed] (S)--(A) (D)--(A)--(B) (A)--(C) (B)--(D) (M)--(N)--(O)--cycle;
+\foreach \p in {S,A,B,C,D,O,M,N} \fill (\p) circle (1pt);
+\node[above] at (S) {$S$};\node[above left] at (A) {$A$};\node[right] at (B) {$B$};
+\node[below left] at (D) {$D$};\node[below] at (C) {$C$};\node[below] at (O) {$O$};
+\node[right] at (M) {$M$};\node[left] at (N) {$N$};
+\end{tikzpicture}
+}
+\loigiai{
+a) Đúng. $MN$ là đường trung bình của tam giác $SAD$ nên $MN\parallel AD$, mà $AD\parallel BC$ nên $MN\parallel BC$.\\
+b) Sai. $O\in AC$, $M\in SA$ nên $O$, $M$ đều thuộc $(SAC)$, suy ra $OM\subset(SAC)$; do đó $OM$ không song song với $(SAC)$.\\
+c) Đúng. $OM$ là đường trung bình của tam giác $SAC$ nên $OM\parallel SC$; $ON$ là đường trung bình của tam giác $SBD$ nên $ON\parallel SB$. Hai đường thẳng cắt nhau $OM$, $ON$ của $(OMN)$ lần lượt song song với $SC$, $SB$ nằm trong $(SBC)$ nên $(OMN)\parallel(SBC)$.\\
+d) Đúng. $M\in SA\subset(SAB)$ và $M\in(MCD)$ nên $M$ là điểm chung của hai mặt phẳng. Hai mặt phẳng lần lượt chứa hai đường thẳng song song $CD$ và $AB$ nên giao tuyến là đường thẳng $d$ đi qua $M$ và song song với $AB$.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Cho hàm số $f(x)=\begin{cases}\dfrac{\sqrt{x-2025}-1}{x-2026} & \text{khi } x>2026\\ x-0{,}5m & \text{khi } x\le 2026.\end{cases}$ Tìm $m$ để hàm số liên tục tại điểm $x=2026$.
+\shortans{4051}
+\loigiai{
+$\lim\limits_{x\to 2026^+}f(x)=\lim\limits_{x\to 2026^+}\dfrac{\sqrt{x-2025}-1}{x-2026}=\lim\limits_{x\to 2026^+}\dfrac{x-2026}{(x-2026)\left(\sqrt{x-2025}+1\right)}$\\
+$=\lim\limits_{x\to 2026^+}\dfrac{1}{\sqrt{x-2025}+1}=\dfrac{1}{2}$.\\
+$\lim\limits_{x\to 2026^-}f(x)=f(2026)=2026-0{,}5m$.\\
+Hàm số liên tục tại $x=2026\Leftrightarrow 2026-0{,}5m=\dfrac{1}{2}\Leftrightarrow m=4051$.
+}
+\end{ex}
+
+\begin{ex}
+Cho $\lim\limits_{x\to 3}f(x)=2026$. Tính $\lim\limits_{x\to 3}\left(10-x+f(x)\right)$.
+\shortans{2033}
+\loigiai{
+$\lim\limits_{x\to 3}\left(10-x+f(x)\right)=\lim\limits_{x\to 3}(10-x)+\lim\limits_{x\to 3}f(x)=7+2026=2033$.
+}
+\end{ex}
+
+\PhanIV
+
+\begin{ex}
+Tính $\lim\limits_{n\to+\infty}\dfrac{3n^2+5n+2}{n^2-7}$.
+\loigiai{
+$\lim\limits_{n\to+\infty}\dfrac{3n^2+5n+2}{n^2-7}=\lim\limits_{n\to+\infty}\dfrac{3+\dfrac{5}{n}+\dfrac{2}{n^2}}{1-\dfrac{7}{n^2}}=\dfrac{3+0+0}{1-0}=3$.
+}
+\end{ex}
+
+\begin{ex}
+Giải phương trình: $\tan 2x=-\sqrt{3}$.
+\loigiai{
+Điều kiện: $\cos 2x\ne 0\Leftrightarrow x\ne\dfrac{\pi}{4}+k\dfrac{\pi}{2}$ $(k\in\mathbb{Z})$.\\
+$\tan 2x=-\sqrt{3}\Leftrightarrow\tan 2x=\tan\left(-\dfrac{\pi}{3}\right)\Leftrightarrow 2x=-\dfrac{\pi}{3}+k\pi\Leftrightarrow x=-\dfrac{\pi}{6}+k\dfrac{\pi}{2}$ $(k\in\mathbb{Z})$ (thỏa điều kiện).\\
+Vậy phương trình có nghiệm $x=-\dfrac{\pi}{6}+k\dfrac{\pi}{2}$, $k\in\mathbb{Z}$.
+}
+\end{ex}
+
+\begin{ex}
+Chứng minh rằng phương trình $3x^5+5x^3-5=0$ có ít nhất một nghiệm trong khoảng $(0;1)$.
+\loigiai{
+Xét hàm số $f(x)=3x^5+5x^3-5$. Hàm số $f(x)$ là hàm đa thức nên liên tục trên $\mathbb{R}$, do đó liên tục trên đoạn $[0;1]$.\\
+Ta có $f(0)=-5$, $f(1)=3+5-5=3$ nên $f(0)\cdot f(1)=-15<0$.\\
+Vậy phương trình $f(x)=0$ có ít nhất một nghiệm trong khoảng $(0;1)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $SB$; $O$ là giao điểm của $AC$ và $BD$.\\
+a) Xác định $I$ là giao điểm của $SO$ và mặt phẳng $(MNCD)$.\\
+b) Tính tỉ số $\dfrac{SI}{IO}$.
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=1.1,font=\footnotesize,line join=round]
+\useasboundingbox (-0.4,-0.4) rectangle (4.9,4.3);
+\coordinate (A) at (0,0);\coordinate (B) at (3,0);\coordinate (C) at (4.4,1.5);\coordinate (D) at (1.4,1.5);
+\coordinate (S) at (1.6,4);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (M) at ($(S)!0.5!(A)$);\coordinate (N) at ($(S)!0.5!(B)$);
+\coordinate (I) at ($(S)!2/3!(O)$);
+\draw (S)--(A)--(B)--(C)--cycle (S)--(B) (M)--(N)--(C);
+\draw[dashed] (A)--(D)--(C) (S)--(D) (A)--(C) (B)--(D) (S)--(O) (M)--(D)--(N);
+\foreach \p in {S,A,B,C,D,O,M,N,I} \fill (\p) circle (1pt);
+\node[above] at (S) {$S$};\node[below left] at (A) {$A$};\node[below right] at (B) {$B$};
+\node[right] at (C) {$C$};\node[left] at (D) {$D$};\node[below] at (O) {$O$};
+\node[left] at (M) {$M$};\node[right] at (N) {$N$};\node[right] at (I) {$I$};
+\end{tikzpicture}
+\end{center}
+a) $MN$ là đường trung bình của tam giác $SAB$ nên $MN\parallel AB$, mà $AB\parallel CD$ nên $MN\parallel CD$; do đó bốn điểm $M$, $N$, $C$, $D$ đồng phẳng.\\
+Trong mặt phẳng $(SBD)$, gọi $I=SO\cap DN$. Vì $DN\subset(MNCD)$ nên $I=SO\cap(MNCD)$.\\
+b) Trong tam giác $SBD$: $SO$ là đường trung tuyến ($O$ là trung điểm $BD$), $DN$ là đường trung tuyến ($N$ là trung điểm $SB$). Do đó $I$ là trọng tâm tam giác $SBD$, suy ra $SI=\dfrac{2}{3}SO$, $IO=\dfrac{1}{3}SO$.\\
+Vậy $\dfrac{SI}{IO}=2$.
+}
+\end{ex}

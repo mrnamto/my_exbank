@@ -1,0 +1,176 @@
+{
+ "lop": 12,
+ "ten": "Toán 12 - Học kì 1 (bản nháp theo SGK Kết nối tri thức, chờ giáo viên thay)",
+ "ghichu": "tukhoa: từ khóa mạnh (3 điểm); tukhoaPhu: từ khóa yếu (1 điểm). Từ khóa so khớp chữ thường trên lời đề và mã TeX; viết 're:' ở đầu để dùng biểu thức chính quy. loaiCau: các loại câu dùng trong ma trận của khối; cauTruc: số câu chuẩn mỗi loại (để cảnh báo).",
+ "loaiCau": [
+  "TN",
+  "DS",
+  "TLN"
+ ],
+ "cauTruc": {
+  "TN": 12,
+  "DS": 4,
+  "TLN": 6
+ },
+ "chuong": [
+  {
+   "ma": "12.C1",
+   "ten": "Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị của hàm số",
+   "bai": [
+    {
+     "ma": "12.C1.B1",
+     "ten": "Bài 1. Tính đơn điệu và cực trị của hàm số",
+     "tukhoa": [
+      "đồng biến",
+      "nghịch biến",
+      "đơn điệu",
+      "cực đại",
+      "cực tiểu",
+      "cực trị"
+     ],
+     "tukhoaPhu": [
+      "f'(x)",
+      "khoảng nào"
+     ]
+    },
+    {
+     "ma": "12.C1.B2",
+     "ten": "Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số",
+     "tukhoa": [
+      "giá trị lớn nhất",
+      "giá trị nhỏ nhất",
+      "\\max",
+      "\\min"
+     ],
+     "tukhoaPhu": [
+      "trên đoạn"
+     ]
+    },
+    {
+     "ma": "12.C1.B3",
+     "ten": "Bài 3. Đường tiệm cận của đồ thị hàm số",
+     "tukhoa": [
+      "tiệm cận"
+     ],
+     "tukhoaPhu": []
+    },
+    {
+     "ma": "12.C1.B4",
+     "ten": "Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số",
+     "tukhoa": [
+      "tâm đối xứng",
+      "đồ thị nào",
+      "hàm số nào",
+      "đường cong"
+     ],
+     "tukhoaPhu": [
+      "đồ thị",
+      "bảng biến thiên",
+      "\\tkztab",
+      "giao điểm"
+     ]
+    },
+    {
+     "ma": "12.C1.B5",
+     "ten": "Bài 5. Ứng dụng đạo hàm để giải quyết một số vấn đề liên quan đến thực tiễn",
+     "tukhoa": [
+      "chi phí",
+      "lợi nhuận",
+      "doanh thu",
+      "sản xuất",
+      "tốc độ",
+      "vận tốc"
+     ],
+     "tukhoaPhu": [
+      "thời điểm",
+      "tối đa",
+      "tối thiểu",
+      "triệu đồng",
+      "nghìn đồng"
+     ]
+    }
+   ]
+  },
+  {
+   "ma": "12.C2",
+   "ten": "Chương II. Vectơ và hệ trục tọa độ trong không gian",
+   "bai": [
+    {
+     "ma": "12.C2.B6",
+     "ten": "Bài 6. Vectơ trong không gian",
+     "tukhoa": [
+      "hình hộp",
+      "tứ diện",
+      "lăng trụ",
+      "góc giữa hai vectơ"
+     ],
+     "tukhoaPhu": [
+      "\\overrightarrow",
+      "hình chóp",
+      "tích vô hướng"
+     ]
+    },
+    {
+     "ma": "12.C2.B7",
+     "ten": "Bài 7. Hệ trục tọa độ trong không gian",
+     "tukhoa": [
+      "hình chiếu",
+      "tọa độ của điểm",
+      "toạ độ của điểm",
+      "hệ trục"
+     ],
+     "tukhoaPhu": [
+      "oxyz",
+      "tọa độ",
+      "toạ độ"
+     ]
+    },
+    {
+     "ma": "12.C2.B8",
+     "ten": "Bài 8. Biểu thức tọa độ của các phép toán vectơ",
+     "tukhoa": [
+      "trọng tâm",
+      "trung điểm",
+      "độ dài vectơ",
+      "re:\\\\overrightarrow\\{?[a-z]\\}?\\s*=\\s*\\("
+     ],
+     "tukhoaPhu": [
+      "oxyz",
+      "tích vô hướng",
+      "cùng phương"
+     ]
+    }
+   ]
+  },
+  {
+   "ma": "12.C3",
+   "ten": "Chương III. Các số đặc trưng đo mức độ phân tán cho mẫu số liệu ghép nhóm",
+   "bai": [
+    {
+     "ma": "12.C3.B9",
+     "ten": "Bài 9. Khoảng biến thiên và khoảng tứ phân vị",
+     "tukhoa": [
+      "khoảng biến thiên",
+      "tứ phân vị"
+     ],
+     "tukhoaPhu": [
+      "ghép nhóm",
+      "mẫu số liệu"
+     ]
+    },
+    {
+     "ma": "12.C3.B10",
+     "ten": "Bài 10. Phương sai và độ lệch chuẩn",
+     "tukhoa": [
+      "phương sai",
+      "độ lệch chuẩn"
+     ],
+     "tukhoaPhu": [
+      "ghép nhóm",
+      "mẫu số liệu"
+     ]
+    }
+   ]
+  }
+ ]
+}

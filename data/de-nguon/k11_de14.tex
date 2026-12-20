@@ -1,0 +1,360 @@
+% Nguon: So GD&DT An Giang - Cum so 10 - De on tap cuoi hoc ki 1 khoi 11, mon Toan, nam hoc 2026-2027, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Công thức nào sau đây là đúng với cấp số cộng có số hạng đầu $u_1$, công sai $d$, $n\ge 2$?
+\choice
+{\True $u_n=u_1+(n-1)d$}
+{$u_n=u_1+d$}
+{$u_n=u_1-(n-1)d$}
+{$u_n=u_1+(n+1)d$}
+\loigiai{
+Số hạng tổng quát của cấp số cộng: $u_n=u_1+(n-1)d$ với $n\ge 2$.
+}
+\end{ex}
+
+\begin{ex}
+Hình vẽ nào trong các hình dưới đây là hình biểu diễn của hình tứ diện $ABCD$ có $M$ là trung điểm của $BC$?
+\begin{center}
+\begin{tikzpicture}[scale=0.6,font=\scriptsize,line join=round]
+\useasboundingbox (-0.6,-2.1) rectangle (18.5,2.6);
+\foreach \i/\P/\Q/\t/\pos in {1/A/B/0.5/left,2/B/C/0.5/below left,3/B/D/0.62/above right,4/C/D/0.5/below right}{
+\begin{scope}[xshift={(\i-1)*4.9cm}]
+\coordinate (B) at (0,0);\coordinate (A) at (1.35,2.15);\coordinate (D) at (2.95,0.08);\coordinate (C) at (1.5,-0.92);
+\coordinate (M) at ($(\P)!\t!(\Q)$);
+\draw (A)--(B)--(C)--(D)--cycle (A)--(C);
+\draw[dashed] (B)--(D);
+\foreach \p in {A,B,C,D,M} \fill (\p) circle (1.5pt);
+\node[above] at (A) {$A$};\node[left] at (B) {$B$};\node[right] at (D) {$D$};\node[below] at (C) {$C$};
+\node[\pos] at (M) {$M$};
+\node at (1.5,-1.8) {\textit{Hình \i}};
+\end{scope}}
+\end{tikzpicture}
+\end{center}
+\choice
+{\textit{Hình 1}}
+{\True \textit{Hình 2}}
+{\textit{Hình 3}}
+{\textit{Hình 4}}
+\loigiai{
+Ở Hình 1, $M$ thuộc cạnh $AB$; ở Hình 3, $M$ thuộc cạnh $BD$; ở Hình 4, $M$ thuộc cạnh $CD$. Chỉ ở Hình 2, $M$ là trung điểm của cạnh $BC$.
+}
+\end{ex}
+
+\begin{ex}
+Cho đường thẳng $a$ không nằm trong mặt phẳng $(P)$. Điều kiện nào sau đây đủ để kết luận $a\parallel(P)$?
+\choice
+{$a\parallel b$ và $b$ cắt $(P)$}
+{$a$ và $b$ chéo nhau và $b\subset(P)$}
+{$a$ và $b$ cắt nhau và $b\subset(P)$}
+{\True $a\parallel b$ và $b\subset(P)$}
+\loigiai{
+Theo định lí: nếu đường thẳng $a$ không nằm trong $(P)$ và song song với một đường thẳng $b$ nằm trong $(P)$ thì $a\parallel(P)$.
+}
+\end{ex}
+
+\begin{ex}
+Góc có số đo $15^\circ$ thì có số đo theo radian là
+\choice
+{$\dfrac{\pi}{8}$}
+{\True $\dfrac{\pi}{12}$}
+{$\dfrac{\pi}{15}$}
+{$\dfrac{\pi}{6}$}
+\loigiai{
+$15^\circ=15\cdot\dfrac{\pi}{180}=\dfrac{\pi}{12}$.
+}
+\end{ex}
+
+\begin{ex}
+Phương trình $\sin x=0$ có nghiệm là
+\choice
+{$x=\dfrac{\pi}{2}+k\pi$ $(k\in\mathbb{Z})$}
+{$x=-\dfrac{\pi}{2}+k2\pi$ $(k\in\mathbb{Z})$}
+{\True $x=k\pi$ $(k\in\mathbb{Z})$}
+{$x=\dfrac{\pi}{2}+k2\pi$ $(k\in\mathbb{Z})$}
+\loigiai{
+$\sin x=0\Leftrightarrow x=k\pi$ $(k\in\mathbb{Z})$.
+}
+\end{ex}
+
+\begin{ex}
+Tìm giá trị của biểu thức $N=\lim\limits_{x\to 1}\dfrac{2x-1}{x+3}$?
+\choice
+{$N=0$}
+{$N=1$}
+{$N=\dfrac{1}{2}$}
+{\True $N=\dfrac{1}{4}$}
+\loigiai{
+$N=\lim\limits_{x\to 1}\dfrac{2x-1}{x+3}=\dfrac{2\cdot 1-1}{1+3}=\dfrac{1}{4}$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.65]{
+Cho tứ diện $ABCD$, gọi $M$, $N$ lần lượt là trung điểm các cạnh $AB$ và $BC$. Đường thẳng $MN$ song song với mặt phẳng nào sau đây?
+\choice
+{$(BCD)$}
+{$(ABC)$}
+{\True $(ACD)$}
+{$(BAD)$}
+}{
+\begin{tikzpicture}[scale=0.75,font=\scriptsize,line join=round]
+\useasboundingbox (-0.5,-0.5) rectangle (3.4,3.6);
+\coordinate (A) at (0,1.15);\coordinate (C) at (2.95,1.2);\coordinate (D) at (1.1,0);\coordinate (B) at (1.4,3.2);
+\coordinate (M) at ($(A)!0.5!(B)$);\coordinate (N) at ($(B)!0.5!(C)$);
+\draw (B)--(A)--(D)--(C)--cycle (B)--(D);
+\draw[dashed] (A)--(C) (M)--(N);
+\foreach \p in {A,B,C,D,M,N} \fill (\p) circle (1.2pt);
+\node[above] at (B) {$B$};\node[left] at (A) {$A$};\node[right] at (C) {$C$};\node[below] at (D) {$D$};
+\node[left] at (M) {$M$};\node[right] at (N) {$N$};
+\end{tikzpicture}
+}
+\loigiai{
+$MN$ là đường trung bình của tam giác $ABC$ nên $MN\parallel AC$. Mà $AC\subset(ACD)$ và $MN\not\subset(ACD)$ nên $MN\parallel(ACD)$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.65]{
+Cho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng $(ABA')$ song song với
+\choice
+{$(AA'C')$}
+{\True $(CC'D')$}
+{$(ADD')$}
+{$(BB'A')$}
+}{
+\begin{tikzpicture}[scale=0.75,font=\scriptsize,line join=round]
+\useasboundingbox (-0.5,-0.4) rectangle (4.4,3.9);
+\coordinate (A) at (0,0);\coordinate (D) at (2.75,0);\coordinate (B) at (0.85,0.9);\coordinate (C) at (3.6,0.9);
+\coordinate (A') at (0.35,2.6);\coordinate (D') at (3.1,2.6);\coordinate (B') at (1.2,3.5);\coordinate (C') at (3.95,3.5);
+\draw (A)--(D)--(C)--(C')--(B')--(A')--cycle (A')--(D')--(D) (D')--(C');
+\draw[dashed] (A)--(B)--(C) (B)--(B');
+\foreach \p in {A,B,C,D,A',B',C',D'} \fill (\p) circle (1.2pt);
+\node[below left] at (A) {$A$};\node[below] at (D) {$D$};\node[above left] at (B) {$B$};\node[right] at (C) {$C$};
+\node[left] at (A') {$A'$};\node[below right] at (D') {$D'$};\node[above] at (B') {$B'$};\node[above right] at (C') {$C'$};
+\end{tikzpicture}
+}
+\loigiai{
+$(ABA')$ chính là mặt phẳng $(ABB'A')$. Hai mặt đối diện của hình hộp song song với nhau nên $(ABB'A')\parallel(DCC'D')$, tức là $(ABA')\parallel(CC'D')$.
+}
+\end{ex}
+
+\begin{ex}
+Cho $\lim\limits_{x\to+\infty}f(x)=2$. Giá trị $\lim\limits_{x\to+\infty}3f(x)$ bằng
+\choice
+{$5$}
+{$2$}
+{\True $6$}
+{$3$}
+\loigiai{
+$\lim\limits_{x\to+\infty}3f(x)=3\lim\limits_{x\to+\infty}f(x)=3\cdot 2=6$.
+}
+\end{ex}
+
+\begin{ex}
+Doanh thu bán hàng trong $20$ ngày được lựa chọn ngẫu nhiên của một cửa hàng được ghi lại ở bảng sau (đơn vị: triệu đồng):
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Doanh thu & $[5;7)$ & $[7;9)$ & $[9;11)$ & $[11;13)$ & $[13;15)$ \\\hline
+Số ngày & $2$ & $7$ & $7$ & $3$ & $1$ \\\hline
+\end{tabular}
+\end{center}
+Trung vị của mẫu số liệu trên thuộc khoảng nào trong các khoảng dưới đây?
+\choice
+{$[7;9)$}
+{\True $[9;11)$}
+{$[11;13)$}
+{$[13;15)$}
+\loigiai{
+Cỡ mẫu $n=20$, $\dfrac{n}{2}=10$.\\
+Tần số tích lũy: $2$; $9$; $16$; $19$; $20$. Vì $9<10\le 16$ nên trung vị thuộc nhóm $[9;11)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho mẫu số liệu ghép nhóm về thống kê nhiệt độ tại một địa điểm trong $30$ ngày, ta có bảng số liệu sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+Nhiệt độ ($^\circ$C) & $[18;21)$ & $[21;24)$ & $[24;27)$ & $[27;30)$ \\\hline
+Số ngày & $6$ & $12$ & $9$ & $3$ \\\hline
+\end{tabular}
+\end{center}
+Nhiệt độ trung bình trong $30$ ngày trên là:
+\choice
+{$21{,}9$}
+{$24{,}0$}
+{\True $23{,}4$}
+{$24{,}9$}
+\loigiai{
+Giá trị đại diện các nhóm: $19{,}5$; $22{,}5$; $25{,}5$; $28{,}5$.\\
+$\overline{x}=\dfrac{6\cdot 19{,}5+12\cdot 22{,}5+9\cdot 25{,}5+3\cdot 28{,}5}{30}=\dfrac{702}{30}=23{,}4$.
+}
+\end{ex}
+
+\begin{ex}
+Biết $\cos\alpha=\dfrac{3}{5}$ và $0<\alpha<\dfrac{\pi}{2}$. Khi đó $\sin 2\alpha$ bằng
+\choice
+{\True $\dfrac{24}{25}$}
+{$-\dfrac{24}{25}$}
+{$\dfrac{12}{25}$}
+{$-\dfrac{12}{25}$}
+\loigiai{
+Vì $0<\alpha<\dfrac{\pi}{2}$ nên $\sin\alpha>0$, $\sin\alpha=\sqrt{1-\dfrac{9}{25}}=\dfrac{4}{5}$.\\
+$\sin 2\alpha=2\sin\alpha\cos\alpha=2\cdot\dfrac{4}{5}\cdot\dfrac{3}{5}=\dfrac{24}{25}$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Một cửa hàng đã ghi lại số tiền bán xăng của khách hàng đi xe máy trong $1$ ngày, được cho ở bảng số liệu ghép nhóm sau.
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+Số tiền (nghìn đồng) & $[0;30)$ & $[30;60)$ & $[60;90)$ & $[90;120)$ \\\hline
+Số khách hàng & $3$ & $15$ & $10$ & $7$ \\\hline
+\end{tabular}
+\end{center}
+Các mệnh đề sau đúng hay sai?
+\choiceTF
+{\True Số khách hàng mua xăng từ $30$ nghìn đồng đến dưới $60$ nghìn đồng là $15$ khách hàng}
+{Cỡ mẫu của mẫu số liệu là $n=30$}
+{Nhóm chứa tứ phân vị thứ ba $Q_3$ là $[30;60)$}
+{\True Mức tiền mua xăng \textit{(nghìn đồng)} mà khoảng $75\%$ số khách hàng không vượt quá là $\mathbf{84{,}75}$ nghìn đồng}
+\loigiai{
+a) Đúng. Nhóm $[30;60)$ có tần số $15$.\\
+b) Sai. Cỡ mẫu $n=3+15+10+7=35$.\\
+c) Sai. $\dfrac{3n}{4}=26{,}25$; tần số tích lũy: $3$; $18$; $28$; $35$. Vì $18<26{,}25\le 28$ nên nhóm chứa $Q_3$ là $[60;90)$.\\
+d) Đúng. Mức tiền cần tìm là $Q_3=60+\dfrac{26{,}25-18}{10}\cdot 30=84{,}75$ (nghìn đồng).
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm $SA$, $SD$.
+\choiceTF
+{$MO\parallel SB$}
+{\True $SO$ là giao tuyến của hai mặt phẳng $(SAC)$ và $(SDB)$}
+{\True $(MNO)\parallel(SBC)$}
+{\True $MO\parallel(SBC)$}
+}{
+\begin{tikzpicture}[scale=0.85,font=\scriptsize,line join=round]
+\useasboundingbox (-0.4,-0.4) rectangle (4.6,3.9);
+\coordinate (A) at (0,0);\coordinate (D) at (3,0);\coordinate (B) at (1.2,1.03);\coordinate (C) at (4.2,1.03);
+\coordinate (S) at (1.8,3.58);\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (M) at ($(S)!0.5!(A)$);\coordinate (N) at ($(S)!0.5!(D)$);
+\draw (S)--(A)--(D)--(C)--cycle (S)--(D);
+\draw[dashed] (S)--(B) (A)--(B)--(C) (A)--(C) (B)--(D);
+\foreach \p in {S,A,B,C,D,O,M,N} \fill (\p) circle (1.2pt);
+\node[above] at (S) {$S$};\node[left] at (A) {$A$};\node[above left] at (B) {$B$};\node[right] at (C) {$C$};
+\node[below right] at (D) {$D$};\node[below=1pt] at (O) {$O$};\node[left] at (M) {$M$};\node[right] at (N) {$N$};
+\end{tikzpicture}
+}
+\loigiai{
+a) Sai. $MO$ là đường trung bình của tam giác $SAC$ nên $MO\parallel SC$. Mà $SC$ và $SB$ cắt nhau tại $S$ nên $MO$ không song song với $SB$.\\
+b) Đúng. $S$ là điểm chung thứ nhất; $O=AC\cap BD$ nên $O$ là điểm chung thứ hai của $(SAC)$ và $(SDB)$. Vậy $(SAC)\cap(SDB)=SO$.\\
+c) Đúng. $MO\parallel SC$; $NO$ là đường trung bình của tam giác $SBD$ nên $NO\parallel SB$. Mặt phẳng $(MNO)$ chứa hai đường thẳng cắt nhau $MO$, $NO$ lần lượt song song với $SC$, $SB$ nằm trong $(SBC)$ nên $(MNO)\parallel(SBC)$.\\
+d) Đúng. $MO\parallel SC\subset(SBC)$ và $MO\not\subset(SBC)$ nên $MO\parallel(SBC)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $f(x)=\begin{cases}\dfrac{x^2-3x+2}{x-1} & (x\ne 1)\\ a-2025 & (x=1)\end{cases}$, khi đó:
+\choiceTF
+{\True $f(1)=a-2025$}
+{$\lim\limits_{x\to 1}f(x)=\lim\limits_{x\to 1}\dfrac{x^2-3x+2}{x-1}=\lim\limits_{x\to 1}\dfrac{(x-1)(x+2)}{x-1}$}
+{$\lim\limits_{x\to 1}f(x)=3$}
+{\True Với $a=2024$ thì hàm số $f(x)$ liên tục tại điểm $x=1$}
+\loigiai{
+a) Đúng. Theo định nghĩa hàm số tại $x=1$: $f(1)=a-2025$.\\
+b) Sai. $x^2-3x+2=(x-1)(x-2)$, không phải $(x-1)(x+2)$.\\
+c) Sai. $\lim\limits_{x\to 1}f(x)=\lim\limits_{x\to 1}\dfrac{(x-1)(x-2)}{x-1}=\lim\limits_{x\to 1}(x-2)=-1$.\\
+d) Đúng. Hàm số liên tục tại $x=1\Leftrightarrow\lim\limits_{x\to 1}f(x)=f(1)\Leftrightarrow a-2025=-1\Leftrightarrow a=2024$.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Cho cấp số nhân $(u_n)$ có $u_1=2$, công bội $q=3$. Tính $u_5$.
+\shortans{162}
+\loigiai{
+$u_5=u_1\cdot q^4=2\cdot 3^4=162$.
+}
+\end{ex}
+
+\begin{ex}
+Một chất điểm dao động điều hòa theo phương trình $h=8\sin\left(\dfrac{\pi}{4}t\right)$, trong đó $h$ là độ cao tính bằng cm và $t$ là thời gian tính bằng giây. Hãy xác định thời điểm $t$ trong vòng $8$ giây đầu khi chất điểm đạt độ cao $h=8$ cm.
+\shortans{2}
+\loigiai{
+$h=8\Leftrightarrow\sin\left(\dfrac{\pi}{4}t\right)=1\Leftrightarrow\dfrac{\pi}{4}t=\dfrac{\pi}{2}+k2\pi\Leftrightarrow t=2+8k$ $(k\in\mathbb{Z})$.\\
+Vì $0\le t\le 8$ nên $k=0$, $t=2$ (giây).
+}
+\end{ex}
+
+\PhanIV
+
+\begin{ex}
+Tìm số hạng đầu $u_1$ và công sai $d$ của cấp số cộng $(u_n)$ biết rằng: $\begin{cases}u_1+u_3=6\\ u_2+u_4=10\end{cases}$.
+\loigiai{
+Ta có $\begin{cases}u_1+u_1+2d=6\\ u_1+d+u_1+3d=10\end{cases}\Leftrightarrow\begin{cases}2u_1+2d=6\\ 2u_1+4d=10\end{cases}\Leftrightarrow\begin{cases}u_1=1\\ d=2.\end{cases}$\\
+Vậy $u_1=1$, $d=2$.
+}
+\end{ex}
+
+\begin{ex}
+Cho tứ diện $ABCD$, gọi $M$, $N$, $P$ lần lượt là trung điểm của $AB$, $BC$, $BD$.\\
+a) Xác định giao tuyến của hai mặt phẳng $(ANP)$ và $(ACD)$.\\
+b) Chứng minh $(MNP)\parallel(ACD)$.
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=1,font=\footnotesize,line join=round]
+\useasboundingbox (-0.6,-0.5) rectangle (4.8,4.1);
+\coordinate (D) at (0,1.1);\coordinate (C) at (4.2,1.1);\coordinate (B) at (1.5,0);\coordinate (A) at (1.8,3.7);
+\coordinate (M) at ($(A)!0.5!(B)$);\coordinate (N) at ($(B)!0.5!(C)$);\coordinate (P) at ($(B)!0.5!(D)$);
+\draw (A)--(B)--(C)--cycle (A)--(D)--(B) (M)--(N)--(P)--cycle;
+\draw[dashed] (D)--(C) (A)--(N) (A)--(P);
+\draw (-0.3,3.7)--(4.3,3.7) node[right] {$d$};
+\foreach \p in {A,B,C,D,M,N,P} \fill (\p) circle (1.2pt);
+\node[above] at (A) {$A$};\node[below] at (B) {$B$};\node[left] at (D) {$D$};\node[right] at (C) {$C$};
+\node[right] at (M) {$M$};\node[below right] at (N) {$N$};\node[below left] at (P) {$P$};
+\end{tikzpicture}
+\end{center}
+a) $A$ là điểm chung của $(ANP)$ và $(ACD)$.\\
+$NP$ là đường trung bình của tam giác $BCD$ nên $NP\parallel CD$.\\
+Hai mặt phẳng $(ANP)$ và $(ACD)$ có điểm chung $A$ và lần lượt chứa hai đường thẳng song song $NP$, $CD$ nên giao tuyến của chúng là đường thẳng $d$ đi qua $A$ và song song với $CD$.\\
+b) $MN$ là đường trung bình của tam giác $ABC$ nên $MN\parallel AC$; $MP$ là đường trung bình của tam giác $ABD$ nên $MP\parallel AD$.\\
+Mặt phẳng $(MNP)$ chứa hai đường thẳng cắt nhau $MN$, $MP$ lần lượt song song với $AC$, $AD$ nằm trong $(ACD)$. Vậy $(MNP)\parallel(ACD)$.
+}
+\end{ex}
+
+\begin{ex}
+Từ tờ giấy, cắt một hình tròn bán kính $R$ (cm) như Hình a. Tiếp theo, cắt hai hình tròn bán kính $\dfrac{R}{2}$ (cm) rồi chồng lên hình tròn đầu tiên như Hình b. Tiếp theo, cắt bốn hình tròn bán kính $\dfrac{R}{4}$ (cm) rồi chồng lên các hình trước như Hình c. Cứ thế tiếp tục mãi. Tính tổng diện tích của tất cả các hình tròn đã cắt theo $R$.
+\begin{center}
+\begin{tikzpicture}[scale=0.85,font=\small]
+\useasboundingbox (-1.2,-1.8) rectangle (10.6,1.2);
+\foreach \k/\t in {0/a,1/b,2/c}{
+\begin{scope}[xshift={\k*3.5cm}]
+\draw[fill=cyan!30] (0,0) circle (1);
+\ifnum\k>0
+\draw[fill=yellow!60] (-0.5,0) circle (0.5) (0.5,0) circle (0.5);
+\fi
+\ifnum\k>1
+\foreach \x in {-0.75,-0.25,0.25,0.75} \draw[fill=green!50] (\x,0) circle (0.25);
+\fi
+\node at (0,-1.45) {\t)};
+\end{scope}}
+\node at (9.6,0) {$\ldots$};
+\end{tikzpicture}
+\end{center}
+\textit{Lưu ý: diện tích của mỗi hình tròn được tính riêng, kể cả phần chồng lên nhau.}
+\loigiai{
+Lần thứ $n$ cắt $2^{n-1}$ hình tròn bán kính $\dfrac{R}{2^{n-1}}$, tổng diện tích các hình tròn cắt ở lần thứ $n$ là\\ $S_n=2^{n-1}\cdot\pi\left(\dfrac{R}{2^{n-1}}\right)^2=\dfrac{\pi R^2}{2^{n-1}}$.\\
+Dãy $(S_n)$ là cấp số nhân lùi vô hạn với $S_1=\pi R^2$, công bội $q=\dfrac{1}{2}$.\\
+Tổng diện tích tất cả các hình tròn đã cắt: $S=\dfrac{S_1}{1-q}=\dfrac{\pi R^2}{1-\dfrac{1}{2}}=2\pi R^2$ (cm$^2$).
+}
+\end{ex}

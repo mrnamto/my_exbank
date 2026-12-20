@@ -1,0 +1,29 @@
+{
+ "lop": 12,
+ "ten": "Mẫu: Cuối HK1 Toán 12 (cấu trúc 2025, từ 18 đề)",
+ "shared": true,
+ "ghichu": "Đề xuất từ thống kê 396 câu của 18 đề khối 12 (xem bao-cao-ma-tran-k12.md). 12 TN + 4 ĐS + 6 TLN.",
+ "cells": {
+  "12.C1.B1|B|TN": 1,
+  "12.C1.B1|H|TN": 1,
+  "12.C1.B2|B|TN": 1,
+  "12.C1.B3|B|TN": 1,
+  "12.C1.B4|B|TN": 1,
+  "12.C2.B6|B|TN": 1,
+  "12.C2.B7|B|TN": 1,
+  "12.C2.B8|B|TN": 1,
+  "12.C3.B9|B|TN": 1,
+  "12.C3.B9|H|TN": 1,
+  "12.C3.B10|B|TN": 1,
+  "12.C3.B10|H|TN": 1,
+  "12.C1.B1|H|DS": 1,
+  "12.C1.B5|H|DS": 1,
+  "12.C2.B8|B|DS": 1,
+  "12.C3.B10|H|DS": 1,
+  "12.C1.B5|V|TLN": 2,
+  "12.C2.B6|V|TLN": 1,
+  "12.C2.B8|H|TLN": 1,
+  "12.C2.B8|V|TLN": 1,
+  "12.C3.B9|H|TLN": 1
+ }
+}

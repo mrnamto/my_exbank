@@ -1,0 +1,413 @@
+\PhanI
+\setcounter{ex}{0}
+\begin{ex}
+	Cho hàm số $y=f\left(x\right)$ có bảng biến thiên như sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+			{$x$/0.8,$f'(x)$/0.8,$f(x)$/2.2}
+			{$-\infty$,$0$,$2$,$4$,$+\infty$}
+			\tkzTabLine{,-,z,+,d,+,z,-,}
+			\tkzTabVar{+/$+\infty$,-/$2$,+D-/$+\infty$/$-\infty$,+/$-6$,-/$-\infty$}
+		\end{tikzpicture}
+	\end{center}
+	Điểm cực đại của hàm số đã cho là
+	\choice
+	{$x=2$}
+	{$x=0$}
+	{\True $x=4$}
+	{$x=-6$}
+	\loigiai{
+		Từ bảng biến thiên, $f'(x)$ đổi dấu từ dương sang âm khi qua $x=4$ nên hàm số đạt cực đại tại $x=4$ (giá trị cực đại $y_{\text{CĐ}}=-6$).
+	}
+\end{ex}
+
+\begin{ex}
+	Cho hàm số bậc ba $y=f\left(x\right)$ có đồ thị như hình vẽ:
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,scale=0.8]
+			\draw[->] (-2.4,0)--(2.4,0) node[below]{$x$};
+			\draw[->] (0,-2.8)--(0,3) node[left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[dashed] (1,0)--(1,2)--(0,2);
+			\draw[dashed] (-1,0)--(-1,-2)--(0,-2);
+			\node[below] at (1,0) {$1$};
+			\node[above] at (-1,0) {$-1$};
+			\node[left] at (0,2) {$2$};
+			\node[right] at (0,-2) {$-2$};
+			\draw[smooth,samples=80,domain=-2:2] plot(\x,{-(\x)^3+3*\x});
+		\end{tikzpicture}
+	\end{center}
+	Khẳng định nào sau đây sai?
+	\choice
+	{$f'\left(1\right)=0$}
+	{$f'\left(0\right)>0$}
+	{$f'\left(-2\right)<0$}
+	{\True $f'\left(-1\right)<0$}
+	\loigiai{
+		Từ đồ thị, hàm số đạt cực tiểu tại $x=-1$ và cực đại tại $x=1$ nên $f'(-1)=f'(1)=0$.\\
+		Hàm số đồng biến trên $(-1;1)$ nên $f'(0)>0$; nghịch biến trên $(-\infty;-1)$ nên $f'(-2)<0$.\\
+		Vậy khẳng định sai là $f'(-1)<0$ (vì $f'(-1)=0$).
+	}
+\end{ex}
+
+\begin{ex}
+	Cho hàm số $y=f\left(x\right)$ xác định, liên tục trên $\mathbb{R}$ và có bảng biến thiên sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false,lgt=1.2,espcl=4,deltacl=0.6]
+			{$x$/0.8,$y'$/0.8,$y$/2.2}
+			{$-\infty$,$0$,$+\infty$}
+			\tkzTabLine{,+,d,-,}
+			\tkzTabVar{-/$-1$,+/$2$,-/$1$}
+		\end{tikzpicture}
+	\end{center}
+	Khẳng định nào sau đây là đúng?
+	\choice
+	{\True GTLN của hàm số bằng $2$}
+	{GTNN của hàm số bằng $-1$}
+	{GTNN của hàm số bằng $1$}
+	{GTNN của hàm số bằng $-1$ và $1$}
+	\loigiai{
+		Từ bảng biến thiên, $f(x)\le 2$ với mọi $x\in\mathbb{R}$ và $f(0)=2$ nên GTLN của hàm số bằng $2$.\\
+		Các giá trị $-1$ và $1$ chỉ là giới hạn của $f(x)$ khi $x\to-\infty$, $x\to+\infty$, không đạt được nên hàm số không có GTNN.
+	}
+\end{ex}
+
+\begin{ex}
+	Cho hàm số $y=\dfrac{ax+b}{cx+d}$ có bảng biến thiên như sau:
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false,lgt=1.2,espcl=4,deltacl=0.6]
+			{$x$/0.8,$y'$/0.8,$y$/2.2}
+			{$-\infty$,$2$,$+\infty$}
+			\tkzTabLine{,+,d,+,}
+			\tkzTabVar{-/$1$,+D-/$+\infty$/$-\infty$,+/$1$}
+		\end{tikzpicture}
+	\end{center}
+	Đường tiệm cận đứng của đồ thị hàm số đã cho có phương trình là
+	\choice
+	{$x=1$}
+	{$y=1$}
+	{\True $x=2$}
+	{$y=2$}
+	\loigiai{
+		Vì $\lim\limits_{x\to2^-}y=+\infty$ (và $\lim\limits_{x\to2^+}y=-\infty$) nên đồ thị có tiệm cận đứng $x=2$.
+	}
+\end{ex}
+
+\begin{ex}
+	Đồ thị của hàm số nào dưới đây có dạng như đường cong trong hình bên?
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,scale=0.8]
+			\draw[->] (-2.4,0)--(2.4,0) node[below right]{$x$};
+			\draw[->] (0,-2)--(0,3.8) node[left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[smooth,samples=80,domain=-2.05:2.05] plot(\x,{(\x)^3-3*\x+1});
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$y=x^4-2x^2+1$}
+	{$y=-x^4+2x^2+1$}
+	{$y=-x^3+3x+1$}
+	{\True $y=x^3-3x+1$}
+	\loigiai{
+		Đồ thị là đường cong bậc ba (hai điểm cực trị), nhánh phải đi lên nên hệ số $a>0$; loại các hàm bậc bốn và $y=-x^3+3x+1$.\\
+		Đồ thị cắt trục tung tại điểm có tung độ dương, phù hợp với $y=x^3-3x+1$.
+	}
+\end{ex}
+
+\begin{ex}
+	Cho hình lăng trụ tam giác $ABC.A'B'C'$ (tham khảo hình vẽ bên).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.9]
+			\coordinate (A) at (0,3);
+			\coordinate (B) at (1.9,2.6);
+			\coordinate (C) at (3.2,3);
+			\coordinate (A') at (0.1,0.5);
+			\coordinate (B') at (2,0.1);
+			\coordinate (C') at (3.3,0.5);
+			\draw (A)--(B)--(C)--cycle;
+			\draw (A)--(A') (B)--(B') (C)--(C');
+			\draw (A')--(B')--(C');
+			\draw[dashed] (A')--(C');
+			\node[above left] at (A) {$A$};
+			\node[below] at (B) {$B$};
+			\node[above right] at (C) {$C$};
+			\node[below left] at (A') {$A'$};
+			\node[below] at (B') {$B'$};
+			\node[below right] at (C') {$C'$};
+		\end{tikzpicture}
+	\end{center}
+	Vectơ nào sau đây bằng với vectơ $\overrightarrow{AA'}$?
+	\choice
+	{$\overrightarrow{B'B}$}
+	{$\overrightarrow{A'A}$}
+	{\True $\overrightarrow{CC'}$}
+	{$\overrightarrow{C'C}$}
+	\loigiai{
+		Các cạnh bên của hình lăng trụ song song, cùng hướng và bằng nhau nên $\overrightarrow{AA'}=\overrightarrow{BB'}=\overrightarrow{CC'}$.
+	}
+\end{ex}
+
+\begin{ex}
+	Trong không gian $Oxyz$, cho điểm $A\left(-1;5;3\right)$. Tọa độ của vectơ $\overrightarrow{OA}$ là
+	\choice
+	{$\left(-1;5;0\right)$}
+	{$\left(1;-5;-3\right)$}
+	{$\left(0;5;3\right)$}
+	{\True $\left(-1;5;3\right)$}
+	\loigiai{
+		Với $O$ là gốc tọa độ, $\overrightarrow{OA}$ có tọa độ trùng với tọa độ điểm $A$, tức là $\overrightarrow{OA}=(-1;5;3)$.
+	}
+\end{ex}
+
+\begin{ex}
+	Trong không gian $Oxyz$, cho vectơ $\overrightarrow{a}=\left(1;3;4\right)$. Vectơ $2\overrightarrow{a}$ có tọa độ là
+	\choice
+	{$\left(2;6;4\right)$}
+	{\True $\left(2;6;8\right)$}
+	{$\left(2;3;4\right)$}
+	{$\left(-2;-6;-8\right)$}
+	\loigiai{
+		$2\overrightarrow{a}=(2\cdot1;2\cdot3;2\cdot4)=(2;6;8)$.
+	}
+\end{ex}
+
+\begin{ex}
+	Cho bảng số liệu ghép nhóm về chiều cao (đơn vị: cm) của $30$ học sinh:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}\hline
+			Chiều cao (cm) & $[150;155)$ & $[155;160)$ & $[160;165)$ & $[165;170)$ & $[170;175)$ \\\hline
+			Số học sinh & $2$ & $6$ & $10$ & $8$ & $4$ \\\hline
+		\end{tabular}
+	\end{center}
+	Khoảng biến thiên của mẫu số liệu ghép nhóm trên là:
+	\choice
+	{\True $25$ cm}
+	{$15$ cm}
+	{$20$ cm}
+	{$5$ cm}
+	\loigiai{
+		Khoảng biến thiên $R=175-150=25$ (cm).
+	}
+\end{ex}
+
+\begin{ex}
+	Một mẫu số liệu ghép nhóm về chiều cao của một lớp (đơn vị là centimét) có phương sai là $6{,}25$. Độ lệch chuẩn của mẫu số liệu đó bằng
+	\choice
+	{$42{,}25$ cm}
+	{\True $2{,}5$ cm}
+	{$12{,}5$ cm}
+	{$3{,}125$ cm}
+	\loigiai{
+		Độ lệch chuẩn $s=\sqrt{6{,}25}=2{,}5$ (cm).
+	}
+\end{ex}
+
+\begin{ex}
+	Hai mẫu số liệu ghép nhóm $X$ và $Y$ có cùng đơn vị đo. Mẫu $X$ có tứ phân vị thứ nhất $Q_1=24{,}5$ và tứ phân vị thứ ba $Q_3=38{,}5$; mẫu $Y$ có khoảng tứ phân vị bằng $10{,}5$. Xét theo khoảng tứ phân vị, khẳng định nào sau đây là đúng?
+	\choice
+	{\True Mẫu $X$ có độ phân tán lớn hơn mẫu $Y$}
+	{Mẫu $Y$ có độ phân tán lớn hơn mẫu $X$}
+	{Hai mẫu có độ phân tán như nhau}
+	{Không đủ cơ sở để so sánh độ phân tán của hai mẫu}
+	\loigiai{
+		Khoảng tứ phân vị của mẫu $X$: $\Delta_Q=38{,}5-24{,}5=14>10{,}5$.\\
+		Vậy mẫu $X$ có độ phân tán lớn hơn mẫu $Y$.
+	}
+\end{ex}
+
+\begin{ex}
+	Thời gian truy cập Internet mỗi ngày (đơn vị: giờ) của $30$ học sinh lớp 12B được thống kê trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}\hline
+			Thời gian (giờ) & $[0;1)$ & $[1;2)$ & $[2;3)$ & $[3;4)$ & $[4;5)$ \\\hline
+			Số học sinh & $3$ & $8$ & $11$ & $6$ & $2$ \\\hline
+		\end{tabular}
+	\end{center}
+	Phương sai của mẫu số liệu ghép nhóm trên (làm tròn kết quả đến hàng phần trăm) bằng:
+	\choice
+	{$1{,}08$}
+	{$1{,}04$}
+	{\True $1{,}12$}
+	{$2{,}37$}
+	\loigiai{
+		Giá trị đại diện các nhóm: $0{,}5;\ 1{,}5;\ 2{,}5;\ 3{,}5;\ 4{,}5$.\\
+		Số trung bình: $\overline{x}=\dfrac{3\cdot0{,}5+8\cdot1{,}5+11\cdot2{,}5+6\cdot3{,}5+2\cdot4{,}5}{30}=\dfrac{71}{30}$.\\
+		Phương sai: $s^2=\dfrac{3\cdot0{,}5^2+8\cdot1{,}5^2+11\cdot2{,}5^2+6\cdot3{,}5^2+2\cdot4{,}5^2}{30}-\left(\dfrac{71}{30}\right)^2\approx1{,}12$.
+	}
+\end{ex}
+
+\PhanII
+\begin{ex}
+	Để nghiên cứu mức tiêu thụ điện năng (kWh) trong một tháng của $60$ hộ gia đình, người ta có bảng thống kê ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|}\hline
+			Điện năng (kWh) & $[50;70)$ & $[70;90)$ & $[90;110)$ & $[110;130)$ \\\hline
+			Số hộ & $10$ & $20$ & $20$ & $10$ \\\hline
+		\end{tabular}
+	\end{center}
+	Biết số trung bình cộng của mẫu số liệu là $90$ (kWh).
+	\choiceTF
+	{Khoảng biến thiên của mẫu số liệu là $60$ (kWh)}
+	{\True Phương sai của mẫu số liệu là $s^2=\dfrac{10(60-90)^2+20(80-90)^2+20(100-90)^2+10(120-90)^2}{60}$}
+	{Độ lệch chuẩn của mẫu số liệu là $25$ (kWh)}
+	{\True Khoảng tứ phân vị của mẫu số liệu là $30$ (kWh)}
+	\loigiai{
+		a) Sai. Khoảng biến thiên $R=130-50=80$ (kWh).\\
+		b) Đúng. Giá trị đại diện các nhóm là $60;\ 80;\ 100;\ 120$, số trung bình $\overline{x}=90$; theo công thức $s^2=\dfrac{1}{n}\sum n_i\left(x_i-\overline{x}\right)^2$ ta được biểu thức đã cho.\\
+		c) Sai. $s^2=\dfrac{9000+2000+2000+9000}{60}=\dfrac{1100}{3}\approx366{,}67$ nên $s\approx19{,}15$ (kWh) $\ne25$.\\
+		d) Đúng. Cỡ mẫu $n=60$.\\
+		$\dfrac{n}{4}=15$ thuộc nhóm $[70;90)$: $Q_1=70+\dfrac{15-10}{20}\cdot20=75$.\\
+		$\dfrac{3n}{4}=45$ thuộc nhóm $[90;110)$: $Q_3=90+\dfrac{45-30}{20}\cdot20=105$.\\
+		$\Delta_Q=Q_3-Q_1=105-75=30$ (kWh).
+	}
+\end{ex}
+
+\begin{ex}
+	Cho hàm số $y=\dfrac{-x^2+2x-2}{x+m}$ ($m\in\mathbb{R}$) có đồ thị như hình bên.
+	\begin{center}
+		\begin{tikzpicture}[>=stealth,scale=0.8]
+			\draw[->] (-2.2,0)--(4.2,0) node[above]{$x$};
+			\draw[->] (0,-3.6)--(0,4) node[left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw (1,0) node[below right]{$1$};
+			\node[left] at (0,-2) {$-2$};
+			\draw[dashed] (2,0)--(2,-2)--(0,-2);
+			\draw[dashed] (1,-3.5)--(1,3.9);
+			\draw (-1.8,2.8)--(3.8,-2.8);
+			\draw[smooth,samples=60,domain=-1.7:0.6] plot(\x,{-\x+1-1/(\x-1)});
+			\draw[smooth,samples=60,domain=1.4:3.7] plot(\x,{-\x+1-1/(\x-1)});
+			\fill (0,1) circle (1.5pt);
+			\fill (2,0) circle (1.5pt);
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{\True Hàm số có hai điểm cực trị}
+	{Hàm số nghịch biến trên khoảng $\left(-\infty;1\right)$}
+	{\True Trên khoảng $\left(1;+\infty\right)$, hàm số đạt giá trị lớn nhất bằng $-2$}
+	{\True Giá trị lớn nhất của hàm số trên đoạn $\left[-2;0\right]$ bằng $\dfrac{10}{3}$}
+	\loigiai{
+		Từ đồ thị, tiệm cận đứng là $x=1$ nên $-m=1\Rightarrow m=-1$. Khi đó $y=\dfrac{-x^2+2x-2}{x-1}=-x+1-\dfrac{1}{x-1}$, tập xác định $\mathbb{R}\setminus\{1\}$.\\
+		$y'=-1+\dfrac{1}{(x-1)^2}=\dfrac{-x^2+2x}{(x-1)^2}$; $y'=0\Leftrightarrow x=0$ hoặc $x=2$; $y(0)=2$, $y(2)=-2$.\\
+		$y'<0$ trên $(-\infty;0)$ và $(2;+\infty)$; $y'>0$ trên $(0;1)$ và $(1;2)$.\\
+		a) Đúng. Hàm số đạt cực tiểu tại $x=0$ và cực đại tại $x=2$.\\
+		b) Sai. Hàm số đồng biến trên $(0;1)$.\\
+		c) Đúng. Trên $(1;+\infty)$, hàm số đồng biến trên $(1;2)$, nghịch biến trên $(2;+\infty)$ nên $\max\limits_{(1;+\infty)}y=y(2)=-2$.\\
+		d) Đúng. Hàm số nghịch biến trên $[-2;0]$ nên $\max\limits_{[-2;0]}y=y(-2)=\dfrac{-4-4-2}{-3}=\dfrac{10}{3}$.
+	}
+\end{ex}
+
+\begin{ex}
+	Trong không gian $Oxyz$, cho tam giác $ABC$ thỏa mãn $\overrightarrow{AB}=(2;4;5)$ và $\overrightarrow{BC}=(2;1;-3)$.
+	\choiceTF
+	{Độ dài đoạn thẳng $AB$ bằng $45$}
+	{\True Tọa độ của vectơ $\overrightarrow{AC}$ là $(4;5;2)$}
+	{Góc $BAC$ là góc tù}
+	{Giá trị $\sin BAC$ bằng $\dfrac{3}{5}$}
+	\loigiai{
+		a) Sai. $AB=\sqrt{2^2+4^2+5^2}=\sqrt{45}=3\sqrt5$.\\
+		b) Đúng. $\overrightarrow{AC}=\overrightarrow{AB}+\overrightarrow{BC}=(4;5;2)$.\\
+		c) Sai. $\overrightarrow{AB}\cdot\overrightarrow{AC}=2\cdot4+4\cdot5+5\cdot2=38>0$ nên $\cos\widehat{BAC}>0$, góc $BAC$ nhọn.\\
+		d) Sai. $AC=\sqrt{4^2+5^2+2^2}=\sqrt{45}$, $\cos\widehat{BAC}=\dfrac{38}{\sqrt{45}\cdot\sqrt{45}}=\dfrac{38}{45}$.\\
+		$\sin\widehat{BAC}=\sqrt{1-\left(\dfrac{38}{45}\right)^2}=\dfrac{\sqrt{581}}{45}\approx0{,}54\ne\dfrac35$.
+	}
+\end{ex}
+
+\begin{ex}
+	Một trang trại trồng dâu tây công nghệ cao. Chi phí cố định là $25$ triệu đồng mỗi tháng. Chi phí biến đổi cho mỗi kg dâu là $30$ nghìn đồng/kg. Giá bán $P$ (nghìn đồng/kg) giảm khi sản lượng $x$ (kg) tăng, theo công thức: $P(x)=150-0{,}1x$. Doanh thu hàng tháng là $R(x)=x\cdot P(x)$.
+	\choiceTF
+	{\True Đồ thị hàm số doanh thu $y=R(x)$ không có đường tiệm cận}
+	{Hàm tổng chi phí hàng tháng của trang trại là $C(x)=25+30x$ (nghìn đồng)}
+	{\True Hàm lợi nhuận hàng tháng của trang trại là $L(x)=-0{,}1x^2+120x-25000$ (nghìn đồng)}
+	{\True Với mô hình này, lợi nhuận tối đa mà trang trại có thể đạt được trong một tháng là $11$ triệu đồng}
+	\loigiai{
+		a) Đúng. $R(x)=x(150-0{,}1x)=-0{,}1x^2+150x$ là hàm đa thức bậc hai nên đồ thị không có đường tiệm cận.\\
+		b) Sai. Chi phí cố định $25$ triệu đồng $=25000$ nghìn đồng nên $C(x)=25000+30x$ (nghìn đồng).\\
+		c) Đúng. $L(x)=R(x)-C(x)=-0{,}1x^2+150x-30x-25000=-0{,}1x^2+120x-25000$.\\
+		d) Đúng. $L'(x)=-0{,}2x+120=0\Leftrightarrow x=600$; $L'(x)$ đổi dấu từ dương sang âm qua $x=600$ nên\\
+		$\max L=L(600)=-0{,}1\cdot600^2+120\cdot600-25000=11000$ (nghìn đồng) $=11$ triệu đồng.
+	}
+\end{ex}
+
+\PhanIII
+\begin{ex}
+	Để nghiên cứu thói quen lái xe tại một đoạn đường tỉnh lộ (nơi có biển báo tốc độ tối đa $60$ km/h), cảnh sát giao thông đã đo ngẫu nhiên tốc độ của $50$ phương tiện. Kết quả được ghi lại trong bảng thống kê ghép nhóm sau (đơn vị: km/h):
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|}\hline
+			Tốc độ (km/h) & $[35;45)$ & $[45;55)$ & $[55;65)$ & $[65;75)$ \\\hline
+			Số xe & $10$ & $15$ & $15$ & $10$ \\\hline
+		\end{tabular}
+	\end{center}
+	Hãy tính khoảng tứ phân vị của mẫu số liệu ghép nhóm trên \textit{(làm tròn kết quả đến hàng phần mười)}.
+	\shortans{16,7}
+	\loigiai{
+		Cỡ mẫu $n=50$.\\
+		$\dfrac{n}{4}=12{,}5$ thuộc nhóm $[45;55)$: $Q_1=45+\dfrac{12{,}5-10}{15}\cdot10=\dfrac{140}{3}$.\\
+		$\dfrac{3n}{4}=37{,}5$ thuộc nhóm $[55;65)$: $Q_3=55+\dfrac{37{,}5-25}{15}\cdot10=\dfrac{190}{3}$.\\
+		Khoảng tứ phân vị $\Delta_Q=Q_3-Q_1=\dfrac{50}{3}\approx16{,}7$ (km/h).
+	}
+\end{ex}
+
+\begin{ex}
+	Trong không gian $Oxyz$, cho ba điểm $A(-3;0;0)$, $B(0;6;0)$, $C(0;0;9)$. Gọi $G$ là trọng tâm của tam giác $ABC$ và $M$ là điểm thuộc tia $Ox$ sao cho $MG=AG$. Tìm hoành độ của điểm $M$.
+	\shortans{1}
+	\loigiai{
+		Trọng tâm $G(-1;2;3)$, $\overrightarrow{AG}=(2;2;3)$ nên $AG=\sqrt{17}$.\\
+		$M\in$ tia $Ox$ nên $M(t;0;0)$ với $t\ge0$.\\
+		$MG=AG\Leftrightarrow (t+1)^2+2^2+3^2=17\Leftrightarrow (t+1)^2=4\Leftrightarrow t=1$ hoặc $t=-3$ (loại).\\
+		Vậy hoành độ của $M$ bằng $1$.
+	}
+\end{ex}
+
+\begin{ex}
+	Một lối đi dạo trong công viên có dạng hình vành khăn, được giới hạn bởi hai đường tròn đồng tâm với bán kính lần lượt là $r_1=10$m và $r_2=12$m. Tại tâm $O$, người ta lắp một cột đèn có chiều cao $h$ (m). Theo mô hình chiếu sáng giả định, cường độ sáng $I$ (lux) tại một điểm trên mặt đất cách chân cột đèn một khoảng $r$ (m) được xác định bởi công thức $I(r)=\dfrac{h}{r^2+4h^2}$. Tính chiều cao $h$ của cột đèn sao cho cường độ sáng tại vị trí tối nhất trên lối đi đạt giá trị lớn nhất.
+	% [HINH] Hình minh họa công viên có lối đi hình vành khăn, cột đèn cao $h$ tại tâm, các bán kính $r_1$, $r_2$, $r$; công thức $I(r)=\dfrac{h}{r^2+4h^2}$ ghi trên hình
+	\shortans{6}
+	\loigiai{
+		Với $h$ cố định, $I(r)=\dfrac{h}{r^2+4h^2}$ giảm khi $r$ tăng nên trên lối đi ($10\le r\le12$) vị trí tối nhất ứng với $r=12$, khi đó $I=f(h)=\dfrac{h}{144+4h^2}$ với $h>0$.\\
+		$f'(h)=\dfrac{144+4h^2-8h^2}{(144+4h^2)^2}=\dfrac{144-4h^2}{(144+4h^2)^2}$; $f'(h)=0\Leftrightarrow h=6$.\\
+		$f'(h)>0$ trên $(0;6)$, $f'(h)<0$ trên $(6;+\infty)$ nên $f(h)$ lớn nhất khi $h=6$.\\
+		Vậy chiều cao cột đèn là $6$ m.
+	}
+\end{ex}
+
+\begin{ex}
+	Trong một nhà xưởng, chọn hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét). Một kiện hàng di chuyển thẳng từ điểm $A(1;2;0)$ đến điểm $B(5;6;7)$ dưới tác dụng đồng thời của hai lực không đổi $\overrightarrow{F_1}$ và $\overrightarrow{F_2}$. Biết rằng lực $\overrightarrow{F_1}$ có độ lớn $90$ N và cùng hướng với vectơ $\overrightarrow{AC}$, với $C(5;9;4)$; lực $\overrightarrow{F_2}$ có độ lớn $130$ N và cùng hướng với vectơ $\overrightarrow{AD}$, với $D(-2;6;12)$. Biết công $W$ (đơn vị: J) sinh bởi một lực không đổi $\overrightarrow{F}$ làm vật dịch chuyển theo vectơ độ dời $\overrightarrow{s}$ được tính theo công thức $W=\overrightarrow{F}\cdot\overrightarrow{s}$. Tính công của hợp lực $\overrightarrow{F}=\overrightarrow{F_1}+\overrightarrow{F_2}$ sinh ra trong quá trình kiện hàng di chuyển từ $A$ đến $B$.
+	% [HINH] Hệ trục $Oxyz$ với kiện hàng tại $A(1;2;0)$, các điểm $B(5;6;7)$, $C(5;9;4)$, $D(-2;6;12)$; lực $F_1=90$ N (mũi tên đỏ, hướng tới $C$), $F_2=130$ N (mũi tên xanh, hướng tới $D$), đường nét đứt xanh từ $A$ đến $B$
+	\shortans{1600}
+	\loigiai{
+		$\overrightarrow{AC}=(4;7;4)$, $AC=9$; $\overrightarrow{F_1}=\dfrac{90}{9}\overrightarrow{AC}=(40;70;40)$.\\
+		$\overrightarrow{AD}=(-3;4;12)$, $AD=13$; $\overrightarrow{F_2}=\dfrac{130}{13}\overrightarrow{AD}=(-30;40;120)$.\\
+		$\overrightarrow{F}=\overrightarrow{F_1}+\overrightarrow{F_2}=(10;110;160)$, độ dời $\overrightarrow{s}=\overrightarrow{AB}=(4;4;7)$.\\
+		$W=\overrightarrow{F}\cdot\overrightarrow{AB}=10\cdot4+110\cdot4+160\cdot7=1600$ (J).
+	}
+\end{ex}
+
+\begin{ex}
+	Một kiến trúc sư thiết kế hệ thống đèn thả trần nghệ thuật cho sảnh khách sạn. Hệ thống gồm một móc treo cố định $S$ và ba bóng đèn được treo lần lượt tại các điểm $A$, $B$, $C$ bằng ba sợi cáp có cùng chiều dài $3$ m. Biết góc giữa các sợi cáp tại $S$ lần lượt là $\widehat{ASB}=60^{\circ}$, $\widehat{BSC}=90^{\circ}$ và $\widehat{CSA}=120^{\circ}$. Để tăng độ cứng vững cho hệ thống, người ta lắp một thanh nối từ $S$ đến trọng tâm $G$ của tam giác $ABC$. Tính chiều dài thanh nối $SG$ (đơn vị: mét, làm tròn đến hàng phần trăm).
+	% [HINH] Ảnh sảnh khách sạn với hình chóp $S.ABC$: móc $S$ trên trần, ba sợi cáp $SA$, $SB$, $SC$ treo ba bóng đèn tại $A$, $B$, $C$; đáy $ABC$ vẽ nét đứt
+	\shortans{1,73}
+	\loigiai{
+		Đặt $\overrightarrow{SA}=\overrightarrow{a}$, $\overrightarrow{SB}=\overrightarrow{b}$, $\overrightarrow{SC}=\overrightarrow{c}$ với $|\overrightarrow{a}|=|\overrightarrow{b}|=|\overrightarrow{c}|=3$.\\
+		$\overrightarrow{a}\cdot\overrightarrow{b}=9\cos60^\circ=\dfrac92$, $\overrightarrow{b}\cdot\overrightarrow{c}=9\cos90^\circ=0$, $\overrightarrow{c}\cdot\overrightarrow{a}=9\cos120^\circ=-\dfrac92$.\\
+		$G$ là trọng tâm tam giác $ABC$ nên $\overrightarrow{SG}=\dfrac13\left(\overrightarrow{a}+\overrightarrow{b}+\overrightarrow{c}\right)$.\\
+		$\left|\overrightarrow{a}+\overrightarrow{b}+\overrightarrow{c}\right|^2=9+9+9+2\left(\dfrac92+0-\dfrac92\right)=27$.\\
+		Vậy $SG=\dfrac{\sqrt{27}}{3}=\sqrt3\approx1{,}73$ (m).
+	}
+\end{ex}
+
+\begin{ex}
+	Một bức tranh cao $2$ m được treo thẳng đứng trên tường. Mắt của một người quan sát ở vị trí thấp hơn mép dưới của bức tranh $1$ m. Ban đầu, người này đứng cách tường $1$ m. Hỏi người đó cần lùi thêm bao nhiêu mét so với vị trí ban đầu, theo phương vuông góc với tường, để góc nhìn bức tranh tại vị trí mới bằng góc nhìn ở vị trí ban đầu? \textit{Biết rằng trong quá trình di chuyển, độ cao tầm mắt của người quan sát không thay đổi và góc nhìn bức tranh là góc tạo bởi hai tia nhìn từ mắt đến mép trên và mép dưới của bức tranh.}
+	% [HINH] Người quan sát đứng cách tường, bức tranh treo trên tường cao $2$ m, mép dưới cách tầm mắt $1$ m theo phương thẳng đứng, hai tia nhìn từ mắt đến mép trên và mép dưới bức tranh, có ký hiệu góc vuông giữa phương ngang và tường
+	\shortans{2}
+	\loigiai{
+		Gọi $x$ (m) là khoảng cách từ mắt đến tường, $H$ là hình chiếu của mắt $M$ lên tường; mép dưới $B$ và mép trên $A$ của tranh cách $H$ lần lượt $1$ m và $3$ m.\\
+		$\tan\widehat{AMH}=\dfrac3x$, $\tan\widehat{BMH}=\dfrac1x$. Góc nhìn $\alpha=\widehat{AMH}-\widehat{BMH}$ có\\
+		$\tan\alpha=\dfrac{\dfrac3x-\dfrac1x}{1+\dfrac{3}{x^2}}=\dfrac{2x}{x^2+3}$.\\
+		Ban đầu $x=1$: $\tan\alpha=\dfrac24=\dfrac12$.\\
+		Góc nhìn bằng nhau $\Leftrightarrow \dfrac{2x}{x^2+3}=\dfrac12\Leftrightarrow x^2-4x+3=0\Leftrightarrow x=1$ hoặc $x=3$.\\
+		Vị trí mới $x=3$, người đó cần lùi thêm $3-1=2$ (m).
+	}
+\end{ex}

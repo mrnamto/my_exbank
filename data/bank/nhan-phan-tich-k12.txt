@@ -1,0 +1,397 @@
+# id | bai | muc | y a,b,c,d (DS) | tin cay (C=cao, T=trung binh, ?=can duyet) | ghi chu
+de01-p1-c01 B1 B C
+de01-p1-c02 B1 H C
+de01-p1-c03 B2 B C
+de01-p1-c04 B3 B C
+de01-p1-c05 B4 B C
+de01-p1-c06 B6 B C
+de01-p1-c07 B7 B C
+de01-p1-c08 B8 B C
+de01-p1-c09 B9 B C
+de01-p1-c10 B9 H C
+de01-p1-c11 B10 B C
+de01-p1-c12 B10 H C
+de01-p2-c01 B1 - B1B,B1H,B1H,B2H C
+de01-p2-c02 B5 - B3B,B1H,B5H,B5V C
+de01-p2-c03 B8 - B7B,B8H,B8H,B8V T
+de01-p2-c04 B10 - B9B,B9H,B10H,B10H T # 2 ý thuộc Bài 9, 2 ý thuộc Bài 10
+de01-p3-c01 B2 H T # GTLN, GTNN trên tập xác định, theo quy trình chuẩn
+de01-p3-c02 B5 V C
+de01-p3-c03 B6 H C
+de01-p3-c04 B8 V C
+de01-p3-c05 B8 H T
+de01-p3-c06 B9 H C
+de02-p1-c01 B4 H T # Sự tương giao (số giao điểm)
+de02-p1-c02 B1 B C
+de02-p1-c03 B6 H C
+de02-p1-c04 B1 H C
+de02-p1-c05 B4 B C
+de02-p1-c06 B8 B C
+de02-p1-c07 B1 H C
+de02-p1-c08 B3 H C
+de02-p1-c09 B2 H C
+de02-p1-c10 B9 H T
+de02-p1-c11 B7 B C
+de02-p1-c12 B3 B C
+de02-p2-c01 B1 - B1B,B1B,B2H,B1V C
+de02-p2-c02 B4 - B4B,B4H,B4H,B4V T # Ý c (tiếp tuyến) là kiến thức lớp 11
+de02-p2-c03 B8 - B8H,B8H,B8H,B8V C
+de02-p2-c04 B9 - B9B,B10H,B9H,B9B C
+de02-p3-c01 B5 H C
+de02-p3-c02 B9 H C
+de02-p3-c03 B8 H C
+de02-p3-c04 B7 H C
+de02-p3-c05 B5 V C
+de02-p3-c06 B8 V C
+de03-p1-c01 B1 B C
+de03-p1-c02 B1 H T # Đọc dấu f' từ đồ thị f
+de03-p1-c03 B2 B C
+de03-p1-c04 B3 B C
+de03-p1-c05 B4 B C
+de03-p1-c06 B6 B C
+de03-p1-c07 B7 B C
+de03-p1-c08 B8 B C
+de03-p1-c09 B9 B C
+de03-p1-c10 B10 B C
+de03-p1-c11 B9 H C
+de03-p1-c12 B10 H C
+de03-p2-c01 B10 - B9B,B10H,B10H,B9H ? # 2 ý thuộc Bài 9, 2 ý thuộc Bài 10; chọn Bài 10 vì đề cho sẵn số trung bình
+de03-p2-c02 B1 - B1H,B1H,B2H,B2V T
+de03-p2-c03 B8 - B8B,B8B,B8H,B8V C
+de03-p2-c04 B5 - B3B,B5H,B5H,B5V C
+de03-p3-c01 B9 H C
+de03-p3-c02 B8 V C
+de03-p3-c03 B5 V C
+de03-p3-c04 B8 V C
+de03-p3-c05 B6 V C
+de03-p3-c06 B5 V ? # Bài góc nhìn: có thể giải bằng lượng giác, không cần đạo hàm; khó xếp bài
+de04-p1-c01 B1 B C
+de04-p1-c02 B1 B C
+de04-p1-c03 B2 B C
+de04-p1-c04 B3 B C
+de04-p1-c05 B4 B C
+de04-p1-c06 B6 B C
+de04-p1-c07 B7 B C
+de04-p1-c08 B8 B C
+de04-p1-c09 B9 B C
+de04-p1-c10 B9 H T # Xác định nhóm chứa Q1: Biết hay Hiểu tùy quy ước của tổ
+de04-p1-c11 B10 B C
+de04-p1-c12 B10 H C
+de04-p2-c01 B2 - B1B,B1B,B2B,B2H T
+de04-p2-c02 B5 - B5H,B3B,B1H,B5V C
+de04-p2-c03 B8 - B7B,B8H,B7B,B8V T
+de04-p2-c04 B10 - B9B,B9H,B10H,B10H T
+de04-p3-c01 B5 V C
+de04-p3-c02 B5 V C
+de04-p3-c03 B7 V C
+de04-p3-c04 B9 H C
+de04-p3-c05 B8 H C
+de04-p3-c06 B6 V C
+de05-p1-c01 B1 B C
+de05-p1-c02 B2 B C
+de05-p1-c03 B3 B C
+de05-p1-c04 B4 B C
+de05-p1-c05 B6 B C
+de05-p1-c06 B7 B C
+de05-p1-c07 B8 B C
+de05-p1-c08 B9 B C
+de05-p1-c09 B10 B C
+de05-p1-c10 B1 H C
+de05-p1-c11 B9 H C
+de05-p1-c12 B10 H C
+de05-p2-c01 B1 - B1B,B1H,B1B,B2H C
+de05-p2-c02 B5 - B3H,B1H,B5B,B5V C
+de05-p2-c03 B8 - B8B,B8B,B8H,B8V C
+de05-p2-c04 B10 - B9B,B10H,B10H,B9H T
+de05-p3-c01 B5 V C
+de05-p3-c02 B5 V C
+de05-p3-c03 B6 V C
+de05-p3-c04 B8 V C
+de05-p3-c05 B8 V C
+de05-p3-c06 B9 H C
+de06-p1-c01 B1 B C
+de06-p1-c02 B1 H C
+de06-p1-c03 B2 B C
+de06-p1-c04 B3 B C
+de06-p1-c05 B4 B C
+de06-p1-c06 B6 B C
+de06-p1-c07 B7 B C
+de06-p1-c08 B8 B C
+de06-p1-c09 B9 B C
+de06-p1-c10 B10 B C
+de06-p1-c11 B10 B C
+de06-p1-c12 B9 H C
+de06-p2-c01 B2 - B1H,B1H,B2H,B2H T
+de06-p2-c02 B4 - B3B,B4B,B5H,B4V C
+de06-p2-c03 B8 - B7B,B7B,B8H,B8V T
+de06-p2-c04 B10 - B9B,B9H,B10H,B10H T
+de06-p3-c01 B5 V C
+de06-p3-c02 B5 V C
+de06-p3-c03 B6 V C
+de06-p3-c04 B8 H C
+de06-p3-c05 B8 V T # Cân bằng lực tính theo tọa độ
+de06-p3-c06 B9 H C
+de07-p1-c01 B1 B C
+de07-p1-c02 B2 B C
+de07-p1-c03 B3 B C
+de07-p1-c04 B4 B C
+de07-p1-c05 B6 B C
+de07-p1-c06 B7 B C
+de07-p1-c07 B8 B C
+de07-p1-c08 B9 B C
+de07-p1-c09 B10 B C
+de07-p1-c10 B1 H C
+de07-p1-c11 B9 H T # So sánh độ phân tán từ bảng số đặc trưng
+de07-p1-c12 B10 H C
+de07-p2-c01 B2 - B1B,B1H,B2B,B2H T
+de07-p2-c02 B5 - B3H,B4H,B5B,B5V C
+de07-p2-c03 B8 - B7B,B8H,B8H,B8V C
+de07-p2-c04 B10 - B9B,B10H,B10B,B9H ? # 2 ý thuộc Bài 9, 2 ý thuộc Bài 10, mức các ý ngang nhau
+de07-p3-c01 B5 V C
+de07-p3-c02 B5 V C
+de07-p3-c03 B6 V C
+de07-p3-c04 B8 V C
+de07-p3-c05 B8 V C
+de07-p3-c06 B9 H C
+de08-p1-c01 B1 B C
+de08-p1-c02 B1 H C
+de08-p1-c03 B2 B C
+de08-p1-c04 B9 H C
+de08-p1-c05 B3 B C
+de08-p1-c06 B10 H C
+de08-p1-c07 B4 B C
+de08-p1-c08 B9 B C
+de08-p1-c09 B10 B C
+de08-p1-c10 B6 B C
+de08-p1-c11 B7 B C
+de08-p1-c12 B8 B C
+de08-p2-c01 B4 - B4B,B3H,B4H,B2H T
+de08-p2-c02 B8 - B8B,B8B,B8B,B8H C
+de08-p2-c03 B10 - B9B,B9H,B10H,B10H T
+de08-p2-c04 B5 - B5B,B5H,B1H,B5V C
+de08-p3-c01 B2 V C
+de08-p3-c02 B6 V C
+de08-p3-c03 B5 V C
+de08-p3-c04 B9 H C
+de08-p3-c05 B8 H C
+de08-p3-c06 B6 V C
+de09-p1-c01 B1 B C
+de09-p1-c02 B1 H C
+de09-p1-c03 B2 B C
+de09-p1-c04 B3 B C
+de09-p1-c05 B4 B C
+de09-p1-c06 B6 B C
+de09-p1-c07 B7 B C
+de09-p1-c08 B8 B C
+de09-p1-c09 B9 B C
+de09-p1-c10 B9 H C
+de09-p1-c11 B10 B C
+de09-p1-c12 B10 H C
+de09-p2-c01 B2 - B1H,B1H,B2H,B2H T
+de09-p2-c02 B5 - B5B,B3H,B5H,B5V C
+de09-p2-c03 B8 - B8B,B8H,B8H,B8V T # Khoảng cách nhỏ nhất theo thời gian t
+de09-p2-c04 B10 - B9B,B9H,B10H,B10H T
+de09-p3-c01 B2 H C
+de09-p3-c02 B5 V C
+de09-p3-c03 B6 V C
+de09-p3-c04 B8 H C
+de09-p3-c05 B8 V C
+de09-p3-c06 B9 H C
+de10-p1-c01 B10 B C
+de10-p1-c02 B1 B C
+de10-p1-c03 B6 B C
+de10-p1-c04 B3 B C
+de10-p1-c05 B1 H C
+de10-p1-c06 B4 B C
+de10-p1-c07 B1 B C
+de10-p1-c08 B2 H C
+de10-p1-c09 B9 B C
+de10-p1-c10 B8 B C
+de10-p1-c11 B2 B C
+de10-p1-c12 B7 B C
+de10-p2-c01 B5 - B5B,B5H,B5H,B5V C
+de10-p2-c02 B9 - B9B,B9H,B9H,B9H C
+de10-p2-c03 B1 - B1B,B1H,B1H,B1H C
+de10-p2-c04 B8 - B8B,B8B,B8B,B8H C
+de10-p3-c01 B10 H C
+de10-p3-c02 B5 V C
+de10-p3-c03 B5 H C
+de10-p3-c04 B4 B T # Trả lời ngắn nhưng chỉ cần nhận biết tâm đối xứng
+de10-p3-c05 B8 V C
+de10-p3-c06 B7 V C
+de11-p1-c01 B1 B C
+de11-p1-c02 B2 B C
+de11-p1-c03 B2 H C
+de11-p1-c04 B3 B C
+de11-p1-c05 B4 B C
+de11-p1-c06 B9 B C
+de11-p1-c07 B10 H C
+de11-p1-c08 B6 B C
+de11-p1-c09 B7 B C
+de11-p1-c10 B8 B C
+de11-p1-c11 B8 B C
+de11-p1-c12 B8 H C
+de11-p2-c01 B1 - B1B,B1H,B2H,B1V C
+de11-p2-c02 B6 - B6B,B6B,B6H,B6V C
+de11-p2-c03 B8 - B8B,B8H,B8H,B8V C
+de11-p2-c04 B8 - B7B,B7B,B8H,B8V T
+de11-p3-c01 B5 V C
+de11-p3-c02 B1 H C
+de11-p3-c03 B4 V ? # Hàm phân thức trong mặt phẳng Oxy, dựng hình vuông: vận dụng cao, khó xếp bài
+de11-p3-c04 B5 V C
+de11-p3-c05 B8 V C
+de11-p3-c06 B8 V C
+de12-p1-c01 B1 B C
+de12-p1-c02 B1 H C
+de12-p1-c03 B7 B C
+de12-p1-c04 B3 B C
+de12-p1-c05 B9 B C
+de12-p1-c06 B3 B C
+de12-p1-c07 B8 B C
+de12-p1-c08 B2 B C
+de12-p1-c09 B6 B C
+de12-p1-c10 B6 H C
+de12-p1-c11 B2 H C
+de12-p1-c12 B6 B C
+de12-p2-c01 B10 - B9B,B9H,B10H,B10H T
+de12-p2-c02 B8 - B8B,B8B,B8B,B8H C
+de12-p2-c03 B6 - B6B,B6H,B6B,B6H C
+de12-p2-c04 B1 - B1B,B1B,B3H,B1H C
+de12-p3-c01 B8 H C
+de12-p3-c02 B8 H C
+de12-p3-c03 B9 H C
+de12-p3-c04 B5 V C
+de12-p3-c05 B2 V C
+de12-p3-c06 B1 V C
+de13-p1-c01 B1 B C
+de13-p1-c02 B1 H C
+de13-p1-c03 B2 B C
+de13-p1-c04 B3 B C
+de13-p1-c05 B4 B C
+de13-p1-c06 B6 B C
+de13-p1-c07 B7 B C
+de13-p1-c08 B8 B C
+de13-p1-c09 B9 B C
+de13-p1-c10 B9 H T # Xác định nhóm chứa Q1: Biết hay Hiểu tùy quy ước của tổ
+de13-p1-c11 B10 B C
+de13-p1-c12 B10 H C
+de13-p2-c01 B1 - B1B,B1B,B1B,B2H C
+de13-p2-c02 B5 - B3H,B5B,B1H,B5H T
+de13-p2-c03 B8 - B7B,B7B,B8H,B8V T
+de13-p2-c04 B10 - B9B,B9H,B10H,B10H T
+de13-p3-c01 B5 V C
+de13-p3-c02 B5 V C
+de13-p3-c03 B8 V T # Có thể giải bằng hình học thuần túy, không cần tọa độ
+de13-p3-c04 B8 V C
+de13-p3-c05 B8 V C
+de13-p3-c06 B9 H C
+de14-p1-c01 B1 B C
+de14-p1-c02 B1 H C
+de14-p1-c03 B2 H C
+de14-p1-c04 B3 B C
+de14-p1-c05 B4 B C
+de14-p1-c06 B6 B C
+de14-p1-c07 B8 B C
+de14-p1-c08 B7 B C
+de14-p1-c09 B9 B C
+de14-p1-c10 B9 B ? # Mốt của mẫu ghép nhóm là nội dung lớp 11, không thuộc chương III lớp 12
+de14-p1-c11 B10 H C
+de14-p1-c12 B10 H C
+de14-p2-c01 B2 - B1B,B1B,B2B,B2H T
+de14-p2-c02 B5 - B3B,B1H,B5H,B5V C
+de14-p2-c03 B8 - B7B,B7B,B8H,B8H T
+de14-p2-c04 B9 - B9B,B9B,B9H,B10H ? # Ý b, c (trung vị) là nội dung lớp 11
+de14-p3-c01 B9 H C
+de14-p3-c02 B8 H C
+de14-p3-c03 B5 V C
+de14-p3-c04 B5 V C
+de14-p3-c05 B6 H C
+de14-p3-c06 B8 H C
+de15-p1-c01 B1 B C
+de15-p1-c02 B1 B C
+de15-p1-c03 B2 B C
+de15-p1-c04 B7 B C
+de15-p1-c05 B8 B C
+de15-p1-c06 B6 B C
+de15-p1-c07 B9 B C
+de15-p1-c08 B3 B C
+de15-p1-c09 B10 H C
+de15-p1-c10 B4 B C
+de15-p1-c11 B8 H C
+de15-p1-c12 B2 H C
+de15-p2-c01 B10 - B9B,B9H,B10H,B10H T
+de15-p2-c02 B1 - B1B,B1B,B3H,B1V C
+de15-p2-c03 B8 - B7B,B8H,B7H,B8V T
+de15-p2-c04 B5 - B5B,B5H,B5H,B5V C
+de15-p3-c01 B9 H C
+de15-p3-c02 B1 V C
+de15-p3-c03 B5 H C
+de15-p3-c04 B8 H C
+de15-p3-c05 B5 V C
+de15-p3-c06 B8 V C
+de16-p1-c01 B1 H C
+de16-p1-c02 B9 H T # Xác định nhóm chứa Q3: Biết hay Hiểu tùy quy ước của tổ
+de16-p1-c03 B4 B C
+de16-p1-c04 B10 H C
+de16-p1-c05 B2 B C
+de16-p1-c06 B6 H C
+de16-p1-c07 B3 B C
+de16-p1-c08 B9 B C
+de16-p1-c09 B8 B C
+de16-p1-c10 B7 B C
+de16-p1-c11 B10 B ? # Số trung bình của mẫu ghép nhóm là nội dung lớp 11
+de16-p1-c12 B1 B C
+de16-p2-c01 B1 - B1B,B4B,B2H,B1H C
+de16-p2-c02 B10 - B10B,B10H,B10H,B10B C
+de16-p2-c03 B8 - B7B,B7H,B8V,B8H T
+de16-p2-c04 B3 - B3H,B4B,B3B,B5V ? # Chủ yếu là tiệm cận, tâm đối xứng của hàm phân thức; ý d là bài toán thực tiễn (Bài 5)
+de16-p3-c01 B5 V C
+de16-p3-c02 B8 H C
+de16-p3-c03 B6 H C
+de16-p3-c04 B2 V C
+de16-p3-c05 B9 H C
+de16-p3-c06 B8 H C
+de17-p1-c01 B1 B C
+de17-p1-c02 B1 B C
+de17-p1-c03 B2 B C
+de17-p1-c04 B2 B C
+de17-p1-c05 B3 B C
+de17-p1-c06 B4 B C
+de17-p1-c07 B4 B C
+de17-p1-c08 B9 B C
+de17-p1-c09 B10 B C
+de17-p1-c10 B6 B C
+de17-p1-c11 B8 B C
+de17-p1-c12 B8 B C
+de17-p2-c01 B1 - B1B,B4B,B1B,B2H C
+de17-p2-c02 B8 - B8B,B8H,B8B,B8H C
+de17-p2-c03 B10 - B10B,B10H,B10H,B10H C
+de17-p2-c04 B5 - B5H,B5V,B5V,B5H C
+de17-p3-c01 B1 V C
+de17-p3-c02 B3 B C
+de17-p3-c03 B5 V C
+de17-p3-c04 B10 H C
+de17-p3-c05 B8 H C
+de17-p3-c06 B8 V C
+de18-p1-c01 B1 B C
+de18-p1-c02 B1 H C
+de18-p1-c03 B2 B C
+de18-p1-c04 B3 B C
+de18-p1-c05 B4 B C
+de18-p1-c06 B6 B C
+de18-p1-c07 B7 B C
+de18-p1-c08 B8 B C
+de18-p1-c09 B9 B C
+de18-p1-c10 B9 H C
+de18-p1-c11 B10 B C
+de18-p1-c12 B10 H C
+de18-p2-c01 B1 - B1H,B3B,B1H,B4B C
+de18-p2-c02 B5 - B5B,B5H,B1H,B5V C
+de18-p2-c03 B8 - B7B,B8H,B8H,B8V C
+de18-p2-c04 B10 - B9B,B9H,B10H,B10H T
+de18-p3-c01 B9 H C
+de18-p3-c02 B5 V C
+de18-p3-c03 B5 V C
+de18-p3-c04 B6 V C
+de18-p3-c05 B8 V C
+de18-p3-c06 B8 V C

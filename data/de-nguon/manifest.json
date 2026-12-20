@@ -1,0 +1,453 @@
+{
+ "ghichu": "Danh sách đề nguồn. soCau = số câu mỗi phần dùng để kiểm tra khi tách. Thêm đề mới: chép file .tex vào thư mục này và thêm một dòng.",
+ "de": [
+  {
+   "id": "k11_de01",
+   "file": "k11_de01.tex",
+   "lop": 11,
+   "de": "01",
+   "ten": "Đề số 01 - Toán 11",
+   "fileGoc": "k11_de01.tex",
+   "soCau": {
+    "I": 12,
+    "II": 3,
+    "III": 2,
+    "IV": 3
+   }
+  },
+  {
+   "id": "k11_de02",
+   "file": "k11_de02.tex",
+   "lop": 11,
+   "de": "02",
+   "ten": "Đề số 02 - Toán 11",
+   "fileGoc": "k11_de02.tex",
+   "soCau": {
+    "I": 12,
+    "II": 3,
+    "III": 2,
+    "IV": 3
+   }
+  },
+  {
+   "id": "k11_de03",
+   "file": "k11_de03.tex",
+   "lop": 11,
+   "de": "03",
+   "ten": "Đề số 03 - Toán 11",
+   "fileGoc": "k11_de03.tex",
+   "soCau": {
+    "I": 12,
+    "II": 3,
+    "III": 2,
+    "IV": 3
+   }
+  },
+  {
+   "id": "k11_de04",
+   "file": "k11_de04.tex",
+   "lop": 11,
+   "de": "04",
+   "ten": "Đề số 04 - Toán 11",
+   "fileGoc": "k11_de04.tex",
+   "soCau": {
+    "I": 12,
+    "II": 3,
+    "III": 2,
+    "IV": 3
+   }
+  },
+  {
+   "id": "k11_de05",
+   "file": "k11_de05.tex",
+   "lop": 11,
+   "de": "05",
+   "ten": "Đề số 05 - Toán 11",
+   "fileGoc": "k11_de05.tex",
+   "soCau": {
+    "I": 12,
+    "II": 3,
+    "III": 2,
+    "IV": 3
+   }
+  },
+  {
+   "id": "k11_de06",
+   "file": "k11_de06.tex",
+   "lop": 11,
+   "de": "06",
+   "ten": "Đề số 06 - Toán 11",
+   "fileGoc": "k11_de06.tex",
+   "soCau": {
+    "I": 12,
+    "II": 3,
+    "III": 2,
+    "IV": 3
+   }
+  },
+  {
+   "id": "k11_de07",
+   "file": "k11_de07.tex",
+   "lop": 11,
+   "de": "07",
+   "ten": "Đề số 07 - Toán 11",
+   "fileGoc": "k11_de07.tex",
+   "soCau": {
+    "I": 12,
+    "II": 3,
+    "III": 2,
+    "IV": 3
+   }
+  },
+  {
+   "id": "k11_de08",
+   "file": "k11_de08.tex",
+   "lop": 11,
+   "de": "08",
+   "ten": "Đề số 08 - Toán 11",
+   "fileGoc": "k11_de08.tex",
+   "soCau": {
+    "I": 12,
+    "II": 3,
+    "III": 2,
+    "IV": 3
+   }
+  },
+  {
+   "id": "k11_de09",
+   "file": "k11_de09.tex",
+   "lop": 11,
+   "de": "09",
+   "ten": "Đề số 09 - Toán 11",
+   "fileGoc": "k11_de09.tex",
+   "soCau": {
+    "I": 12,
+    "II": 3,
+    "III": 2,
+    "IV": 3
+   }
+  },
+  {
+   "id": "k11_de10",
+   "file": "k11_de10.tex",
+   "lop": 11,
+   "de": "10",
+   "ten": "Đề số 10 - Toán 11",
+   "fileGoc": "k11_de10.tex",
+   "soCau": {
+    "I": 12,
+    "II": 3,
+    "III": 2,
+    "IV": 3
+   }
+  },
+  {
+   "id": "k11_de11",
+   "file": "k11_de11.tex",
+   "lop": 11,
+   "de": "11",
+   "ten": "Đề số 11 - Toán 11",
+   "fileGoc": "k11_de11.tex",
+   "soCau": {
+    "I": 12,
+    "II": 3,
+    "III": 2,
+    "IV": 4
+   }
+  },
+  {
+   "id": "k11_de12",
+   "file": "k11_de12.tex",
+   "lop": 11,
+   "de": "12",
+   "ten": "Đề số 12 - Toán 11",
+   "fileGoc": "k11_de12.tex",
+   "soCau": {
+    "I": 12,
+    "II": 3,
+    "III": 2,
+    "IV": 3
+   }
+  },
+  {
+   "id": "k11_de13",
+   "file": "k11_de13.tex",
+   "lop": 11,
+   "de": "13",
+   "ten": "Đề số 13 - Toán 11",
+   "fileGoc": "k11_de13.tex",
+   "soCau": {
+    "I": 12,
+    "II": 3,
+    "III": 2,
+    "IV": 4
+   }
+  },
+  {
+   "id": "k11_de14",
+   "file": "k11_de14.tex",
+   "lop": 11,
+   "de": "14",
+   "ten": "Đề số 14 - Toán 11",
+   "fileGoc": "k11_de14.tex",
+   "soCau": {
+    "I": 12,
+    "II": 3,
+    "III": 2,
+    "IV": 3
+   }
+  },
+  {
+   "id": "k12_de01",
+   "file": "k12_de01.tex",
+   "lop": 12,
+   "de": "01",
+   "ten": "Đề số 01 - Toán 12",
+   "fileGoc": "De01.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de02",
+   "file": "k12_de02.tex",
+   "lop": 12,
+   "de": "02",
+   "ten": "Đề số 02 - Toán 12",
+   "fileGoc": "de_hk1_t12_02.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de03",
+   "file": "k12_de03.tex",
+   "lop": 12,
+   "de": "03",
+   "ten": "Đề số 03 - Toán 12",
+   "fileGoc": "De03.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de04",
+   "file": "k12_de04.tex",
+   "lop": 12,
+   "de": "04",
+   "ten": "Đề số 04 - Toán 12",
+   "fileGoc": "De04.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de05",
+   "file": "k12_de05.tex",
+   "lop": 12,
+   "de": "05",
+   "ten": "Đề số 05 - Toán 12",
+   "fileGoc": "De05.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de06",
+   "file": "k12_de06.tex",
+   "lop": 12,
+   "de": "06",
+   "ten": "Đề số 06 - Toán 12",
+   "fileGoc": "De06.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de07",
+   "file": "k12_de07.tex",
+   "lop": 12,
+   "de": "07",
+   "ten": "Đề số 07 - Toán 12",
+   "fileGoc": "De07.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de08",
+   "file": "k12_de08.tex",
+   "lop": 12,
+   "de": "08",
+   "ten": "Đề số 08 - Toán 12",
+   "fileGoc": "De08.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de09",
+   "file": "k12_de09.tex",
+   "lop": 12,
+   "de": "09",
+   "ten": "Đề số 09 - Toán 12",
+   "fileGoc": "De09.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de10",
+   "file": "k12_de10.tex",
+   "lop": 12,
+   "de": "10",
+   "ten": "Đề số 10 - Toán 12",
+   "fileGoc": "De10.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de11",
+   "file": "k12_de11.tex",
+   "lop": 12,
+   "de": "11",
+   "ten": "Đề số 11 - Toán 12",
+   "fileGoc": "De11.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de12",
+   "file": "k12_de12.tex",
+   "lop": 12,
+   "de": "12",
+   "ten": "Đề số 12 - Toán 12",
+   "fileGoc": "De12.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de13",
+   "file": "k12_de13.tex",
+   "lop": 12,
+   "de": "13",
+   "ten": "Đề số 13 - Toán 12",
+   "fileGoc": "De13.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de14",
+   "file": "k12_de14.tex",
+   "lop": 12,
+   "de": "14",
+   "ten": "Đề số 14 - Toán 12",
+   "fileGoc": "De14.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de15",
+   "file": "k12_de15.tex",
+   "lop": 12,
+   "de": "15",
+   "ten": "Đề số 15 - Toán 12",
+   "fileGoc": "De15.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de16",
+   "file": "k12_de16.tex",
+   "lop": 12,
+   "de": "16",
+   "ten": "Đề số 16 - Toán 12",
+   "fileGoc": "De16.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de17",
+   "file": "k12_de17.tex",
+   "lop": 12,
+   "de": "17",
+   "ten": "Đề số 17 - Toán 12",
+   "fileGoc": "De17.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  },
+  {
+   "id": "k12_de18",
+   "file": "k12_de18.tex",
+   "lop": 12,
+   "de": "18",
+   "ten": "Đề số 18 - Toán 12",
+   "fileGoc": "De18.tex",
+   "soCau": {
+    "I": 12,
+    "II": 4,
+    "III": 6,
+    "IV": 0
+   }
+  }
+ ]
+}

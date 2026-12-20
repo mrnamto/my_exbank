@@ -1,0 +1,19 @@
+{
+  "name": "emb-server",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "API ngân hàng câu hỏi và tạo đề theo ma trận",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/index.mjs",
+    "dev": "node --disable-warning=ExperimentalWarning --watch src/index.mjs",
+    "import": "node --disable-warning=ExperimentalWarning src/cli.mjs import",
+    "user": "node --disable-warning=ExperimentalWarning src/cli.mjs user",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.mjs"
+  },
+  "engines": { "node": ">=22.13" },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mathjax": "^4.1.0"
+  }
+}

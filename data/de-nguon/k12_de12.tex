@@ -1,0 +1,396 @@
+% Nguon: So GD&DT An Giang - Cum so 08 - De so 02 - De tham khao kiem tra cuoi hoc ki I, mon Toan lop 12, nam hoc 2026-2027, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ có bảng biến thiên như hình vẽ. Hàm số đã cho nghịch biến trên khoảng nào sau đây?
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.4,espcl=2.5]
+{$x$/0.8, $f'(x)$/0.8, $f(x)$/2}
+{$-\infty$, $-1$, $2$, $+\infty$}
+\tkzTabLine{,+,z,-,z,+,}
+\tkzTabVar{-/$-\infty$, +/$1$, -/$-2$, +/$+\infty$}
+\end{tikzpicture}
+\end{center}
+\choice
+{\True $(-1;2)$}
+{$(-\infty;-1)$}
+{$(2;+\infty)$}
+{$(-2;1)$}
+\loigiai{
+Trên khoảng $(-1;2)$ ta có $f'(x)<0$ nên hàm số nghịch biến trên $(-1;2)$.
+}
+\end{ex}
+
+\begin{ex}
+Điểm cực đại của đồ thị hàm số $y=x^3-3x+3$ là
+\choice
+{$C(1;1)$}
+{\True $A(-1;5)$}
+{$D(1;2)$}
+{$B(5;-1)$}
+\loigiai{
+$y'=3x^2-3=0\Leftrightarrow x=\pm1$. $y'>0$ trên $(-\infty;-1)$, $y'<0$ trên $(-1;1)$ nên hàm số đạt cực đại tại $x=-1$, $y(-1)=5$.\\
+Vậy điểm cực đại của đồ thị là $A(-1;5)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ trục tọa độ $Oxyz$, cho $\vec{a}=2\vec{i}+\vec{j}-5\vec{k}$. Tọa độ của vectơ $\vec{a}$ là
+\choice
+{$\vec{a}=(1;2;-5)$}
+{$\vec{a}=(2;-5;1)$}
+{$\vec{a}=(2;1;5)$}
+{\True $\vec{a}=(2;1;-5)$}
+\loigiai{
+$\vec{a}=2\vec{i}+1\cdot\vec{j}-5\vec{k}$ nên $\vec{a}=(2;1;-5)$.
+}
+\end{ex}
+
+\begin{ex}
+Đường tiệm cận ngang của đồ thị hàm số $y=\dfrac{2025x+2026}{x-5}$ là
+\choice
+{$y=2026$}
+{\True $y=2025$}
+{$x=5$}
+{$y=-405$}
+\loigiai{
+$\lim\limits_{x\to\pm\infty}\dfrac{2025x+2026}{x-5}=2025$ nên tiệm cận ngang là $y=2025$.
+}
+\end{ex}
+
+\begin{ex}
+Bảng dưới đây biểu diễn mẫu số liệu ghép nhóm về số tiền (đơn vị: nghìn đồng) mà $65$ khách hàng mua hàng ở một siêu thị mini trong một ngày.
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Nhóm} & $[40;50)$ & $[50;60)$ & $[60;70)$ & $[70;80)$ & $[80;90)$ \\\hline
+\textbf{Tần số} & $7$ & $6$ & $19$ & $23$ & $10$ \\\hline
+\end{tabular}
+\end{center}
+Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng
+\choice
+{\True $50$}
+{$10$}
+{$40$}
+{$19$}
+\loigiai{
+Khoảng biến thiên $R=90-40=50$.
+}
+\end{ex}
+
+\begin{ex}
+Tiệm cận đứng của đồ thị hàm số $y=\dfrac{-2x+1}{x-2}$ là
+\choice
+{$x=-\dfrac{1}{2}$}
+{$x=-2$}
+{$x=1$}
+{\True $x=2$}
+\loigiai{
+$\lim\limits_{x\to2^+}y=-\infty$, $\lim\limits_{x\to2^-}y=+\infty$ nên tiệm cận đứng là $x=2$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ trục tọa độ $Oxyz$, cho hai vectơ $\vec{a}=(4;-1;1)$ và $\vec{b}=(0;2;-5)$. Tính tọa độ của vectơ $\vec{u}=\vec{a}-\vec{b}$.
+\choice
+{$\vec{u}=(2;-1;6)$}
+{\True $\vec{u}=(4;-3;6)$}
+{$\vec{u}=(4;1;-4)$}
+{$\vec{u}=(2;4;1)$}
+\loigiai{
+$\vec{u}=\vec{a}-\vec{b}=(4-0;-1-2;1+5)=(4;-3;6)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ liên tục trên đoạn $[-2;4]$ và có đồ thị như hình vẽ bên dưới.
+\begin{center}
+\begin{tikzpicture}[x=0.7cm,y=0.33cm,line join=round,font=\scriptsize]
+\useasboundingbox (-3,-5) rectangle (5.6,8.8);
+\draw[->] (-2.8,0)--(5,0) node[below] {$x$};
+\draw[->] (0,-4.8)--(0,8.6) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[dashed] (-2,0)--(-2,7)--(0,7) (0,2)--(3,2)--(3,0) (1,0)--(1,-2)--(0,-2) (0,-4)--(4,-4)--(4,0);
+\node[below] at (-2,0) {$-2$};
+\node[above] at (1,0) {$1$};
+\node[below left] at (3,0) {$3$};
+\node[above] at (4,0) {$4$};
+\node[right] at (0,7) {$7$};
+\node[left] at (0,2) {$2$};
+\node[left] at (0,-2) {$-2$};
+\node[left] at (0,-4) {$-4$};
+\draw[thick,smooth,samples=100,domain=-2:3] plot (\x,{(\x-1)*(\x-1)-2});
+\draw[thick] (3,2)--(4,-4);
+\end{tikzpicture}
+\end{center}
+Gọi $M,m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số trên đoạn $[-2;4]$. Giá trị $M+2m$ là:
+\choice
+{$15$}
+{$1$}
+{\True $-1$}
+{$3$}
+\loigiai{
+Từ đồ thị, trên đoạn $[-2;4]$ ta có $M=f(-2)=7$, $m=f(4)=-4$.\\
+Vậy $M+2m=7+2\cdot(-4)=-1$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình hộp $ABCD.A'B'C'D'$ (xem hình dưới), vectơ $\overrightarrow{DA}+\overrightarrow{DC}+\overrightarrow{DD'}$ bằng vectơ nào dưới đây?
+\begin{center}
+\begin{tikzpicture}[scale=1.1,line join=round,font=\scriptsize]
+\useasboundingbox (-0.7,-0.3) rectangle (3.1,2.6);
+\coordinate (A) at (0,0);
+\coordinate (D) at (2,0.2);
+\coordinate (C) at (2.7,0.95);
+\coordinate (B) at (0.62,0.75);
+\coordinate (A') at (-0.35,1.4);
+\coordinate (D') at (1.65,1.6);
+\coordinate (C') at (2.3,2.35);
+\coordinate (B') at (0.3,2.15);
+\draw (A)--(D)--(C)--(C')--(B')--(A')--cycle;
+\draw (A')--(D')--(C') (D)--(D');
+\draw[dashed] (A)--(B)--(C) (B)--(B');
+\foreach \p/\v in {A/below left,B/left,C/right,D/below right,A'/left,B'/above left,C'/above right,D'/above left}
+\node[\v] at (\p) {$\p$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$\overrightarrow{BD}$}
+{\True $\overrightarrow{DB'}$}
+{$\overrightarrow{BD'}$}
+{$\overrightarrow{DB}$}
+\loigiai{
+Theo quy tắc hình hộp (tại đỉnh $D$): $\overrightarrow{DA}+\overrightarrow{DC}+\overrightarrow{DD'}=\overrightarrow{DB'}$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian, cho hình hộp $ABCD.A'B'C'D'$. Tổng vectơ $\overrightarrow{A'C'}+\overrightarrow{CD}$ là
+\begin{center}
+\begin{tikzpicture}[scale=1,line join=round,font=\scriptsize]
+\useasboundingbox (-0.9,-0.4) rectangle (2.6,2.6);
+\coordinate (A) at (0,0);
+\coordinate (B) at (2.25,0);
+\coordinate (B') at (2.25,1.65);
+\coordinate (A') at (0,1.65);
+\coordinate (D) at (-0.57,0.67);
+\coordinate (C) at (1.7,0.67);
+\coordinate (C') at (1.7,2.34);
+\coordinate (D') at (-0.57,2.34);
+\draw (A)--(B)--(B')--(A')--cycle;
+\draw (D)--(A) (D)--(D')--(C')--(B') (D')--(A');
+\draw[dashed] (D)--(C)--(B) (C)--(C');
+\foreach \p/\v in {A/below,B/below right,C/right,D/left,A'/below left,B'/right,C'/above right,D'/above left}
+\node[\v] at (\p) {$\p$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$\overrightarrow{BD}$}
+{\True $\overrightarrow{AD}$}
+{$\overrightarrow{A'D}$}
+{$\overrightarrow{CB}$}
+\loigiai{
+Ta có $\overrightarrow{A'C'}=\overrightarrow{AC}$ nên $\overrightarrow{A'C'}+\overrightarrow{CD}=\overrightarrow{AC}+\overrightarrow{CD}=\overrightarrow{AD}$.
+}
+\end{ex}
+
+\begin{ex}
+Giá trị nhỏ nhất của hàm số $y=x^3-6x^2$ trên đoạn $[1;4]$ là
+\choice
+{$-7$}
+{$0$}
+{\True $-32$}
+{$-16$}
+\loigiai{
+$y'=3x^2-12x=0\Leftrightarrow x=0\notin[1;4]$ hoặc $x=4$.\\
+$y(1)=-5$, $y(4)=-32$. Vậy $\min\limits_{[1;4]}y=-32$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình lăng trụ $ABC.A'B'C'$ (xem hình bên dưới). Vectơ nào sau đây cùng hướng với vectơ $\overrightarrow{BA}$?
+\begin{center}
+\begin{tikzpicture}[scale=0.95,line join=round,font=\scriptsize]
+\useasboundingbox (-0.4,-0.35) rectangle (2.9,3);
+\coordinate (B) at (0,0);
+\coordinate (C) at (2.05,0);
+\coordinate (A) at (0.95,0.58);
+\coordinate (B') at (0.55,1.95);
+\coordinate (C') at (2.55,1.95);
+\coordinate (A') at (1.5,2.68);
+\draw (B)--(C)--(C')--(A')--(B')--cycle (B')--(C');
+\draw[dashed] (B)--(A)--(C) (A)--(A');
+\foreach \p/\v in {A/right,B/below left,C/below right,A'/above,B'/left,C'/right}
+\node[\v] at (\p) {$\p$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$\overrightarrow{AB}$}
+{$\overrightarrow{BC}$}
+{$\overrightarrow{A'B'}$}
+{\True $\overrightarrow{B'A'}$}
+\loigiai{
+$ABB'A'$ là hình bình hành nên $\overrightarrow{B'A'}=\overrightarrow{BA}$, do đó $\overrightarrow{B'A'}$ cùng hướng với $\overrightarrow{BA}$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Giáo viên chủ nhiệm lớp $12A$ thống kê chiều cao của $44$ học sinh trong lớp, kết quả được ghi trong bảng số liệu sau:
+\begin{center}\small
+\begin{tabular}{|l|c|c|c|c|c|c|c|}
+\hline
+\textbf{Chiều cao (cm)} & $[140;146)$ & $[146;152)$ & $[152;158)$ & $[158;164)$ & $[164;170)$ & $[170;176)$ & $[176;182)$ \\\hline
+\textbf{Số học sinh} & $2$ & $3$ & $5$ & $8$ & $10$ & $12$ & $4$ \\\hline
+\end{tabular}
+\end{center}
+\choiceTF
+{\True Cỡ mẫu của mẫu số liệu trên là $n=44$}
+{Tứ phân vị thứ nhất \textit{(làm tròn đến hàng phần mười)} của mẫu số liệu là $158{,}7$}
+{Phương sai \textit{(làm tròn đến hàng phần nghìn)} của mẫu số liệu trên là $S^2=99{,}907$}
+{\True Độ lệch chuẩn \textit{(làm tròn đến hàng phần trăm)} của mẫu số liệu trên là $S=9{,}48$}
+\loigiai{
+a) Đúng. $n=2+3+5+8+10+12+4=44$.\\
+b) Sai. $\dfrac{n}{4}=11$; tần số tích lũy $2;5;10;18;\ldots$ nên $Q_1$ thuộc nhóm $[158;164)$:
+$Q_1=158+\dfrac{11-10}{8}\cdot6=158{,}75\approx158{,}8$.\\
+c) Sai. Giá trị đại diện các nhóm: $143;149;155;161;167;173;179$.\\
+$\overline{x}=\dfrac{2\cdot143+3\cdot149+5\cdot155+8\cdot161+10\cdot167+12\cdot173+4\cdot179}{44}=\dfrac{7258}{44}\approx164{,}955$.\\
+$S^2=\dfrac{1}{44}\sum n_ix_i^2-\overline{x}^2\approx89{,}907$ (không phải $99{,}907$).\\
+d) Đúng. $S=\sqrt{S^2}\approx9{,}48$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho các điểm $A(4;2;1)$; $B(1;-1;2)$ và $C(4;5;2)$.
+\choiceTF
+{\True Tọa độ vectơ $\overrightarrow{AB}=(-3;-3;1)$}
+{Tích vô hướng $\overrightarrow{AB}\cdot\overrightarrow{AC}=10$}
+{\True Độ dài đoạn thẳng $AB$ bằng $\sqrt{19}$}
+{Góc giữa hai vectơ $\overrightarrow{AB}$ và $\overrightarrow{AC}$ bằng $126^\circ$ \textit{(kết quả làm tròn đến hàng đơn vị của độ)}}
+\loigiai{
+a) Đúng. $\overrightarrow{AB}=(1-4;-1-2;2-1)=(-3;-3;1)$.\\
+b) Sai. $\overrightarrow{AC}=(0;3;1)$, $\overrightarrow{AB}\cdot\overrightarrow{AC}=0-9+1=-8$.\\
+c) Đúng. $AB=\sqrt{9+9+1}=\sqrt{19}$.\\
+d) Sai. $\cos\left(\overrightarrow{AB},\overrightarrow{AC}\right)=\dfrac{-8}{\sqrt{19}\cdot\sqrt{10}}=\dfrac{-8}{\sqrt{190}}$ nên góc giữa hai vectơ xấp xỉ $125{,}48^\circ\approx125^\circ$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $2$. Khi đó:
+\begin{center}
+\begin{tikzpicture}[scale=0.9,line join=round,font=\scriptsize]
+\useasboundingbox (-0.5,-0.4) rectangle (3,2.9);
+\coordinate (B) at (0,0);
+\coordinate (C) at (1.84,0);
+\coordinate (A) at (0.66,0.66);
+\coordinate (D) at (2.51,0.66);
+\coordinate (B') at (0,1.85);
+\coordinate (C') at (1.84,1.85);
+\coordinate (A') at (0.66,2.51);
+\coordinate (D') at (2.51,2.51);
+\draw (B)--(C)--(D)--(D')--(A')--(B')--cycle (B')--(C')--(D') (C)--(C');
+\draw[dashed] (B)--(A)--(D) (A)--(A');
+\foreach \p/\v in {A/left,B/below left,C/below right,D/right,A'/above,B'/left,C'/right,D'/above right}
+\node[\v] at (\p) {$\p$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True $\overrightarrow{AC'}=\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}$}
+{$\left|\overrightarrow{AB}+\overrightarrow{AD}\right|=2$}
+{\True $\overrightarrow{AD}=\overrightarrow{BC}$}
+{\True $\overrightarrow{CA}\cdot\overrightarrow{CD}=4$}
+\loigiai{
+a) Đúng. Theo quy tắc hình hộp.\\
+b) Sai. $\left|\overrightarrow{AB}+\overrightarrow{AD}\right|=\left|\overrightarrow{AC}\right|=AC=2\sqrt{2}$.\\
+c) Đúng. $ABCD$ là hình vuông nên $\overrightarrow{AD}=\overrightarrow{BC}$.\\
+d) Đúng. $\overrightarrow{CA}\cdot\overrightarrow{CD}=CA\cdot CD\cdot\cos\widehat{ACD}=2\sqrt{2}\cdot2\cdot\cos45^\circ=4$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=\dfrac{x^2-3x+1}{x-3}$ có đồ thị $(C)$.
+\choiceTF
+{\True Tập xác định của hàm số $D=\mathbb{R}\setminus\{3\}$}
+{\True Hàm số có đạo hàm $y'=\dfrac{x^2-6x+8}{(x-3)^2}$}
+{Tiệm cận xiên của đồ thị hàm số $y=x-3$}
+{\True Khoảng cách giữa hai điểm cực trị của đồ thị hàm số bằng $\sqrt{20}$}
+\loigiai{
+Ta có $y=x+\dfrac{1}{x-3}$.\\
+a) Đúng. Hàm số xác định khi $x\neq3$.\\
+b) Đúng. $y'=\dfrac{(2x-3)(x-3)-\left(x^2-3x+1\right)}{(x-3)^2}=\dfrac{x^2-6x+8}{(x-3)^2}$.\\
+c) Sai. $\lim\limits_{x\to\pm\infty}(y-x)=\lim\limits_{x\to\pm\infty}\dfrac{1}{x-3}=0$ nên tiệm cận xiên là $y=x$.\\
+d) Đúng. $y'=0\Leftrightarrow x=2$ hoặc $x=4$. Hai điểm cực trị là $(2;1)$ và $(4;5)$, khoảng cách giữa chúng là $\sqrt{2^2+4^2}=\sqrt{20}$.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Trong không gian $Oxyz$, cho hai vectơ $\vec{a}=(2;-2;5)$ và $\vec{b}=(1;0;-2)$. Biết vectơ $\vec{c}=2\vec{a}+\vec{b}$, tính bình phương độ dài của vectơ $\vec{c}$ (tức tính $\left|\vec{c}\right|^2$) \textit{(không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng nếu cần)}.
+\shortans{105}
+\loigiai{
+$\vec{c}=2\vec{a}+\vec{b}=(5;-4;8)$ nên $\left|\vec{c}\right|^2=25+16+64=105$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho các điểm $A(4;2;-1)$, $B(-2;2;5)$ và điểm $M(2;3;-1)$. Tính độ dài $\overrightarrow{IM}$ \textit{(không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười)}, với điểm $I$ là trung điểm của đoạn thẳng $AB$.
+\shortans{3,3}
+\loigiai{
+$I$ là trung điểm $AB$ nên $I(1;2;2)$. $\overrightarrow{IM}=(1;1;-3)$, $IM=\sqrt{1+1+9}=\sqrt{11}\approx3{,}3$.
+}
+\end{ex}
+
+\begin{ex}
+Bảng dưới đây cho ta bảng tần số ghép nhóm số liệu thống kê cân nặng của $40$ học sinh lớp $12A$ trong một trường trung học phổ thông (đơn vị: kilôgam).
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+\textbf{Nhóm} & $[30;40)$ & $[40;50)$ & $[50;60)$ & $[60;70)$ & $[70;80)$ & $[80;90)$ \\\hline
+\textbf{Số học sinh} & $2$ & $10$ & $16$ & $8$ & $2$ & $2$ \\\hline
+\end{tabular}
+\end{center}
+Tìm tứ phân vị thứ ba $Q_3$ của mẫu số liệu ghép nhóm trên \textit{(không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị)}.
+\shortans{63}
+\loigiai{
+Cỡ mẫu $n=40$, $\dfrac{3n}{4}=30$. Tần số tích lũy: $2;12;28;36;38;40$ nên $Q_3$ thuộc nhóm $[60;70)$.\\
+$Q_3=60+\dfrac{30-28}{8}\cdot10=62{,}5\approx63$.
+}
+\end{ex}
+
+\begin{ex}
+Khu trò chơi trẻ em Gấu Misa hiện có lượng khách ổn định mỗi ngày là $1.000$ khách. Mỗi khách vào cổng mua vé giá $40.000$ đồng. Một cuộc khảo sát cho thấy cứ mỗi lần giảm $2.000$ đồng giá vé, khu trò chơi có thể có thêm $100$ khách. Để doanh thu thu được là tối đa, khu trò chơi nên bán vé với giá là bao nhiêu nghìn đồng \textit{(không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng nếu cần)}?
+\shortans{30}
+\loigiai{
+Gọi $x$ là số lần giảm giá ($0\le x\le20$). Giá vé là $40-2x$ (nghìn đồng), số khách là $1000+100x$.\\
+Doanh thu $T(x)=(40-2x)(1000+100x)=100\left(-2x^2+20x+400\right)$ (nghìn đồng).\\
+$T'(x)=100(-4x+20)=0\Leftrightarrow x=5$; $T'>0$ trên $(0;5)$, $T'<0$ trên $(5;20)$ nên $T$ lớn nhất khi $x=5$.\\
+Vậy giá vé là $40-10=30$ nghìn đồng.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $f(x)=ax^4+2(a+4)x^2+1$ với $a$ là tham số thực. Nếu $\max\limits_{[0;2]}f(x)=f(1)$ thì $\min\limits_{[0;2]}f(x)$ bằng bao nhiêu \textit{(không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng nếu cần)}?
+\shortans{-15}
+\loigiai{
+$f'(x)=4ax^3+4(a+4)x$. Vì $x=1\in(0;2)$ là điểm mà $f$ đạt giá trị lớn nhất trên $[0;2]$ nên $f'(1)=0\Leftrightarrow4a+4(a+4)=0\Leftrightarrow a=-2$.\\
+Khi đó $f(x)=-2x^4+4x^2+1$, $f'(x)=-8x^3+8x=-8x\left(x^2-1\right)$; $f'>0$ trên $(0;1)$, $f'<0$ trên $(1;2)$ nên $\max\limits_{[0;2]}f(x)=f(1)=3$ (thỏa mãn).\\
+$f(0)=1$, $f(2)=-15$. Vậy $\min\limits_{[0;2]}f(x)=-15$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=\dfrac{x^2+3x+3}{x+1}$ có đồ thị $(C)$. Gọi $d$ là khoảng cách giữa hai điểm cực trị của $(C)$ và $d_1$ là khoảng cách từ điểm cực đại của $(C)$ đến gốc tọa độ. Giá trị của $2d^2+{d_1}^2$ bằng bao nhiêu \textit{(không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng nếu cần)}?
+\shortans{45}
+\loigiai{
+Tập xác định $D=\mathbb{R}\setminus\{-1\}$. $y'=\dfrac{x^2+2x}{(x+1)^2}=0\Leftrightarrow x=0$ hoặc $x=-2$.\\
+$y'>0$ trên $(-\infty;-2)$ và $(0;+\infty)$, $y'<0$ trên $(-2;-1)$ và $(-1;0)$ nên điểm cực đại là $(-2;-1)$, điểm cực tiểu là $(0;3)$.\\
+$d^2=(0+2)^2+(3+1)^2=20$, ${d_1}^2=(-2)^2+(-1)^2=5$.\\
+Vậy $2d^2+{d_1}^2=40+5=45$.
+}
+\end{ex}

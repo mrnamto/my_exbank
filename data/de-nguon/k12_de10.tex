@@ -1,0 +1,392 @@
+% Nguon: So GD&DT An Giang - Cum so 07 - De so 03 - De on tap cuoi hoc ki 1 khoi 12, mon Toan, nam hoc 2026-2027, thoi gian 90 phut (Ma de 1201)
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Một mẫu số liệu ghép nhóm có phương sai bằng $9$, độ lệch chuẩn của mẫu số liệu ghép nhóm đó bằng
+\choice
+{$81$}
+{$4{,}5$}
+{$18$}
+{\True $3$}
+\loigiai{
+Độ lệch chuẩn $s=\sqrt{s^2}=\sqrt{9}=3$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số bậc ba $y=f(x)=x^3+ax^2+bx+c$ có đồ thị như hình vẽ
+\begin{center}
+\begin{tikzpicture}[scale=0.7,line join=round,font=\footnotesize]
+\useasboundingbox (-2.4,-1.8) rectangle (3.4,3.9);
+\draw[->] (-2.3,0)--(3.2,0) node[below] {$x$};
+\draw[->] (0,-1.7)--(0,3.8) node[right] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[dashed] (-1,0)--(-1,3)--(0,3);
+\draw[dashed] (1,0)--(1,-1)--(0,-1);
+\node[below] at (-1,0) {$-1$};
+\node[above] at (1,0) {$1$};
+\node[right] at (0,3) {$3$};
+\node[right] at (0,1) {$1$};
+\node[left] at (0,-1) {$-1$};
+\draw[thick,smooth,samples=100,domain=-1.95:2.05] plot (\x,{(\x)^3-3*\x+1});
+\fill (-1,3) circle (1.5pt) (1,-1) circle (1.5pt) (0,1) circle (1.5pt) (-1,0) circle (1.5pt) (1,0) circle (1.5pt) (0,3) circle (1.5pt) (0,-1) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+Giá trị cực đại của hàm số $f(x)$ bằng
+\choice
+{$-1$}
+{$1$}
+{\True $3$}
+{$0$}
+\loigiai{
+Từ đồ thị, hàm số đạt cực đại tại $x=-1$ và giá trị cực đại là $f(-1)=3$.
+}
+\end{ex}
+
+\begin{ex}
+Cho tứ diện $ABCD$, vectơ tổng $\overrightarrow{AC}+\overrightarrow{CD}$ bằng vectơ nào sau đây?
+\choice
+{$\overrightarrow{BC}$}
+{$\overrightarrow{DA}$}
+{$\overrightarrow{AB}$}
+{\True $\overrightarrow{AD}$}
+\loigiai{
+Theo quy tắc ba điểm: $\overrightarrow{AC}+\overrightarrow{CD}=\overrightarrow{AD}$.
+}
+\end{ex}
+
+\begin{ex}
+Tiệm cận ngang của đồ thị hàm số $y=\dfrac{2x-1}{x+1}$ là
+\choice
+{$y=-1$}
+{$x=-1$}
+{\True $y=2$}
+{$x=1$}
+\loigiai{
+$\lim\limits_{x\to\pm\infty}\dfrac{2x-1}{x+1}=2$ nên tiệm cận ngang là $y=2$.
+}
+\end{ex}
+
+\begin{ex}
+Hàm số $y=\dfrac{x^2-x+1}{x-1}$ đạt cực tiểu tại điểm
+\choice
+{$x=-1$}
+{\True $x=2$}
+{$x=0$}
+{$x=3$}
+\loigiai{
+Tập xác định $D=\mathbb{R}\setminus\{1\}$. $y'=\dfrac{x^2-2x}{(x-1)^2}$; $y'=0\Leftrightarrow x=0$ hoặc $x=2$.\\
+$y'$ đổi dấu từ dương sang âm tại $x=0$, từ âm sang dương tại $x=2$ nên hàm số đạt cực tiểu tại $x=2$.
+}
+\end{ex}
+
+\begin{ex}
+Hàm số nào dưới đây có đồ thị như đường cong trong hình bên dưới?
+\begin{center}
+\begin{tikzpicture}[scale=0.7,line join=round,font=\footnotesize]
+\useasboundingbox (-2.3,-2.5) rectangle (2.7,2.8);
+\draw[->] (-2.2,0)--(2.6,0) node[below] {$x$};
+\draw[->] (0,-2.4)--(0,2.7) node[right] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[thick,smooth,samples=100,domain=-2.05:2.08] plot (\x,{(\x)^3-3*\x});
+\end{tikzpicture}
+\end{center}
+\choice
+{$y=\dfrac{x}{x+2}$}
+{$y=x^2+2x$}
+{\True $y=x^3-3x$}
+{$y=\dfrac{x^2-2x}{x-1}$}
+\loigiai{
+Đồ thị là đường cong bậc ba có hệ số $a>0$ (nhánh phải đi lên), có hai điểm cực trị và đi qua gốc tọa độ $O$. Chỉ hàm số $y=x^3-3x$ thỏa mãn.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số bậc ba $y=f(x)=ax^3+bx^2+cx+d\ (a\neq0)$ có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.5,espcl=2.5]
+{$x$/0.8, $f'(x)$/0.8, $f(x)$/2}
+{$-\infty$, $0$, $3$, $+\infty$}
+\tkzTabLine{,+,z,-,z,+,}
+\tkzTabVar{-/$-\infty$, +/$2$, -/$-4$, +/$+\infty$}
+\end{tikzpicture}
+\end{center}
+Hàm số đã cho đồng biến trên khoảng
+\choice
+{\True $(-\infty;0)$}
+{$(0;3)$}
+{$(-4;+\infty)$}
+{$(-\infty;2)$}
+\loigiai{
+Từ bảng biến thiên, $f'(x)>0$ trên $(-\infty;0)$ và $(3;+\infty)$ nên hàm số đồng biến trên $(-\infty;0)$.
+}
+\end{ex}
+
+\begin{ex}
+Giá trị lớn nhất của hàm số $f(x)=\dfrac{5x-1}{x+1}$ trên đoạn $[0;1]$ bằng
+\choice
+{$3$}
+{$1$}
+{\True $2$}
+{$-1$}
+\loigiai{
+$f'(x)=\dfrac{6}{(x+1)^2}>0$ nên hàm số đồng biến trên $[0;1]$.\\
+$\max\limits_{[0;1]}f(x)=f(1)=\dfrac{4}{2}=2$.
+}
+\end{ex}
+
+\begin{ex}
+Cho mẫu số liệu ghép nhóm về chiều cao ($cm$) của các học sinh lớp 9A:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+Chiều cao & $[150;155)$ & $[155;160)$ & $[160;165)$ & $[165;170)$ \\\hline
+Số học sinh & $4$ & $10$ & $12$ & $15$ \\\hline
+\end{tabular}
+\end{center}
+Khoảng biến thiên (đơn vị: $cm$) của mẫu số liệu ghép nhóm trên bằng
+\choice
+{$320$}
+{\True $20$}
+{$15$}
+{$11$}
+\loigiai{
+Khoảng biến thiên $R=170-150=20$ ($cm$).
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ tọa độ $Oxyz$, cho hai điểm $A(1;-1;2)$, $B(-3;1;0)$. Toạ độ trung điểm của đoạn thẳng $AB$ là
+\choice
+{$(-4;2;-2)$}
+{\True $(-1;0;1)$}
+{$(-2;0;2)$}
+{$(-2;1;-1)$}
+\loigiai{
+Trung điểm $I$ của $AB$: $I\left(\dfrac{1-3}{2};\dfrac{-1+1}{2};\dfrac{2+0}{2}\right)=(-1;0;1)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ liên tục và có đồ thị trên đoạn $[-1;3]$ như hình bên dưới
+\begin{center}
+\begin{tikzpicture}[scale=0.6,line join=round,font=\footnotesize]
+\useasboundingbox (-1.8,-2.8) rectangle (4.2,4);
+\draw[->] (-1.6,0)--(4,0) node[above] {$x$};
+\draw[->] (0,-2.7)--(0,3.9) node[left] {$y$};
+\node[below right] at (0,0) {$O$};
+\draw[dashed] (-1,0)--(-1,1)--(0,1);
+\draw[dashed] (0,3)--(3,3)--(3,0);
+\draw[dashed] (2,0)--(2,-2)--(0,-2);
+\node[below] at (-1,0) {$-1$};
+\node[above] at (2,0) {$2$};
+\node[below] at (3,0) {$3$};
+\node[above right] at (0,1) {$1$};
+\node[above right] at (0,2) {$2$};
+\node[left] at (0,3) {$3$};
+\node[left] at (0,-2) {$-2$};
+\draw[thick,smooth,samples=60,domain=-1:2] plot (\x,{2-(\x)^2});
+\draw[thick] (2,-2)--(3,3);
+\fill (-1,1) circle (1.5pt) (0,2) circle (1.5pt) (2,-2) circle (1.5pt) (3,3) circle (1.5pt) (0,0) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+Giá trị nhỏ nhất của hàm số $f(x)$ trên đoạn $[-1;3]$ bằng
+\choice
+{\True $-2$}
+{$2$}
+{$3$}
+{$-1$}
+\loigiai{
+Trên đoạn $[-1;3]$, điểm thấp nhất của đồ thị là $(2;-2)$ nên $\min\limits_{[-1;3]}f(x)=f(2)=-2$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ tọa độ $Oxyz$, cho vectơ $\vec{a}=2\vec{i}-3\vec{j}+\vec{k}$. Tọa độ của vectơ $\vec{a}$ là
+\choice
+{$(-3;2;1)$}
+{$(2;-3;0)$}
+{\True $(2;-3;1)$}
+{$(1;-3;2)$}
+\loigiai{
+$\vec{a}=2\vec{i}-3\vec{j}+1\cdot\vec{k}\Rightarrow\vec{a}=(2;-3;1)$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Một hãng chế tác đồng hồ có quy trình sản xuất tuân theo công thức $Q=\sqrt{KL}$ (gọi là công thức \textbf{Cobb-Douglas}), trong đó $Q$ là số chiếc đồng hồ chế tác ra được, $K$ là số đơn vị vốn (máy móc, thiết bị), $L$ là số đơn vị lao động (thợ chế tác) mà hãng đó thuê được. Khi đó biểu thức $F=16K+9L+40$ mô tả tổng chi phí mà hãng đó phải bỏ ra (đơn vị: nghìn USD). Năm 2025, để kỷ niệm 140 năm thành lập, hãng quyết định chế tác 140 chiếc đồng hồ phiên bản giới hạn toàn cầu.
+\choiceTF
+{$L=\dfrac{140}{K}$}
+{\True $F=16K+\dfrac{176400}{K}+40$ (nghìn USD)}
+{\True Để chế tác 140 chiếc đồng hồ với tổng chi phí thấp nhất thì cần 105 số đơn vị vốn}
+{Tổng chi phí tối thiểu để chế tác 140 chiếc đồng hồ là 3360 (nghìn USD)}
+\loigiai{
+a) Sai. $\sqrt{KL}=140\Rightarrow KL=19600\Rightarrow L=\dfrac{19600}{K}$.\\
+b) Đúng. $F=16K+9\cdot\dfrac{19600}{K}+40=16K+\dfrac{176400}{K}+40$.\\
+c) Đúng. $F'(K)=16-\dfrac{176400}{K^2}=0\Leftrightarrow K^2=11025\Leftrightarrow K=105$ ($K>0$); $F'$ đổi dấu từ âm sang dương tại $K=105$ nên $F$ nhỏ nhất khi $K=105$.\\
+d) Sai. $F_{\min}=F(105)=1680+1680+40=3400$ (nghìn USD).
+}
+\end{ex}
+
+\begin{ex}
+Cô $X$ thống kê số giờ chơi thể thao trong một tuần của học sinh lớp 12A ở bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Số giờ & $[0;2)$ & $[2;4)$ & $[4;6)$ & $[6;8)$ & $[8;10)$ \\\hline
+Số học sinh & $4$ & $8$ & $13$ & $10$ & $5$ \\\hline
+\end{tabular}
+\end{center}
+\choiceTF
+{Cỡ mẫu của mẫu số liệu ghép nhóm trên là $n=50$}
+{Tứ phân vị thứ ba $Q_3$ của mẫu số liệu ghép nhóm trên thuộc nhóm $[4;6)$}
+{\True Tứ phân vị thứ ba $Q_3$ của mẫu số liệu ghép nhóm trên bằng $7$}
+{\True Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng $3{,}5$}
+\loigiai{
+a) Sai. $n=4+8+13+10+5=40$.\\
+b) Sai. $\dfrac{3n}{4}=30$; tần số tích lũy: $4;\,12;\,25;\,35;\,40$ nên $Q_3$ thuộc nhóm $[6;8)$.\\
+c) Đúng. $Q_3=6+\dfrac{30-25}{10}\cdot2=7$.\\
+d) Đúng. $\dfrac{n}{4}=10$ nên $Q_1$ thuộc nhóm $[2;4)$: $Q_1=2+\dfrac{10-4}{8}\cdot2=3{,}5$.\\
+$\Delta_Q=Q_3-Q_1=7-3{,}5=3{,}5$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=-x^3-3x^2+4$.
+\choiceTF
+{\True Đạo hàm của hàm số đã cho là $y'=-3x^2-6x$}
+{Hàm số đã cho nghịch biến trên khoảng $(-2;0)$}
+{Hàm số đã cho đạt cực tiểu tại điểm $x=0$}
+{\True Giá trị cực đại của hàm số đã cho bằng $4$}
+\loigiai{
+a) Đúng. $y'=-3x^2-6x$.\\
+b) Sai. $y'=-3x(x+2)>0\Leftrightarrow -2<x<0$ nên hàm số đồng biến trên $(-2;0)$.\\
+c) Sai. $y'$ đổi dấu từ dương sang âm tại $x=0$ nên hàm số đạt cực đại tại $x=0$ (cực tiểu tại $x=-2$).\\
+d) Đúng. $y_{CĐ}=y(0)=4$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ tọa độ $Oxyz$, cho hai vectơ $\vec{u}=(1;-2;1)$ và $\vec{v}=(-2;1;1)$.
+\choiceTF
+{\True Công thức tính côsin của góc giữa hai vectơ $\vec{u}$ và $\vec{v}$ là $\cos(\vec{u},\vec{v})=\dfrac{\vec{u}.\vec{v}}{|\vec{u}|.|\vec{v}|}$}
+{Tích vô hướng của hai vectơ $\vec{u}$ và $\vec{v}$ là $\vec{u}.\vec{v}=-5$}
+{\True Độ dài của vectơ $\vec{u}$ là $|\vec{u}|=\sqrt{6}$}
+{\True Số đo (tính bằng độ) của góc giữa hai vectơ $\vec{u}$ và $\vec{v}$ là $(\vec{u},\vec{v})=120^\circ$}
+\loigiai{
+a) Đúng. Theo định nghĩa tích vô hướng.\\
+b) Sai. $\vec{u}.\vec{v}=1\cdot(-2)+(-2)\cdot1+1\cdot1=-3$.\\
+c) Đúng. $|\vec{u}|=\sqrt{1+4+1}=\sqrt{6}$.\\
+d) Đúng. $|\vec{v}|=\sqrt{6}$; $\cos(\vec{u},\vec{v})=\dfrac{-3}{6}=-\dfrac{1}{2}\Rightarrow(\vec{u},\vec{v})=120^\circ$.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Số lượng khách hàng đặt bàn qua hình thức trực tuyến mỗi ngày trong quý $III$ năm 2022 của một nhà hàng được cho bởi bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Số lượt đặt bàn & $[1;6)$ & $[6;11)$ & $[11;16)$ & $[16;21)$ & $[21;26)$ \\\hline
+Số ngày & $14$ & $28$ & $25$ & $18$ & $7$ \\\hline
+\end{tabular}
+\end{center}
+Hãy tính phương sai của mẫu số liệu ghép nhóm trên (\textit{kết quả được làm tròn đến hàng phần chục})?
+\shortans{33,6}
+\loigiai{
+Giá trị đại diện: $3{,}5;\ 8{,}5;\ 13{,}5;\ 18{,}5;\ 23{,}5$; cỡ mẫu $n=92$.\\
+$\overline{x}=\dfrac{14\cdot3{,}5+28\cdot8{,}5+25\cdot13{,}5+18\cdot18{,}5+7\cdot23{,}5}{92}=\dfrac{1122}{92}\approx12{,}196$.\\
+$s^2=\dfrac{14\cdot3{,}5^2+28\cdot8{,}5^2+25\cdot13{,}5^2+18\cdot18{,}5^2+7\cdot23{,}5^2}{92}-\overline{x}^2\approx33{,}6$.
+}
+\end{ex}
+
+\begin{ex}
+Nhà máy $A$ chuyên sản xuất một loại sản phẩm cung cấp cho nhà máy $B$. Hai nhà máy thỏa thuận rằng, hàng tháng nhà máy $A$ cung cấp cho nhà máy $B$ số lượng sản phẩm theo đơn đặt hàng của $B$ (tối đa $100$ tấn sản phẩm). Nếu số lượng đặt hàng là $x$ tấn sản phẩm thì giá bán cho mỗi tấn sản phẩm là $P(x)=45-0{,}001x^2$ (triệu đồng). Chi phí để $A$ sản xuất $x$ tấn sản phẩm trong một tháng là $C(x)=100+30x$ (triệu đồng) (gồm $100$ triệu đồng chi phí cố định và $30$ triệu đồng cho mỗi tấn sản phẩm). Để mỗi tháng thu được lợi nhuận lớn nhất thì $A$ cần bán cho $B$ bao nhiêu tấn sản phẩm mỗi tháng để lợi nhuận thu được là lớn nhất? (\textit{kết quả làm tròn đến hàng đơn vị})
+\shortans{71}
+\loigiai{
+Lợi nhuận: $L(x)=x\,P(x)-C(x)=-0{,}001x^3+15x-100$, $0\leq x\leq100$.\\
+$L'(x)=-0{,}003x^2+15=0\Leftrightarrow x=\sqrt{5000}=50\sqrt{2}\approx70{,}71$.\\
+$L'$ đổi dấu từ dương sang âm tại $x=50\sqrt{2}$ nên $L$ lớn nhất khi $x=50\sqrt{2}\approx71$ (tấn).
+}
+\end{ex}
+
+\begin{ex}
+Từ năm 2004 đến năm 2019 doanh thu $R(t)$ (tính bằng triệu USD) của McDonald's có thể được mô hình hóa bởi hàm số $R(t)=-130{,}769t^3+2296{,}47t^2-11493{,}5t+35493\ (4\leq t\leq19)$, trong đó $t$ là đại diện cho năm, với $t=4$ tương ứng với năm 2004. Biết rằng $R'(t)$ là hàm tốc độ doanh thu theo thời gian. Tính tốc độ thay đổi doanh thu của McDonald's vào năm 2006? (\textit{Kết quả làm tròn đến hàng đơn vị}, tính theo triệu USD mỗi năm).
+\shortans{1941}
+\loigiai{
+$R'(t)=-392{,}307t^2+4592{,}94t-11493{,}5$.\\
+Năm 2006 ứng với $t=6$: $R'(6)=-392{,}307\cdot36+4592{,}94\cdot6-11493{,}5\approx1941$ (triệu USD mỗi năm).
+}
+\end{ex}
+
+\begin{ex}
+Đồ thị hàm số $y=\dfrac{2x-3}{x+4}$ có tâm đối xứng là điểm $I(a;b)$. Tính giá trị của biểu thức $K=a+b$.
+\shortans{-2}
+\loigiai{
+Tiệm cận đứng $x=-4$, tiệm cận ngang $y=2$ nên tâm đối xứng $I(-4;2)$.\\
+$K=a+b=-4+2=-2$.
+}
+\end{ex}
+
+\begin{ex}
+Trong một nhiệm vụ quan sát sao Hỏa, người ta dùng hệ trục tọa độ $Oxyz$ với đơn vị trên mỗi trục là một nghìn kilômét. Tại thời điểm $t=0$ (tính theo giờ), một tiểu hành tinh ở vị trí $A(15;-5;2)$ và chuyển động thẳng về phía điểm $B(9;7;14)$ với tốc độ $18000\,km/h$. Cùng lúc đó, một tàu vũ trụ ở vị trí $C(-6;12;2)$ bay thẳng về phía điểm $D(2;8;10)$ với tốc độ $24000\,km/h$. Giả sử trong suốt quá trình bay, cả tiểu hành tinh và tàu vũ trụ đều không thay đổi hướng bay và tốc độ. Hỏi sau 2 giờ, khoảng cách giữa tàu vũ trụ và tiểu hành tinh bằng bao nhiêu nghìn km (làm tròn đến hàng phần chục)?
+\shortans{33,5}
+\loigiai{
+$\overrightarrow{AB}=(-6;12;12)$, $AB=18$; $\overrightarrow{CD}=(8;-4;8)$, $CD=12$.\\
+Sau 2 giờ, tiểu hành tinh đi được $36$ nghìn km, tàu đi được $48$ nghìn km.\\
+Vị trí tiểu hành tinh: $A+\dfrac{36}{18}\overrightarrow{AB}=(15;-5;2)+2(-6;12;12)=(3;19;26)$.\\
+Vị trí tàu: $C+\dfrac{48}{12}\overrightarrow{CD}=(-6;12;2)+4(8;-4;8)=(26;-4;34)$.\\
+Khoảng cách: $\sqrt{23^2+23^2+8^2}=\sqrt{1122}\approx33{,}5$ (nghìn km).
+}
+\end{ex}
+
+\begin{ex}
+Một ngôi nhà gồm hai phần. Phần thân nhà dạng hình hộp chữ nhật $ABCD.OMNK$ có chiều dài $MN=1200cm$, chiều rộng $NK=900cm$, chiều cao $KD=450cm$. Phần mái nhà dạng hình chóp $S.ABCD$ có các cạnh bên bằng nhau và tạo với mặt đáy góc $\alpha$ với $\tan\alpha=\dfrac{1}{5}$. Chọn hệ trục toạ độ $Oxyz$ sao cho $M$ thuộc tia $Ox$, $K$ thuộc tia $Oy$, $A$ thuộc tia $Oz$ (như hình vẽ).
+\begin{center}
+\begin{tikzpicture}[scale=0.9,line join=round,font=\footnotesize,
+ x={(-0.55cm,-0.45cm)},y={(1cm,0cm)},z={(0cm,1cm)}]
+\useasboundingbox (-2.6cm,-2cm) rectangle (5.8cm,3.9cm);
+\coordinate (O) at (0,0,0);
+\coordinate (M) at (3,0,0);
+\coordinate (N) at (3,4,0);
+\coordinate (K) at (0,4,0);
+\coordinate (A) at (0,0,1.5);
+\coordinate (B) at (3,0,1.5);
+\coordinate (C) at (3,4,1.5);
+\coordinate (D) at (0,4,1.5);
+\coordinate (S) at (1.5,2,2.8);
+\fill[gray!25] (O)--(M)--(N)--(K)--cycle;
+\draw[dashed] (O)--(M) (O)--(K) (O)--(A) (A)--(B) (A)--(D) (S)--(A);
+\draw (M)--(N)--(K)--(D)--(C)--(N) (M)--(B)--(C) (S)--(B) (S)--(C) (S)--(D);
+\draw[->] (M)--(4,0,0) node[left] {$x$};
+\draw[->] (K)--(0,5,0) node[below right] {$y$};
+\draw[->] (A)--(0,0,3.6) node[left] {$z$};
+\node[above left] at (O) {$O$};
+\node[left] at (M) {$M$};
+\node[below right] at (N) {$N$};
+\node[below] at (K) {$K$};
+\node[below left] at (A) {$A$};
+\node[above left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[right] at (D) {$D$};
+\node[above] at (S) {$S$};
+\node[right] at (0,4,0.75) {$450$ cm};
+\node[below] at (3,2,0) {$1200$ cm};
+\node[below right] at (1.5,4,0) {$900$ cm};
+\end{tikzpicture}
+\end{center}
+Biết $S(a;b;c)$ (đơn vị của $a,b,c$ là centimet). Tính giá trị của biểu thức $P=2a+b+c$.
+\shortans{2100}
+\loigiai{
+Ta có $M(900;0;0)$, $K(0;1200;0)$, $A(0;0;450)$, $C(900;1200;450)$.\\
+Vì các cạnh bên bằng nhau nên hình chiếu của $S$ lên mặt phẳng $(ABCD)$ là tâm $I$ của hình chữ nhật $ABCD$: $I(450;600;450)$.\\
+$IA=\dfrac{1}{2}AC=\dfrac{1}{2}\sqrt{900^2+1200^2}=750$; góc giữa cạnh bên và đáy là $\widehat{SAI}=\alpha$ nên $SI=IA\tan\alpha=150$.\\
+Suy ra $S(450;600;600)$, $P=2\cdot450+600+600=2100$.
+}
+\end{ex}

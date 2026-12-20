@@ -1,0 +1,520 @@
+% Nguon: So GD&DT An Giang - Cum so 04 - De so 02 (Ma de 121) - De on tap cuoi hoc ki 1 khoi 12, mon Toan, nam hoc 2026-2027, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+\immini[0.6]{
+Cho hàm số $y=f(x)$ có đồ thị như hình vẽ bên.\\
+Hàm số đã cho đồng biến trên khoảng nào dưới đây?
+\choice
+{$(-4;0)$}
+{\True $(2;3)$}
+{$(-1;1)$}
+{$(0;3)$}
+}{
+\begin{tikzpicture}[xscale=0.55,yscale=0.38,line join=round,font=\footnotesize]
+\useasboundingbox (-3,-4.8) rectangle (4.2,5);
+\draw[->] (-2.9,0)--(4,0) node[below] {$x$};
+\draw[->] (0,-4.6)--(0,4.9) node[left] {$y$};
+\node[above left] at (0,0) {$O$};
+\draw[dashed] (-2,0)--(-2,-4)--(0,-4);
+\draw[dashed] (0,-1)--(1,-1)--(1,0);
+\draw[dashed] (0,4)--(3,4)--(3,0);
+\node[above] at (-2,0) {$-2$};
+\node[above] at (1,0) {$1$};
+\node[below] at (2.1,0) {$2$};
+\node[below right] at (3,0) {$3$};
+\node[left] at (0,4) {$4$};
+\node[below right] at (0,-1) {$-1$};
+\node[right] at (0,-4.2) {$-4$};
+\draw[thick,smooth,samples=40,domain=-2.6:-2] plot (\x,{-4+20*(\x+2)^2});
+\draw[thick,smooth,samples=60,domain=-2:0] plot (\x,{-4+4*(3*((\x+2)/2)^2-2*((\x+2)/2)^3)});
+\draw[thick,smooth,samples=40,domain=0:1] plot (\x,{-(3*\x^2-2*\x^3)});
+\draw[thick,smooth,samples=40,domain=1:3.05] plot (\x,{-1+1.25*(\x-1)^2});
+\end{tikzpicture}
+}
+\loigiai{
+Từ đồ thị, hàm số đồng biến trên các khoảng $(-2;0)$ và $(1;+\infty)$.\\
+Vì $(2;3)\subset(1;+\infty)$ nên hàm số đồng biến trên khoảng $(2;3)$.
+}
+\end{ex}
+
+\begin{ex}
+Tìm điểm cực tiểu của đồ thị hàm số $y=\dfrac{1}{3}x^3-2x^2+3x+1$.
+\choice
+{$x=1$}
+{\True $(3;1)$}
+{$x=3$}
+{$\left(1;\dfrac{7}{3}\right)$}
+\loigiai{
+$y'=x^2-4x+3$; $y'=0\Leftrightarrow x=1$ hoặc $x=3$.\\
+$y'$ đổi dấu từ âm sang dương tại $x=3$ nên hàm số đạt cực tiểu tại $x=3$, $y(3)=9-18+9+1=1$.\\
+Điểm cực tiểu của đồ thị hàm số là $(3;1)$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Cho hàm số $y=f(x)$ liên tục trên $\mathbb{R}$ và có bảng biến thiên như hình vẽ bên.\\
+Giá trị lớn nhất của hàm số đã cho trên $\mathbb{R}$ là bao nhiêu?
+\choice
+{$\max\limits_{\mathbb{R}}y=-\dfrac{1}{2}$}
+{$\max\limits_{\mathbb{R}}y=-1$}
+{$\max\limits_{\mathbb{R}}y=1$}
+{\True $\max\limits_{\mathbb{R}}y=3$}
+}{
+\begin{tikzpicture}[scale=0.8,font=\footnotesize]
+\tkzTabInit[lgt=1,espcl=1.6]
+{$x$/0.7, $y'$/0.7, $y$/1.8}
+{$-\infty$, $-\frac{1}{2}$, $2$, $+\infty$}
+\tkzTabLine{,+,z,-,z,+,}
+\tkzTabVar{-/$1$, +/$3$, -/$-1$, +/$1$}
+\end{tikzpicture}
+}
+\loigiai{
+Từ bảng biến thiên, $f(x)\le 3$ với mọi $x\in\mathbb{R}$ và $f\left(-\dfrac{1}{2}\right)=3$.\\
+Vậy $\max\limits_{\mathbb{R}}y=3$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Hình vẽ bên là đồ thị của hàm số $y=\dfrac{ax+b}{cx+d}$ $(c\ne0,\ ad-bc\ne0)$.\\
+Đường tiệm cận đứng của đồ thị hàm số có phương trình là:
+\choice
+{\True $x=1$}
+{$x=2$}
+{$y=1$}
+{$y=2$}
+}{
+\begin{tikzpicture}[scale=0.42,line join=round,font=\footnotesize]
+\useasboundingbox (-3.6,-3.9) rectangle (4.8,4.4);
+\draw[->] (-3.5,0)--(4.5,0) node[below] {$x$};
+\draw[->] (0,-3.8)--(0,4.2) node[left] {$y$};
+\node[above left] at (0,0) {$O$};
+\draw (-3.5,1)--(4.5,1);
+\draw (1,-3.8)--(1,4.2);
+\node[above left] at (0,1) {$1$};
+\node[above right] at (1,0) {$1$};
+\node[right,font=\scriptsize] at (0,-0.6) {$-\frac{1}{2}$};
+\draw[thick,smooth,samples=100,domain=-3.5:0.6] plot (\x,{1+1.5/(\x-1)});
+\draw[thick,smooth,samples=100,domain=1.46:4.5] plot (\x,{1+1.5/(\x-1)});
+\end{tikzpicture}
+}
+\loigiai{
+Từ đồ thị, khi $x\to1^+$ thì $y\to+\infty$ và khi $x\to1^-$ thì $y\to-\infty$.\\
+Vậy đường tiệm cận đứng của đồ thị hàm số là $x=1$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Đồ thị của hàm số nào dưới đây có dạng như đường cong trong hình bên?
+\choice
+{\True $y=x^3-3x$}
+{$y=-x^3+3x$}
+{$y=x^3-3x^2+1$}
+{$y=-x^3+3x^2$}
+}{
+\begin{tikzpicture}[scale=0.55,line join=round,font=\footnotesize]
+\useasboundingbox (-2.6,-2.6) rectangle (3,3);
+\draw[->] (-2.5,0)--(2.9,0) node[below] {$x$};
+\draw[->] (0,-2.5)--(0,2.9) node[right] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[thick,smooth,samples=100,domain=-2.1:2.1] plot (\x,{(\x^3-3*\x)/1.1});
+\end{tikzpicture}
+}
+\loigiai{
+Đồ thị đi qua gốc tọa độ $O$, có hai điểm cực trị đối xứng qua $O$ và nhánh bên phải đi lên ($a>0$).\\
+Hàm số $y=x^3-3x$ có $a=1>0$, $y(0)=0$, $y'=3x^2-3=0\Leftrightarrow x=\pm1$, phù hợp với đồ thị.\\
+Loại $y=-x^3+3x$ và $y=-x^3+3x^2$ vì $a<0$; loại $y=x^3-3x^2+1$ vì không đi qua $O$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Cho hình hộp $ABCD.A'B'C'D'$. Mệnh đề nào sau đây đúng?
+\choice
+{\True $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}$}
+{$\overrightarrow{AB}+\overrightarrow{AC}+\overrightarrow{AA'}=\overrightarrow{AD'}$}
+{$\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AC'}=\overrightarrow{AC}$}
+{$\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC}$}
+}{
+\begin{tikzpicture}[scale=0.6,line join=round,font=\footnotesize]
+\useasboundingbox (-0.6,-0.6) rectangle (5.4,4.4);
+\coordinate (B') at (0,0);
+\coordinate (C') at (3.4,0);
+\coordinate (A') at (1.1,0.7);
+\coordinate (D') at (4.5,0.7);
+\coordinate (B) at (0.9,3.1);
+\coordinate (C) at (4.3,3.1);
+\coordinate (A) at (2,3.8);
+\coordinate (D) at (5.2,3.8);
+\draw[thick] (B)--(C)--(D)--(A)--cycle;
+\draw[thick] (B)--(B')--(C')--(C) (C')--(D')--(D);
+\draw[dashed] (A)--(A') (A')--(B') (A')--(D');
+\node[above] at (A) {$A$};
+\node[left] at (B) {$B$};
+\node[above] at (C) {$C$};
+\node[above right] at (D) {$D$};
+\node[above right] at (A') {$A'$};
+\node[below left] at (B') {$B'$};
+\node[below] at (C') {$C'$};
+\node[right] at (D') {$D'$};
+\end{tikzpicture}
+}
+\loigiai{
+Theo quy tắc hình hộp: $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, giả sử $\overrightarrow{OM}=2\vec{i}+3\vec{j}-\vec{k}$, khi đó tọa độ điểm $M$ là:
+\choice
+{$(-2;3;1)$}
+{$(2;-3;-1)$}
+{\True $(2;3;-1)$}
+{$(2;3;1)$}
+\loigiai{
+$\overrightarrow{OM}=2\vec{i}+3\vec{j}-\vec{k}\Leftrightarrow M(2;3;-1)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho vectơ $\vec{a}=(-2;6;2)$. Vectơ $\dfrac{3}{2}\vec{a}$ có tọa độ là:
+\choice
+{$(-6;9;6)$}
+{\True $(-3;9;3)$}
+{$(6;9;6)$}
+{$(-3;6;3)$}
+\loigiai{
+$\dfrac{3}{2}\vec{a}=\left(\dfrac{3}{2}\cdot(-2);\dfrac{3}{2}\cdot6;\dfrac{3}{2}\cdot2\right)=(-3;9;3)$.
+}
+\end{ex}
+
+\begin{ex}
+Bảng sau thống kê khối lượng một số quả măng cụt được lựa chọn ngẫu nhiên trong một thùng hàng:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}\hline
+\textbf{Khối lượng (gam)} & $[80;82)$ & $[82;84)$ & $[84;86)$ & $[86;88)$ & $[88;90)$ \\\hline
+\textbf{Số quả} & $17$ & $20$ & $25$ & $16$ & $12$ \\\hline
+\end{tabular}
+\end{center}
+Khoảng biến thiên của mẫu số liệu ghép nhóm trên là:
+\choice
+{\True $10$ gam}
+{$12$ gam}
+{$2$ gam}
+{$20$ gam}
+\loigiai{
+Khoảng biến thiên: $R=90-80=10$ (gam).
+}
+\end{ex}
+
+\begin{ex}
+Khi đánh giá mức độ phân tán của hai mẫu số liệu ghép nhóm có cùng đơn vị đo và số trung bình bằng nhau, khẳng định nào sau đây đúng?
+\choice
+{Mẫu số liệu có độ lệch chuẩn càng nhỏ thì số liệu càng phân tán}
+{Phương sai luôn bằng căn bậc hai số học của độ lệch chuẩn}
+{\True Mẫu số liệu có phương sai càng lớn thì mức độ phân tán càng lớn}
+{Độ lệch chuẩn có thể nhận giá trị âm nếu các số liệu trong mẫu đều âm}
+\loigiai{
+Phương sai (độ lệch chuẩn) càng lớn thì số liệu càng phân tán.\\
+Độ lệch chuẩn là căn bậc hai số học của phương sai nên luôn không âm. Vậy chọn khẳng định thứ ba.
+}
+\end{ex}
+
+\begin{ex}
+Một mẫu số liệu ghép nhóm có phương sai bằng $16$. Độ lệch chuẩn của mẫu số liệu đó bằng:
+\choice
+{$256$}
+{$8$}
+{\True $4$}
+{$5$}
+\loigiai{
+Độ lệch chuẩn $s=\sqrt{16}=4$.
+}
+\end{ex}
+
+\begin{ex}
+Bảng dưới đây biểu diễn mẫu số liệu ghép nhóm về số tiền (đơn vị: nghìn đồng) mà $12$ khách hàng mua sách ở một cửa hàng trong một ngày:
+\begin{center}
+\begin{tabular}{|l|c|c|c|}\hline
+\textbf{Giá tiền (nghìn đồng)} & $[40;50)$ & $[50;60)$ & $[60;70)$ \\\hline
+\textbf{Số lượng khách mua} & $2$ & $6$ & $4$ \\\hline
+\end{tabular}
+\end{center}
+Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng:
+\choice
+{\True $\dfrac{65}{6}$}
+{$\dfrac{55}{3}$}
+{$\dfrac{12}{5}$}
+{$\dfrac{312}{5}$}
+\loigiai{
+$n=12$. Tần số tích lũy: $2;\ 8;\ 12$.\\
+$\dfrac{n}{4}=3$ nên $Q_1$ thuộc nhóm $[50;60)$: $Q_1=50+\dfrac{3-2}{6}\cdot10=\dfrac{155}{3}$.\\
+$\dfrac{3n}{4}=9$ nên $Q_3$ thuộc nhóm $[60;70)$: $Q_3=60+\dfrac{9-8}{4}\cdot10=\dfrac{125}{2}$.\\
+$\Delta_Q=Q_3-Q_1=\dfrac{125}{2}-\dfrac{155}{3}=\dfrac{65}{6}$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Cho hàm số $f(x)=x^3-3x^2-9x+5$. Xét tính đúng, sai của các khẳng định sau:
+\choiceTF
+{Hàm số đã cho đồng biến trên khoảng $(-1;3)$}
+{\True Giá trị cực đại của hàm số $f(x)$ bằng $10$}
+{\True Trên đoạn $[0;4]$, hàm số $f(x)$ đạt giá trị nhỏ nhất tại $x=3$}
+{\True Tổng giá trị lớn nhất và giá trị nhỏ nhất của hàm số $f(x)$ trên đoạn $[-2;4]$ bằng $-12$}
+\loigiai{
+$f'(x)=3x^2-6x-9=3(x+1)(x-3)$; $f'(x)=0\Leftrightarrow x=-1$ hoặc $x=3$.\\
+$f'(x)<0$ trên $(-1;3)$; $f'(x)>0$ trên $(-\infty;-1)$ và $(3;+\infty)$.\\
+a) Sai. Hàm số nghịch biến trên $(-1;3)$.\\
+b) Đúng. Hàm số đạt cực đại tại $x=-1$, $f_{\text{CĐ}}=f(-1)=-1-3+9+5=10$.\\
+c) Đúng. $f(0)=5$, $f(3)=-22$, $f(4)=-15$ nên $\min\limits_{[0;4]}f(x)=f(3)=-22$.\\
+d) Đúng. $f(-2)=3$, $f(-1)=10$, $f(3)=-22$, $f(4)=-15$ nên $\max\limits_{[-2;4]}f(x)=10$, $\min\limits_{[-2;4]}f(x)=-22$; tổng bằng $-12$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Cho hàm số $y=f(x)=\dfrac{x^2+2x+2}{x+1}$ có đồ thị $(C)$ như hình vẽ bên. Xét tính đúng, sai của các mệnh đề sau:
+}{
+\begin{tikzpicture}[scale=0.5,line join=round,font=\scriptsize]
+\useasboundingbox (-4.3,-3.6) rectangle (2.6,3.6);
+\draw[->] (-4.2,0)--(2.5,0) node[below] {$x$};
+\draw[->] (0,-3.5)--(0,3.5) node[left] {$y$};
+\node[below right] at (0,0) {$O$};
+\draw[dashed] (-1,-3.5)--(-1,3.5);
+\draw[dashed] (-4.2,-3.2)--(2.4,3.4);
+\draw[dotted] (-2,0)--(-2,-2)--(0,-2);
+\node[above] at (-2,0) {$-2$};
+\node[below right] at (-1,0) {$-1$};
+\node[right] at (0,-2) {$-2$};
+\node[below right,inner sep=1pt] at (0,2) {$2$};
+\node[right] at (0,1) {$1$};
+\fill (0,2) circle (1.5pt) (-2,-2) circle (1.5pt);
+\draw[thick,smooth,samples=100,domain=-4.2:-1.3] plot (\x,{\x+1+1/(\x+1)});
+\draw[thick,smooth,samples=100,domain=-0.72:2.4] plot (\x,{\x+1+1/(\x+1)});
+\end{tikzpicture}
+}
+\choiceTF
+{\True Đồ thị $(C)$ có đường tiệm cận đứng là $x=-1$ và đường tiệm cận xiên là $y=x+1$}
+{\True Tâm đối xứng của đồ thị $(C)$ là điểm $I(-1;0)$}
+{\True Một chất điểm chuyển động trên một trục tọa độ có vị trí (tọa độ) phụ thuộc thời gian $t$ (giây) theo hàm $s(t)=f(t)$ (mét) với $t\ge0$. Tại thời điểm $t=1$ giây, vận tốc tức thời của chất điểm bằng $0{,}75$ m/s}
+{Gọi $M(a;b)$ với $a>-1$ là điểm thuộc $(C)$ sao cho tổng khoảng cách từ $M$ đến hai đường tiệm cận của $(C)$ đạt giá trị nhỏ nhất. Khi đó $a+b=2$}
+\loigiai{
+$f(x)=x+1+\dfrac{1}{x+1}$, $f'(x)=1-\dfrac{1}{(x+1)^2}$.\\
+a) Đúng. $\lim\limits_{x\to-1^{\pm}}f(x)=\pm\infty$ nên tiệm cận đứng $x=-1$; $\lim\limits_{x\to\pm\infty}\left[f(x)-(x+1)\right]=\lim\limits_{x\to\pm\infty}\dfrac{1}{x+1}=0$ nên tiệm cận xiên $y=x+1$.\\
+b) Đúng. Tâm đối xứng là giao điểm hai tiệm cận: $x=-1$, $y=-1+1=0$, tức $I(-1;0)$.\\
+c) Đúng. $v(t)=s'(t)=1-\dfrac{1}{(t+1)^2}$, $v(1)=1-\dfrac{1}{4}=0{,}75$ (m/s).\\
+d) Sai. Đặt $u=a+1>0$, $b=u+\dfrac{1}{u}$. Khoảng cách từ $M$ đến $x=-1$ là $u$; đến $x-y+1=0$ là $\dfrac{|a-b+1|}{\sqrt2}=\dfrac{1}{u\sqrt2}$.\\
+$u+\dfrac{1}{u\sqrt2}\ge2\sqrt{\dfrac{1}{\sqrt2}}$, dấu bằng khi $u^2=\dfrac{1}{\sqrt2}$, tức $u=\dfrac{1}{\sqrt[4]{2}}$.\\
+Khi đó $a+b=2u-1+\dfrac{1}{u}=\dfrac{2}{\sqrt[4]{2}}+\sqrt[4]{2}-1\approx1{,}87\ne2$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Trong không gian $Oxyz$, cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có đỉnh $A$ trùng với gốc tọa độ $O$, các vectơ $\overrightarrow{AB}$, $\overrightarrow{AD}$, $\overrightarrow{AA'}$ lần lượt cùng hướng với $\vec{i}$, $\vec{j}$, $\vec{k}$ và có $AB=2$, $AD=3$, $AA'=4$ (hình vẽ). Xét tính đúng, sai của các khẳng định sau:
+}{
+\begin{tikzpicture}[scale=0.62,line join=round,font=\scriptsize,>=stealth]
+\useasboundingbox (-1.9,-1.3) rectangle (4.6,4.6);
+\coordinate (A) at (0,0);
+\coordinate (B) at (-1,-0.8);
+\coordinate (D) at (3,0);
+\coordinate (C) at ($(B)+(D)$);
+\coordinate (A') at (0,3.2);
+\coordinate (B') at ($(B)+(A')$);
+\coordinate (C') at ($(C)+(A')$);
+\coordinate (D') at ($(D)+(A')$);
+\draw[dashed] (A)--(B) (A)--(D) (A)--(A');
+\draw[thick] (B)--(C)--(D)--(D')--(A')--(B')--cycle (B')--(C')--(C) (C')--(D');
+\draw[->] (B)--(-1.6,-1.28) node[left] {$x$};
+\draw[->] (D)--(4.3,0) node[below] {$y$};
+\draw[->] (A')--(0,4.4) node[right] {$z$};
+\draw[->,thick] (A)--(-0.5,-0.4) node[left] {$\vec{i}$};
+\draw[->,thick] (A)--(0.8,0) node[below] {$\vec{j}$};
+\draw[->,thick] (A)--(0,0.8) node[right] {$\vec{k}$};
+\node[above left] at (A) {$O$};
+\node[below right] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[below] at (C) {$C$};
+\node[below right] at (D) {$D$};
+\node[above right] at (A') {$A'$};
+\node[left] at (B') {$B'$};
+\node[above] at (C') {$C'$};
+\node[above right] at (D') {$D'$};
+\end{tikzpicture}
+}
+\choiceTF
+{\True Tọa độ của điểm $C$ là $(2;3;0)$ và tọa độ của điểm $C'$ là $(2;3;4)$}
+{\True Điểm đối xứng với $B'$ qua mặt phẳng $(Oyz)$ có tọa độ là $(-2;0;4)$}
+{\True Gọi $M$ là trung điểm của cạnh $CD$. Tích vô hướng $\overrightarrow{AM}\cdot\overrightarrow{BD'}=7$}
+{Gọi $I(a;b;c)$ là điểm thuộc mặt phẳng $(Oxy)$ sao cho biểu thức $\left|\overrightarrow{IA}+\overrightarrow{IB}+\overrightarrow{IC'}\right|$ đạt giá trị nhỏ nhất. Khi đó $a+b+c=3$}
+\loigiai{
+$A(0;0;0)$, $B(2;0;0)$, $D(0;3;0)$, $A'(0;0;4)$, $C(2;3;0)$, $B'(2;0;4)$, $C'(2;3;4)$, $D'(0;3;4)$.\\
+a) Đúng. $C(2;3;0)$, $C'(2;3;4)$.\\
+b) Đúng. Điểm đối xứng với $B'(2;0;4)$ qua $(Oyz)$ là $(-2;0;4)$.\\
+c) Đúng. $M(1;3;0)$, $\overrightarrow{AM}=(1;3;0)$, $\overrightarrow{BD'}=(-2;3;4)$, $\overrightarrow{AM}\cdot\overrightarrow{BD'}=-2+9+0=7$.\\
+d) Sai. Gọi $G$ là trọng tâm tam giác $ABC'$: $G\left(\dfrac{4}{3};1;\dfrac{4}{3}\right)$. Khi đó $\left|\overrightarrow{IA}+\overrightarrow{IB}+\overrightarrow{IC'}\right|=3IG$ nhỏ nhất khi $I$ là hình chiếu của $G$ lên $(Oxy)$, tức $I\left(\dfrac{4}{3};1;0\right)$. Vậy $a+b+c=\dfrac{7}{3}\ne3$.
+}
+\end{ex}
+
+\begin{ex}
+Thống kê cân nặng (đơn vị: gam) của $40$ quả xoài cát thu hoạch tại mỗi khu vườn $A$ và $B$ được cho trong bảng tần số ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}\hline
+\textbf{Cân nặng (gam)} & $[250;300)$ & $[300;350)$ & $[350;400)$ & $[400;450)$ & $[450;500)$ \\\hline
+\textbf{Số xoài vườn $\boldsymbol{A}$} & $4$ & $8$ & $16$ & $8$ & $4$ \\\hline
+\textbf{Số xoài vườn $\boldsymbol{B}$} & $2$ & $10$ & $16$ & $10$ & $2$ \\\hline
+\end{tabular}
+\end{center}
+\choiceTF
+{\True Khoảng biến thiên của mẫu số liệu ghép nhóm ở cả hai vườn $A$ và $B$ đều bằng $250$ gam}
+{\True Khoảng tứ phân vị của mẫu số liệu ghép nhóm ở vườn $A$ bằng $75$ gam}
+{\True Phương sai của mẫu số liệu ghép nhóm ở vườn $A$ bằng $3000$}
+{Phương sai của mẫu số liệu ghép nhóm ở vườn $B$ lớn hơn phương sai của mẫu số liệu ghép nhóm ở vườn $A$}
+\loigiai{
+a) Đúng. Cả hai mẫu: $R=500-250=250$ (gam).\\
+b) Đúng. Vườn $A$: tần số tích lũy $4;\ 12;\ 28;\ 36;\ 40$.\\
+$Q_1=300+\dfrac{10-4}{8}\cdot50=337{,}5$; $Q_3=400+\dfrac{30-28}{8}\cdot50=412{,}5$; $\Delta_Q=75$ (gam).\\
+c) Đúng. Giá trị đại diện: $275;\ 325;\ 375;\ 425;\ 475$. Vườn $A$: $\overline{x}_A=375$,\\
+$s_A^2=\dfrac{4\cdot100^2+8\cdot50^2+16\cdot0+8\cdot50^2+4\cdot100^2}{40}=3000$.\\
+d) Sai. Vườn $B$: $\overline{x}_B=375$, $s_B^2=\dfrac{2\cdot100^2+10\cdot50^2+0+10\cdot50^2+2\cdot100^2}{40}=2250<3000$.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Một khu du lịch sinh thái tại An Giang bán vé tham quan trọn gói với giá $120$ nghìn đồng/vé, trung bình mỗi ngày đón được $400$ lượt khách. Nhằm kích cầu du lịch dịp lễ, ban quản lí dự định giảm giá vé. Qua khảo sát thực tế, nếu giảm giá vé $10$ nghìn đồng/vé thì số lượt khách đến tham quan mỗi ngày tăng thêm $50$ lượt. Biết chi phí vận hành cố định mỗi ngày là $15$ triệu đồng và chi phí phục vụ phát sinh tính theo mỗi lượt khách là $20$ nghìn đồng/khách. Hỏi ban quản lí nên định giá vé mới là bao nhiêu nghìn đồng để lợi nhuận thu được mỗi ngày là lớn nhất?
+\shortans{110}
+\loigiai{
+Gọi $x$ là số lần giảm $10$ nghìn đồng. Giá vé $120-10x$, số khách $400+50x$ (đơn vị: nghìn đồng).\\
+Lợi nhuận: $L(x)=(120-10x)(400+50x)-15000-20(400+50x)=(100-10x)(400+50x)-15000$.\\
+$L'(x)=-10(400+50x)+50(100-10x)=1000-1000x$; $L'(x)=0\Leftrightarrow x=1$, $L'$ đổi dấu từ dương sang âm tại $x=1$.\\
+Lợi nhuận lớn nhất khi $x=1$, giá vé mới là $120-10=110$ nghìn đồng.
+}
+\end{ex}
+
+\begin{ex}
+Cho một tấm nhôm hình lục giác đều cạnh $60$ cm. Người ta cắt ở mỗi đỉnh của tấm nhôm hai hình tam giác vuông bằng nhau, biết cạnh góc vuông nhỏ bằng $x$ cm (cắt bỏ phần tô đậm của tấm nhôm) rồi gập tấm nhôm như hình vẽ để được một hình lăng trụ lục giác đều không có nắp. Tìm $x$ để thể tích của khối lăng trụ lục giác đều trên là lớn nhất.
+\begin{center}
+\begin{tikzpicture}[scale=0.55,line join=round]
+\def\R{3}\def\a{1.1}\def\h{1.645}
+\begin{scope}
+\foreach \k in {0,...,5}{
+\pgfmathsetmacro{\t}{60*\k}
+\pgfmathsetmacro{\tn}{60*\k+60}
+\pgfmathsetmacro{\tm}{60*\k+30}
+\pgfmathsetmacro{\tp}{60*\k-30}
+\fill[gray!60] (\t:\R)--($(\t:\a)+(\tp:\h)$)--(\t:\a)--($(\t:\a)+(\tm:\h)$)--cycle;
+\draw (\t:\R)--(\t:\a) (0,0)--(\t:\a);
+\draw (\t:\a)--($(\t:\a)+(\tm:\h)$)--($(\tn:\a)+(\tm:\h)$)--(\tn:\a)--cycle;
+}
+\draw[thick] (0:\R)--(60:\R)--(120:\R)--(180:\R)--(240:\R)--(300:\R)--cycle;
+\end{scope}
+\draw[->] (3.5,0)--(5,0);
+\begin{scope}[xshift=8.6cm]
+\foreach \k in {0,...,5}{
+\pgfmathsetmacro{\t}{60*\k}
+\pgfmathsetmacro{\tn}{60*\k+60}
+\pgfmathsetmacro{\tm}{60*\k+30}
+\draw (0,0)--(\t:\a);
+\draw (\t:\a)--($(\t:\a)+(\tm:\h)$)--($(\tn:\a)+(\tm:\h)$)--(\tn:\a)--cycle;
+}
+\end{scope}
+\draw[->] (12.2,0)--(13.7,0);
+\begin{scope}[xshift=16.2cm,yshift=-0.8cm]
+\def\rx{1.6}\def\ry{0.55}\def\H{1.7}
+\foreach \k/\n in {0/A,1/B,2/C,3/D,4/E,5/F}{
+\coordinate (\n) at ({\rx*cos(60*\k)},{\ry*sin(60*\k)});
+\coordinate (\n') at ({\rx*cos(60*\k)},{\ry*sin(60*\k)+\H});
+}
+\draw[dashed] (A)--(B)--(C)--(D) (B)--(B') (C)--(C');
+\draw (D)--(E)--(F)--(A) (A)--(A') (D)--(D') (E)--(E') (F)--(F');
+\draw (A')--(B')--(C')--(D')--(E')--(F')--cycle;
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\shortans{10}
+\loigiai{
+Mỗi cạnh của tấm nhôm gồm cạnh đáy $a$ của lăng trụ và hai cạnh góc vuông nhỏ $x$ nên $a=60-2x$ $(0<x<30)$.\\
+Mỗi tam giác vuông bị cắt có góc ở đỉnh tấm nhôm bằng $\dfrac{120^\circ}{2}=60^\circ$ nên chiều cao lăng trụ $h=x\tan60^\circ=x\sqrt3$.\\
+$V=\dfrac{3\sqrt3}{2}a^2\cdot h=\dfrac{3\sqrt3}{2}(60-2x)^2\cdot x\sqrt3=\dfrac{9}{2}x(60-2x)^2$.\\
+$V'=\dfrac{9}{2}(60-2x)(60-6x)$; trên $(0;30)$, $V'=0\Leftrightarrow x=10$ và $V'$ đổi dấu từ dương sang âm.\\
+Vậy thể tích lớn nhất khi $x=10$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Một chiếc đèn chùm treo cân bằng được giữ bởi bốn đoạn xích $SA$, $SB$, $SC$, $SD$ sao cho $S.ABCD$ là hình chóp tứ giác đều có $\widehat{ASC}=60^\circ$ (hình vẽ). Biết trọng lực $\vec{P}$ tác dụng lên đèn có độ lớn $120$ N và các đoạn xích chịu lực căng có độ lớn bằng nhau. Độ lớn lực căng trên mỗi đoạn xích bằng bao nhiêu Niu-tơn (làm tròn kết quả đến hàng phần mười)?
+}{
+\begin{tikzpicture}[scale=0.6,line join=round,font=\scriptsize,>=stealth]
+\useasboundingbox (-0.5,-1.1) rectangle (5.6,4.9);
+\coordinate (B) at (0,0);
+\coordinate (C) at (3.6,0);
+\coordinate (D) at (5,1.3);
+\coordinate (A) at (1.4,1.3);
+\coordinate (O) at (2.5,0.65);
+\coordinate (S) at (2.5,4.6);
+\draw[thick] (S)--(B)--(C)--(D)--cycle (S)--(C);
+\draw[dashed] (S)--(A) (A)--(B) (A)--(D) (A)--(C) (B)--(D) (S)--(O);
+\draw[->,thick] (O)--(2.5,-0.9) node[right] {$\vec{P}$};
+\foreach \p in {A,B,C,D,O,S} \fill (\p) circle (1.2pt);
+\node[above] at (S) {$S$};
+\node[above left] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[right] at (D) {$D$};
+\node[below left] at (O) {$O$};
+\end{tikzpicture}
+}
+\shortans{34,6}
+\loigiai{
+Tam giác $SAC$ cân tại $S$ có $\widehat{ASC}=60^\circ$ nên đều, suy ra $\widehat{ASO}=30^\circ$.\\
+Gọi $T$ là độ lớn lực căng mỗi đoạn xích. Tổng hợp các lực căng cân bằng với trọng lực; thành phần thẳng đứng của mỗi lực căng là $T\cos30^\circ$, các thành phần nằm ngang triệt tiêu nhau.\\
+$4T\cos30^\circ=120\Leftrightarrow T=\dfrac{30}{\cos30^\circ}=20\sqrt3\approx34{,}6$ (N).
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ trục tọa độ $Oxyz$ cho trước (đơn vị đo lấy theo kilômét), ra đa phát hiện một chiếc máy bay di chuyển với vận tốc và hướng không đổi từ điểm $A(100;200;8)$ đến điểm $B(140;250;9)$ trong $10$ phút. Nếu máy bay tiếp tục giữ nguyên vận tốc và hướng bay thì tọa độ của máy bay sau $10$ phút tiếp theo là $D(x;y;z)$. Tính giá trị của biểu thức $T=x+y+z$.
+\shortans{490}
+\loigiai{
+Máy bay chuyển động đều nên $\overrightarrow{BD}=\overrightarrow{AB}=(40;50;1)$.\\
+Suy ra $D(180;300;10)$, $T=180+300+10=490$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ trục tọa độ $Oxyz$, mặt phẳng $(Oxy)$ trùng với mặt đất, trục $Ox$ hướng về phía Đông, trục $Oy$ hướng về phía Bắc và trục $Oz$ hướng thẳng đứng lên trời. Một thiết bị bay không người lái (UAV) nặng $5$ kg đang bay lơ lửng đứng yên tại một vị trí cố định trên không trung. Biết gia tốc trọng trường hướng thẳng đứng xuống dưới có độ lớn $g=10\ \text{m/s}^2$, đồng thời thiết bị chịu tác dụng của một luồng gió thổi ổn định có vectơ lực cản $\vec{F}_1=(12;-16;2)$ (đơn vị: N). Để giữ thiết bị đứng yên tại chỗ, hệ thống động cơ của UAV phải tạo ra một lực đẩy $\vec{F}_2$. Tính độ lớn của lực đẩy $\vec{F}_2$ (đơn vị: Niu-tơn).
+\shortans{52}
+\loigiai{
+Trọng lực $\vec{P}=(0;0;-50)$. Thiết bị đứng yên nên $\vec{P}+\vec{F}_1+\vec{F}_2=\vec{0}$.\\
+$\vec{F}_2=-\left(\vec{P}+\vec{F}_1\right)=-(12;-16;-48)=(-12;16;48)$.\\
+$\left|\vec{F}_2\right|=\sqrt{144+256+2304}=\sqrt{2704}=52$ (N).
+}
+\end{ex}
+
+\begin{ex}
+Khảo sát thời gian đọc sách trong ngày (đơn vị: phút) của $40$ học sinh lớp $12$ thu được mẫu số liệu ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}\hline
+\textbf{Thời gian (phút)} & $[0;30)$ & $[30;60)$ & $[60;90)$ & $[90;120)$ & $[120;150)$ \\\hline
+\textbf{Số học sinh} & $4$ & $6$ & $15$ & $12$ & $3$ \\\hline
+\end{tabular}
+\end{center}
+Tính khoảng tứ phân vị của mẫu số liệu ghép nhóm trên.
+\shortans{42,5}
+\loigiai{
+$n=40$. Tần số tích lũy: $4;\ 10;\ 25;\ 37;\ 40$.\\
+$\dfrac{n}{4}=10$ nên $Q_1$ thuộc nhóm $[30;60)$: $Q_1=30+\dfrac{10-4}{6}\cdot30=60$.\\
+$\dfrac{3n}{4}=30$ nên $Q_3$ thuộc nhóm $[90;120)$: $Q_3=90+\dfrac{30-25}{12}\cdot30=102{,}5$.\\
+$\Delta_Q=102{,}5-60=42{,}5$.
+}
+\end{ex}

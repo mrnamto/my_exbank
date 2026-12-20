@@ -1,0 +1,417 @@
+% Nguon: Truong THPT Phu Quoc - To Toan-Tin hoc - De on tap cuoi ky I nam hoc 2026-2027, mon Toan 12, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Cho hàm số $f(x)$ có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.5,espcl=2.5]
+{$x$/0.8, $f'(x)$/0.8, $f(x)$/2}
+{$-\infty$, $-2$, $0$, $2$, $+\infty$}
+\tkzTabLine{,+,z,-,z,+,z,-,}
+\tkzTabVar{-/$-\infty$, +/$3$, -/$-1$, +/$3$, -/$-\infty$}
+\end{tikzpicture}
+\end{center}
+Hàm số đã cho nghịch biến trên khoảng nào dưới đây?
+\choice
+{$(-\infty;0)$}
+{\True $(-2;0)$}
+{$(0;2)$}
+{$(-2;+\infty)$}
+\loigiai{
+Từ bảng biến thiên, $f'(x)<0$ trên các khoảng $(-2;0)$ và $(2;+\infty)$ nên hàm số nghịch biến trên khoảng $(-2;0)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $f(x)$ liên tục trên $\mathbb{R}$ và có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.5,espcl=2.5]
+{$x$/0.8, $f'(x)$/0.8, $f(x)$/2}
+{$-\infty$, $-1$, $2$, $+\infty$}
+\tkzTabLine{,+,z,-,z,+,}
+\tkzTabVar{-/$-\infty$, +/$4$, -/$-5$, +/$+\infty$}
+\end{tikzpicture}
+\end{center}
+Giá trị cực tiểu của hàm số đã cho bằng:
+\choice
+{$2$}
+{$-1$}
+{$4$}
+{\True $-5$}
+\loigiai{
+$f'(x)$ đổi dấu từ âm sang dương khi qua $x=2$ nên hàm số đạt cực tiểu tại $x=2$, giá trị cực tiểu là $f(2)=-5$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Cho hàm số $f(x)$ liên tục trên đoạn $[-2;3]$ và có đồ thị như hình vẽ bên. Gọi $M,m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số đã cho trên đoạn $[-2;3]$. Giá trị của $M+m$ bằng
+\choice
+{\True $-2$}
+{$8$}
+{$-3$}
+{$5$}
+}{
+\begin{tikzpicture}[scale=0.5,line join=round,font=\scriptsize]
+\useasboundingbox (-2.6,-5.7) rectangle (4.4,4);
+\draw[->] (-2.6,0)--(4.2,0) node[below] {$x$};
+\draw[->] (0,-5.6)--(0,3.8) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[dashed] (-2,0)--(-2,3)--(0,3) (0,2)--(3,2)--(3,0) (0,1)--(1,1)--(1,0) (2,0)--(2,-5)--(0,-5);
+\node[below left] at (-2,0) {$-2$};
+\node[below right] at (1,0) {$1$};
+\node[above] at (2,0) {$2$};
+\node[below right] at (3,0) {$3$};
+\node[right] at (0,3) {$3$};
+\node[left] at (0,2) {$2$};
+\node[left] at (0,1) {$1$};
+\node[left] at (0,-2) {$-2$};
+\node[left] at (0,-5) {$-5$};
+\draw[thick] (-2,3) .. controls (-1.5,0.5) and (-0.8,-2) .. (0,-2) .. controls (0.5,-2) and (0.7,1) .. (1,1) -- (2,-5) -- (3,2);
+\foreach \p in {(-2,3),(0,-2),(1,1),(2,-5),(3,2)} \fill \p circle (2.5pt);
+\end{tikzpicture}
+}
+\loigiai{
+Từ đồ thị, trên đoạn $[-2;3]$ ta có $M=\max\limits_{[-2;3]}f(x)=f(-2)=3$ và $m=\min\limits_{[-2;3]}f(x)=f(2)=-5$.\\
+Vậy $M+m=3+(-5)=-2$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $M(3;-4;5)$ trên mặt phẳng $(Oyz)$ có tọa độ là
+\choice
+{$(3;-4;0)$}
+{$(3;0;5)$}
+{\True $(0;-4;5)$}
+{$(0;0;5)$}
+\loigiai{
+Hình chiếu vuông góc của điểm $M(a;b;c)$ trên mặt phẳng $(Oyz)$ là điểm $(0;b;c)$. Vậy hình chiếu của $M(3;-4;5)$ là $(0;-4;5)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho tam giác $ABC$ có $A(2;-1;3)$, $B(-1;4;0)$ và $C(3;0;2)$. Tọa độ trọng tâm $G$ của tam giác $ABC$ là
+\choice
+{\True $\left(\dfrac{4}{3};1;\dfrac{5}{3}\right)$}
+{$(4;3;5)$}
+{$\left(2;\dfrac{3}{2};\dfrac{5}{2}\right)$}
+{$\left(\dfrac{4}{3};\dfrac{5}{3};1\right)$}
+\loigiai{
+$x_G=\dfrac{2-1+3}{3}=\dfrac{4}{3}$, $y_G=\dfrac{-1+4+0}{3}=1$, $z_G=\dfrac{3+0+2}{3}=\dfrac{5}{3}$.\\
+Vậy $G\left(\dfrac{4}{3};1;\dfrac{5}{3}\right)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình hộp $ABCD.A'B'C'D'$. Khi đó $\overrightarrow{CD}+\overrightarrow{CC'}$ bằng
+\choice
+{$\overrightarrow{CA}$}
+{$\overrightarrow{CB'}$}
+{$\overrightarrow{C'D}$}
+{\True $\overrightarrow{CD'}$}
+\loigiai{
+Tứ giác $CDD'C'$ là hình bình hành nên theo quy tắc hình bình hành $\overrightarrow{CD}+\overrightarrow{CC'}=\overrightarrow{CD'}$.
+}
+\end{ex}
+
+\begin{ex}
+Mỗi ngày anh Minh đều chạy bộ để rèn luyện sức khỏe. Quãng đường chạy bộ mỗi ngày (đơn vị: km) của anh Minh trong $20$ ngày được thống kê ở bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Quãng đường (km)} & $[3{,}2;3{,}6)$ & $[3{,}6;4{,}0)$ & $[4{,}0;4{,}4)$ & $[4{,}4;4{,}8)$ & $[4{,}8;5{,}2)$ \\\hline
+\textbf{Số ngày} & $3$ & $5$ & $6$ & $4$ & $2$ \\\hline
+\end{tabular}
+\end{center}
+Khoảng biến thiên của mẫu số liệu ghép nhóm trên là
+\choice
+{$1{,}6$}
+{\True $2$}
+{$0{,}4$}
+{$2{,}4$}
+\loigiai{
+Khoảng biến thiên $R=5{,}2-3{,}2=2$.
+}
+\end{ex}
+
+\begin{ex}
+Đường tiệm cận ngang của đồ thị hàm số $y=\dfrac{1-3x}{x+2}$ là
+\choice
+{$y=1$}
+{$y=-2$}
+{\True $y=-3$}
+{$y=\dfrac{1}{2}$}
+\loigiai{
+$\lim\limits_{x\to\pm\infty}\dfrac{1-3x}{x+2}=-3$ nên đường tiệm cận ngang của đồ thị hàm số là $y=-3$.
+}
+\end{ex}
+
+\begin{ex}
+Một cửa hàng thống kê thời gian (đơn vị: phút) chờ thanh toán của $40$ khách hàng trong một ngày. Số liệu được ghi lại ở bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Thời gian (phút)} & $[10;14)$ & $[14;18)$ & $[18;22)$ & $[22;26)$ & $[26;30)$ \\\hline
+\textbf{Số khách hàng} & $4$ & $10$ & $14$ & $8$ & $4$ \\\hline
+\end{tabular}
+\end{center}
+Độ lệch chuẩn của mẫu số liệu ghép nhóm trên (làm tròn kết quả đến hàng phần chục) là
+\choice
+{$20{,}0$}
+{$19{,}8$}
+{\True $4{,}5$}
+{$5{,}2$}
+\loigiai{
+Giá trị đại diện các nhóm: $12$; $16$; $20$; $24$; $28$. Cỡ mẫu $n=40$.\\
+$\overline{x}=\dfrac{4\cdot12+10\cdot16+14\cdot20+8\cdot24+4\cdot28}{40}=19{,}8$.\\
+$s^2=\dfrac{4\cdot12^2+10\cdot16^2+14\cdot20^2+8\cdot24^2+4\cdot28^2}{40}-19{,}8^2=19{,}96$.\\
+$s=\sqrt{19{,}96}\approx4{,}5$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Đường cong trong hình vẽ bên là đồ thị của một hàm số trong bốn hàm số được liệt kê ở bốn phương án A, B, C, D dưới đây. Hỏi hàm số đó là hàm số nào?
+\choice
+{$y=x^3-3x+2$}
+{\True $y=-x^3+3x+2$}
+{$y=-x^3+3x-2$}
+{$y=-x^2+2x+2$}
+}{
+\begin{tikzpicture}[scale=0.6,line join=round,font=\scriptsize]
+\useasboundingbox (-2.2,-1.3) rectangle (3,4.9);
+\draw[->] (-2.1,0)--(2.9,0) node[below] {$x$};
+\draw[->] (0,-1.2)--(0,4.8) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\node[below left] at (-1,0) {$-1$};
+\node[below] at (1,0) {$1$};
+\node[below right] at (2,0) {$2$};
+\node[left] at (0,4) {$4$};
+\node[left] at (0,2) {$2$};
+\draw[dashed] (0,4)--(1,4)--(1,0);
+\draw[thick,smooth,samples=100,domain=-1.75:2.2] plot (\x,{-(\x)^3+3*\x+2});
+\foreach \p in {(-1,0),(0,2),(1,4),(2,0)} \fill \p circle (2pt);
+\end{tikzpicture}
+}
+\loigiai{
+Đồ thị có dạng của hàm bậc ba với hệ số $a<0$ (nhánh cuối đi xuống), loại phương án A và D.\\
+Đồ thị cắt trục $Oy$ tại điểm $(0;2)$ nên loại phương án C.\\
+Kiểm tra: $y=-x^3+3x+2$ có $y'=-3x^2+3=0\Leftrightarrow x=\pm1$, $y(-1)=0$, $y(1)=4$, khớp với đồ thị.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ trục tọa độ $Oxyz$, cho hai vectơ $\vec{u}=(2;-1;1)$ và $\vec{v}=(1;1;2)$. Góc giữa hai vectơ $\vec{u}$ và $\vec{v}$ bằng
+\choice
+{\True $60^\circ$}
+{$120^\circ$}
+{$30^\circ$}
+{$45^\circ$}
+\loigiai{
+$\cos(\vec{u},\vec{v})=\dfrac{2\cdot1+(-1)\cdot1+1\cdot2}{\sqrt{6}\cdot\sqrt{6}}=\dfrac{3}{6}=\dfrac{1}{2}$ nên $(\vec{u},\vec{v})=60^\circ$.
+}
+\end{ex}
+
+\begin{ex}
+Giá trị lớn nhất của hàm số $f(x)=x^3-3x+2$ trên đoạn $[-2;3]$ bằng
+\choice
+{$4$}
+{$0$}
+{$18$}
+{\True $20$}
+\loigiai{
+$f'(x)=3x^2-3=0\Leftrightarrow x=\pm1$ (đều thuộc $[-2;3]$).\\
+$f(-2)=0$, $f(-1)=4$, $f(1)=0$, $f(3)=20$. Vậy $\max\limits_{[-2;3]}f(x)=f(3)=20$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Trong một hội thi tay nghề, thời gian hoàn thành một sản phẩm của $40$ công nhân ở tổ 1 và $40$ công nhân ở tổ 2 được thống kê như bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Thời gian (phút)} & $[10;12)$ & $[12;14)$ & $[14;16)$ & $[16;18)$ & $[18;20)$ \\\hline
+\textbf{Tổ 1} & $6$ & $8$ & $12$ & $8$ & $6$ \\\hline
+\textbf{Tổ 2} & $2$ & $6$ & $24$ & $6$ & $2$ \\\hline
+\end{tabular}
+\end{center}
+\choiceTF
+{\True Khoảng biến thiên của mẫu số liệu ghép nhóm trên là $10$}
+{Nhóm chứa tứ phân vị thứ nhất của tổ 1 là $[10;12)$}
+{\True Xét mẫu số liệu của tổ 2, độ lệch chuẩn của mẫu số liệu ghép nhóm là $1{,}67$ (làm tròn kết quả đến hàng phần trăm)}
+{\True Người ta dùng phương sai và độ lệch chuẩn để so sánh mức độ ``đều tay'' giữa các công nhân của hai tổ; tổ nào có phương sai, độ lệch chuẩn thấp hơn thì được xem là ``đều tay'' hơn. Theo quan điểm trên thì các công nhân tổ 2 làm việc ``đều tay'' hơn các công nhân tổ 1}
+\loigiai{
+a) \textbf{Đúng}. Khoảng biến thiên $R=20-10=10$.\\
+b) \textbf{Sai}. Tổ 1 có $n=40$, $\dfrac{n}{4}=10$. Tần số tích lũy: $6$; $14$; \dots{} nên $Q_1$ thuộc nhóm $[12;14)$.\\
+c) \textbf{Đúng}. Giá trị đại diện: $11$; $13$; $15$; $17$; $19$. Tổ 2: $\overline{x}=\dfrac{2\cdot11+6\cdot13+24\cdot15+6\cdot17+2\cdot19}{40}=15$,\\
+$s_2^2=\dfrac{2\cdot4^2+6\cdot2^2+0+6\cdot2^2+2\cdot4^2}{40}=2{,}8$, $s_2=\sqrt{2{,}8}\approx1{,}67$.\\
+d) \textbf{Đúng}. Tổ 1: $\overline{x}=15$, $s_1^2=\dfrac{6\cdot16+8\cdot4+0+8\cdot4+6\cdot16}{40}=6{,}4$, $s_1\approx2{,}53$.\\
+Vì $s_2^2=2{,}8<s_1^2=6{,}4$ nên công nhân tổ 2 làm việc ``đều tay'' hơn.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=\dfrac{x^2-x+7}{x-2}$.
+\choiceTF
+{\True Tập xác định của hàm số là $D=\mathbb{R}\setminus\{2\}$}
+{\True Đạo hàm của hàm số là $y'=\dfrac{x^2-4x-5}{(x-2)^2}$}
+{Đường tiệm cận xiên của đồ thị hàm số là $y=x-1$}
+{\True Khoảng cách giữa hai điểm cực trị của đồ thị hàm số lớn hơn $13$}
+\loigiai{
+a) \textbf{Đúng}. Hàm số xác định khi $x\ne2$ nên $D=\mathbb{R}\setminus\{2\}$.\\
+b) \textbf{Đúng}. $y'=\dfrac{(2x-1)(x-2)-(x^2-x+7)}{(x-2)^2}=\dfrac{x^2-4x-5}{(x-2)^2}$.\\
+c) \textbf{Sai}. $y=x+1+\dfrac{9}{x-2}$ và $\lim\limits_{x\to\pm\infty}\dfrac{9}{x-2}=0$ nên tiệm cận xiên là $y=x+1$.\\
+d) \textbf{Đúng}. $y'=0\Leftrightarrow x=-1$ hoặc $x=5$; $y(-1)=-3$, $y(5)=9$. Hai điểm cực trị $A(-1;-3)$, $B(5;9)$.\\
+$AB=\sqrt{6^2+12^2}=\sqrt{180}\approx13{,}42>13$.
+}
+\end{ex}
+
+\begin{ex}
+Hình vẽ bên dưới minh họa sơ đồ một ngôi nhà trong hệ trục tọa độ $Oxyz$, mặt phẳng $(Oxy)$ trùng với mặt đất, trục $Oz$ hướng thẳng lên trên (đơn vị trên mỗi trục là mét). Trong đó nền nhà $OABC$, bốn bức tường là các hình chữ nhật và hai mái nhà $EPQH,FPQG$ là các hình chữ nhật bằng nhau. Biết kích thước $OA=6$ m, $AB=10$ m, chiều cao tường $OE=4$ m và chiều cao từ đỉnh nóc nhà $PQ$ xuống nền nhà là $5{,}5$ m.
+\begin{center}
+\begin{tikzpicture}[scale=0.45,line join=round,font=\scriptsize]
+\useasboundingbox (-1.3,-1) rectangle (11.6,8.3);
+\coordinate (O) at (0,0);
+\coordinate (A) at (6,0);
+\coordinate (B) at (9.4,2.1);
+\coordinate (C) at (3.4,2.1);
+\coordinate (E) at (0,4);
+\coordinate (F) at (6,4);
+\coordinate (G) at (9.4,6.1);
+\coordinate (H) at (3.4,6.1);
+\coordinate (P) at (3,5.5);
+\coordinate (Q) at (6.4,7.6);
+\coordinate (K) at (4.7,6.55);
+\coordinate (L) at (4.7,5.05);
+\draw[->] (O)--(0,7) node[left] {$z$};
+\draw[->] (A)--(7.6,0) node[below right] {$x$};
+\draw[->] (C)--(4.6,2.85) node[right] {$y$};
+\draw[thick] (O)--(A)--(B)--(G)--(F)--(E)--cycle (A)--(F);
+\draw[thick] (E)--(P)--(F) (P)--(Q) (E)--(H)--(Q)--(G);
+\draw[dashed] (O)--(C)--(B) (C)--(H)--(G);
+\draw (K)--(L);
+\fill (L) circle (5pt);
+\node[left] at (0,2) {$4$ m};
+\node[below] at (3,0) {$6$ m};
+\node[below right] at (7.7,1.05) {$10$ m};
+\node[below left] at (O) {$O$};
+\node[below] at (A) {$A$};
+\node[right] at (B) {$B$};
+\node[above left] at (C) {$C$};
+\node[left] at (E) {$E$};
+\node[below right] at (F) {$F$};
+\node[right] at (G) {$G$};
+\node[above left] at (H) {$H$};
+\node[below] at (P) {$P$};
+\node[above] at (Q) {$Q$};
+\node[above left] at (K) {$K$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Tọa độ điểm $H$ là $(0;10;4)$}
+{\True Độ dài đoạn thẳng $AH$ bằng $12{,}3$ m (làm tròn kết quả đến hàng phần chục)}
+{Điểm đối xứng của $G$ qua mặt phẳng $(Oxz)$ là $G'(-6;10;4)$}
+{Theo thiết kế, chủ nhà treo một bóng đèn tại vị trí chính giữa ngôi nhà, nối với đỉnh nóc nhà tại điểm $K$ (hình vẽ) bởi một sợi dây thẳng đứng dài $1{,}5$ m. Một người có chiều cao $1{,}6$ m đứng trong phòng tại vị trí có tọa độ $M(2;3;0)$. Khi bật đèn sáng, ánh sáng chiếu qua đỉnh đầu người đó thì ``bóng người'' trên nền nhà có chiều dài khoảng $1{,}8$ m (làm tròn kết quả đến hàng phần chục)}
+\loigiai{
+Ta có $A(6;0;0)$, $B(6;10;0)$, $C(0;10;0)$, $E(0;0;4)$, $G(6;10;4)$, $H(0;10;4)$, $P(3;0;5{,}5)$, $Q(3;10;5{,}5)$.\\
+a) \textbf{Đúng}. $H$ nằm trên đường thẳng đứng qua $C(0;10;0)$ và cao $4$ m nên $H(0;10;4)$.\\
+b) \textbf{Đúng}. $AH=\sqrt{(0-6)^2+10^2+4^2}=\sqrt{152}\approx12{,}3$ (m).\\
+c) \textbf{Sai}. Điểm đối xứng của $G(6;10;4)$ qua mặt phẳng $(Oxz)$ là $G'(6;-10;4)$.\\
+d) \textbf{Sai}. $K$ là trung điểm $PQ$ nên $K(3;5;5{,}5)$; bóng đèn ở $D(3;5;4)$. Đỉnh đầu người là $N(2;3;1{,}6)$.\\
+Đường thẳng $DN$: $\overrightarrow{DN}=(-1;-2;-2{,}4)$, điểm trên $DN$ là $(3-t;5-2t;4-2{,}4t)$. Cho $4-2{,}4t=0\Rightarrow t=\dfrac{5}{3}$, giao điểm với nền nhà là $S\left(\dfrac{4}{3};\dfrac{5}{3};0\right)$.\\
+Chiều dài bóng người $MS=\sqrt{\left(\dfrac{2}{3}\right)^2+\left(\dfrac{4}{3}\right)^2}=\dfrac{2\sqrt{5}}{3}\approx1{,}5$ (m), khác $1{,}8$ m.
+}
+\end{ex}
+
+\begin{ex}
+Một khu nghỉ dưỡng có $60$ phòng cho thuê. Nếu giá thuê là $1{,}5$ triệu đồng một đêm thì tất cả các phòng đều được thuê hết. Biết rằng cứ tăng giá thuê mỗi phòng thêm $200$ nghìn đồng thì có $4$ phòng bị trống.
+\choiceTF
+{\True Nếu tăng giá thuê mỗi phòng thêm $600$ nghìn đồng thì có $12$ phòng bị trống}
+{\True Gọi $x$ là số phòng cho thuê và $p$ là hàm cầu (giá thuê mỗi phòng, đơn vị: triệu đồng) thì $p=-\dfrac{1}{20}x+4{,}5$}
+{Khi cho thuê với giá $2{,}5$ triệu đồng một phòng mỗi đêm thì doanh thu đạt lớn nhất}
+{\True Gọi $C(x)=10+0{,}5x$ (triệu đồng) là tổng chi phí vận hành khi cho thuê $x$ phòng thì lợi nhuận lớn nhất đạt được là $70$ triệu đồng}
+\loigiai{
+a) \textbf{Đúng}. $600$ nghìn đồng gấp $3$ lần $200$ nghìn đồng nên số phòng trống là $3\cdot4=12$.\\
+b) \textbf{Đúng}. Số phòng trống là $60-x$, giá tăng thêm $\dfrac{60-x}{4}\cdot0{,}2=\dfrac{60-x}{20}$ (triệu đồng).\\
+Do đó $p=1{,}5+\dfrac{60-x}{20}=-\dfrac{1}{20}x+4{,}5$.\\
+c) \textbf{Sai}. Doanh thu $R(x)=x\left(-\dfrac{1}{20}x+4{,}5\right)=-\dfrac{1}{20}x^2+4{,}5x$, $0\le x\le60$, đạt lớn nhất khi $x=45$, khi đó $p=2{,}25$ triệu đồng.\\
+d) \textbf{Đúng}. Lợi nhuận $L(x)=R(x)-C(x)=-\dfrac{1}{20}x^2+4x-10$; $L'(x)=-\dfrac{1}{10}x+4=0\Leftrightarrow x=40$.\\
+$\max\limits_{[0;60]}L(x)=L(40)=-80+160-10=70$ (triệu đồng).
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Bảng số liệu sau đây thống kê chiều cao (đơn vị: cm) của $40$ học sinh lớp 12A:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Chiều cao (cm)} & $[150;155)$ & $[155;160)$ & $[160;165)$ & $[165;170)$ & $[170;175)$ \\\hline
+\textbf{Số học sinh} & $5$ & $10$ & $13$ & $10$ & $2$ \\\hline
+\end{tabular}
+\end{center}
+Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng bao nhiêu?
+\shortans{8,5}
+\loigiai{
+Cỡ mẫu $n=40$. Tần số tích lũy: $5$; $15$; $28$; $38$; $40$.\\
+$\dfrac{n}{4}=10$: $Q_1$ thuộc nhóm $[155;160)$ nên $Q_1=155+\dfrac{10-5}{10}\cdot5=157{,}5$.\\
+$\dfrac{3n}{4}=30$: $Q_3$ thuộc nhóm $[165;170)$ nên $Q_3=165+\dfrac{30-28}{10}\cdot5=166$.\\
+Khoảng tứ phân vị $\Delta_Q=Q_3-Q_1=166-157{,}5=8{,}5$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=x^3+ax+b$ có đồ thị nhận điểm $M(2;-1)$ làm một điểm cực trị. Tính giá trị biểu thức $a+b$.
+\shortans{3}
+\loigiai{
+$y'=3x^2+a$. Điểm $M(2;-1)$ là điểm cực trị nên $y'(2)=0\Rightarrow12+a=0\Rightarrow a=-12$.\\
+$y(2)=-1\Rightarrow8-24+b=-1\Rightarrow b=15$.\\
+Thử lại: $y'=3x^2-12$ đổi dấu khi qua $x=2$ nên thỏa mãn. Vậy $a+b=3$.
+}
+\end{ex}
+
+\begin{ex}
+Một chất điểm chuyển động thẳng trên trục tọa độ với phương trình $s(t)=-\dfrac{1}{3}t^3+4t^2+2t+1$ ($0\le t\le8$), trong đó $s(t)$ tính bằng mét và $t$ tính bằng giây. Tính vận tốc của chất điểm tại thời điểm $t=3$ giây (đơn vị: m/s).
+\shortans{17}
+\loigiai{
+$v(t)=s'(t)=-t^2+8t+2$. Tại $t=3$: $v(3)=-9+24+2=17$ (m/s).
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho hai điểm $A(1;2;-1)$ và $B(3;-2;1)$. Điểm $M$ nằm trên trục $Ox$ có hoành độ dương và thỏa mãn $MA^2+MB^2=44$. Hỏi hoành độ của điểm $M$ bằng bao nhiêu?
+\shortans{6}
+\loigiai{
+Gọi $M(m;0;0)$ với $m>0$. $MA^2=(m-1)^2+5$, $MB^2=(m-3)^2+5$.\\
+$MA^2+MB^2=44\Leftrightarrow2m^2-8m+20=44\Leftrightarrow m^2-4m-12=0\Leftrightarrow m=6$ hoặc $m=-2$.\\
+Vì $m>0$ nên hoành độ của $M$ bằng $6$.
+}
+\end{ex}
+
+\begin{ex}
+Một bể nước hình hộp chữ nhật không nắp có đáy là hình vuông. Biết rằng tổng diện tích $4$ mặt xung quanh và mặt đáy của bể là $60\ \text{m}^2$, đồng thời chiều cao của bể không vượt quá $1$ m. Tính thể tích lớn nhất của bể (đơn vị: $\text{m}^3$).
+\shortans{36}
+\loigiai{
+Gọi cạnh đáy là $a$ (m), chiều cao $h$ (m), $0<h\le1$. Ta có $a^2+4ah=60\Rightarrow h=\dfrac{60-a^2}{4a}$.\\
+$h\le1\Leftrightarrow a^2+4a-60\ge0\Leftrightarrow a\ge6$; $h>0\Leftrightarrow a<\sqrt{60}$.\\
+$V(a)=a^2h=\dfrac{60a-a^3}{4}$, $V'(a)=\dfrac{60-3a^2}{4}<0$ với $a\ge6$ nên $V$ nghịch biến trên $[6;\sqrt{60})$.\\
+Vậy $V_{\max}=V(6)=\dfrac{360-216}{4}=36\ (\text{m}^3)$, khi $a=6$, $h=1$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, một máy bay đang bay tại vị trí $A(200;100;10)$. Theo hành trình dự định, máy bay sẽ bay thẳng qua vị trí $B(600;100;10)$. Tuy nhiên do thời tiết xấu, máy bay phải chuyển hướng bay thẳng đến vị trí $C(500;300;7)$. Hỏi máy bay đã phải bay chệch hướng dự định một góc bao nhiêu độ? (Kết quả làm tròn đến hàng phần mười).
+\shortans{33,7}
+\loigiai{
+$\overrightarrow{AB}=(400;0;0)$, $\overrightarrow{AC}=(300;200;-3)$.\\
+$\cos\widehat{BAC}=\dfrac{\overrightarrow{AB}\cdot\overrightarrow{AC}}{AB\cdot AC}=\dfrac{120000}{400\sqrt{130009}}=\dfrac{300}{\sqrt{130009}}$.\\
+Suy ra $\widehat{BAC}\approx33{,}7^\circ$.
+}
+\end{ex}

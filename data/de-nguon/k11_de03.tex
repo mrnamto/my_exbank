@@ -1,0 +1,388 @@
+% Nguon: So GD&DT An Giang - Cum so 01 - De on tap cuoi hoc ki 1 khoi 11 (co huong dan giai), mon Toan, nam hoc 2026-2027, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Hàm số nào sau đây là một hàm số chẵn?
+\choice
+{\True $y=\cos x$}
+{$y=\cot x$}
+{$y=\sin x$}
+{$y=\tan x$}
+\loigiai{
+Hàm số $y=\cos x$ có tập xác định $\mathscr{D}=\mathbb{R}$ (tập đối xứng) và $\cos(-x)=\cos x$, $\forall x\in\mathbb{R}$ nên là hàm số chẵn.\\
+Các hàm số $y=\sin x$, $y=\tan x$, $y=\cot x$ đều là hàm số lẻ.
+}
+\end{ex}
+
+\begin{ex}
+Giá trị của $\sin\left(\dfrac{25\pi}{6}\right)$ là bao nhiêu?
+\choice
+{$-\dfrac{1}{2}$}
+{$-\dfrac{\sqrt{3}}{2}$}
+{\True $\dfrac{1}{2}$}
+{$\dfrac{\sqrt{3}}{2}$}
+\loigiai{
+Ta có $\sin\left(\dfrac{25\pi}{6}\right)=\sin\left(4\pi+\dfrac{\pi}{6}\right)=\sin\dfrac{\pi}{6}=\dfrac{1}{2}$.
+}
+\end{ex}
+
+\begin{ex}
+Mẫu số liệu ghép nhóm sau thống kê cân nặng của tất cả học sinh một lớp 11:
+\begin{center}
+\begin{tabular}{|l|c|c|c|}
+\hline
+Cân nặng (kg) & $[45;55)$ & $[55;65)$ & $[65;75)$ \\
+\hline
+Số học sinh & $23$ & $15$ & $2$ \\
+\hline
+\end{tabular}
+\end{center}
+Số học sinh của lớp đó là bao nhiêu?
+\choice
+{$35$}
+{$38$}
+{\True $40$}
+{$23$}
+\loigiai{
+Số học sinh của lớp đó là $23+15+2=40$.
+}
+\end{ex}
+
+\begin{ex}
+Cho tứ diện $ABCD$. Gọi $E$, $F$ lần lượt là trung điểm của các cạnh $AB$ và $AC$ (Hình vẽ sau). Khẳng định nào sau đây đúng?
+\begin{center}
+\begin{tikzpicture}[scale=0.9,font=\small,line join=round]
+\useasboundingbox (-0.5,-1.5) rectangle (4,2.6);
+\coordinate (B) at (0,0);
+\coordinate (A) at (2.02,2.17);
+\coordinate (C) at (1.13,-1.07);
+\coordinate (D) at (3.52,0);
+\coordinate (E) at ($(A)!0.5!(B)$);
+\coordinate (F) at ($(A)!0.5!(C)$);
+\draw (A)--(B)--(C)--(D)--cycle (A)--(C) (E)--(F);
+\draw[dashed] (B)--(D);
+\foreach \p in {A,B,C,D,E,F} \fill (\p) circle (1pt);
+\node[above] at (A) {$A$};
+\node[left] at (B) {$B$};
+\node[below] at (C) {$C$};
+\node[right] at (D) {$D$};
+\node[above left] at (E) {$E$};
+\node[right] at (F) {$F$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$EF\parallel CD$}
+{$EF\parallel AB$}
+{\True $EF\parallel BC$}
+{$EF\parallel BD$}
+\loigiai{
+Trong tam giác $ABC$, $E$, $F$ lần lượt là trung điểm của $AB$ và $AC$ nên $EF$ là đường trung bình của tam giác $ABC$. Suy ra $EF\parallel BC$.
+}
+\end{ex}
+
+\begin{ex}
+Cho cấp số cộng $(u_n)$ biết $u_1=-1$ và $u_2=4$. Tìm số hạng thứ $8$ của cấp số cộng trên.
+\choice
+{$36$}
+{$8$}
+{\True $34$}
+{$39$}
+\loigiai{
+Công sai của cấp số cộng là $d=u_2-u_1=4-(-1)=5$.\\
+Số hạng thứ $8$ của cấp số cộng là $u_8=u_1+7d=-1+7\cdot 5=34$.
+}
+\end{ex}
+
+\begin{ex}
+Cho $\sin\alpha=\dfrac{1}{4}$. Giá trị của $\cos 2\alpha$ bằng bao nhiêu?
+\choice
+{$\dfrac{15}{16}$}
+{\True $\dfrac{7}{8}$}
+{$-\dfrac{15}{16}$}
+{$-\dfrac{7}{8}$}
+\loigiai{
+Ta có $\cos 2\alpha=1-2\sin^2\alpha=1-2\cdot\left(\dfrac{1}{4}\right)^2=1-\dfrac{1}{8}=\dfrac{7}{8}$.
+}
+\end{ex}
+
+\begin{ex}
+Hàm số nào sau đây gián đoạn tại $x=1$?
+\choice
+{$y=\dfrac{x+4}{2x+1}$}
+{$y=\dfrac{x-1}{x+2}$}
+{\True $y=\dfrac{5x+2}{x-1}$}
+{$y=x^2-3x+5$}
+\loigiai{
+Hàm số $y=\dfrac{5x+2}{x-1}$ có tập xác định $\mathscr{D}=\mathbb{R}\setminus\{1\}$ nên không xác định tại $x=1$. Do đó hàm số gián đoạn tại $x=1$.\\
+Các hàm số ở phương án A, B, D đều xác định tại $x=1$ nên liên tục tại $x=1$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình chóp $S.ABCD$ có đáy là hình bình hành. Gọi $M$, $N$ lần lượt là trung điểm của $SC$ và $SD$ (tham khảo hình vẽ). Mệnh đề nào sau đây là đúng?
+\begin{center}
+\begin{tikzpicture}[scale=0.85,font=\small,line join=round]
+\useasboundingbox (-0.5,-0.5) rectangle (4.6,3.9);
+\coordinate (A) at (0,0);
+\coordinate (B) at (2.75,0);
+\coordinate (C) at (4.08,1.33);
+\coordinate (D) at (1.32,1.33);
+\coordinate (S) at (1.98,3.53);
+\coordinate (M) at ($(S)!0.5!(C)$);
+\coordinate (N) at ($(S)!0.5!(D)$);
+\draw (S)--(A)--(B)--(C)--cycle (S)--(B);
+\draw[dashed] (A)--(D)--(C) (S)--(D) (M)--(N);
+\foreach \p in {A,B,C,D,S,M,N} \fill (\p) circle (1pt);
+\node[above] at (S) {$S$};
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[below right] at (D) {$D$};
+\node[above right] at (M) {$M$};
+\node[below left] at (N) {$N$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$MN\parallel (SBD)$}
+{\True $MN\parallel (SAB)$}
+{$MN\parallel (SAC)$}
+{$MN\parallel (SCD)$}
+\loigiai{
+Trong tam giác $SCD$, $M$, $N$ lần lượt là trung điểm của $SC$ và $SD$ nên $MN\parallel CD$.\\
+Mà $ABCD$ là hình bình hành nên $CD\parallel AB$, suy ra $MN\parallel AB$.\\
+Ta có $\begin{cases}MN\parallel AB\\ AB\subset(SAB)\\ MN\not\subset(SAB)\end{cases}\Rightarrow MN\parallel(SAB)$.
+}
+\end{ex}
+
+\begin{ex}
+Hình chóp tứ giác có tất cả bao nhiêu cạnh?
+\choice
+{\True $8$ cạnh}
+{$10$ cạnh}
+{$4$ cạnh}
+{$6$ cạnh}
+\loigiai{
+Hình chóp tứ giác có $4$ cạnh đáy và $4$ cạnh bên nên có tất cả $8$ cạnh.
+}
+\end{ex}
+
+\begin{ex}
+Giá trị của $\lim\dfrac{n+5}{3n-1}$ bằng bao nhiêu?
+\choice
+{$1$}
+{$+\infty$}
+{\True $\dfrac{1}{3}$}
+{$2$}
+\loigiai{
+Ta có $\lim\dfrac{n+5}{3n-1}=\lim\dfrac{1+\dfrac{5}{n}}{3-\dfrac{1}{n}}=\dfrac{1}{3}$.
+}
+\end{ex}
+
+\begin{ex}
+Cho dãy số $(u_n)$, biết $u_n=4n+1$. Tìm số hạng $u_3$.
+\choice
+{$u_3=-3$}
+{\True $u_3=13$}
+{$u_3=3$}
+{$u_3=-13$}
+\loigiai{
+Ta có $u_3=4\cdot 3+1=13$.
+}
+\end{ex}
+
+\begin{ex}
+Góc $\dfrac{2\pi}{5}$ đổi sang độ bằng bao nhiêu?
+\choice
+{\True $72^\circ$}
+{$36^\circ$}
+{$108^\circ$}
+{$144^\circ$}
+\loigiai{
+Ta có $\dfrac{2\pi}{5}=\dfrac{2\cdot 180^\circ}{5}=72^\circ$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Cho hàm số lượng giác $f(x)=\sin x$. Khi đó, các mệnh đề sau đúng hay sai?
+\choiceTF
+{\True $f\left(\dfrac{\pi}{3}\right)=\dfrac{\sqrt{3}}{2}$}
+{Giá trị nhỏ nhất của hàm số là $1$}
+{\True Phương trình $f(x)=1$ có nghiệm $x=\dfrac{\pi}{2}+k2\pi$, $k\in\mathbb{Z}$}
+{Trong khoảng $(-\pi;\pi)$ phương trình $f(x)=1$ có $2$ nghiệm}
+\loigiai{
+a) Đúng. Ta có $f\left(\dfrac{\pi}{3}\right)=\sin\dfrac{\pi}{3}=\dfrac{\sqrt{3}}{2}$.\\
+b) Sai. Vì $-1\le\sin x\le 1$, $\forall x\in\mathbb{R}$ và $\sin\left(-\dfrac{\pi}{2}\right)=-1$ nên giá trị nhỏ nhất của hàm số là $-1$.\\
+c) Đúng. Ta có $f(x)=1\Leftrightarrow\sin x=1\Leftrightarrow x=\dfrac{\pi}{2}+k2\pi$, $k\in\mathbb{Z}$.\\
+d) Sai. Xét $-\pi<\dfrac{\pi}{2}+k2\pi<\pi\Leftrightarrow-\dfrac{3}{4}<k<\dfrac{1}{4}$. Vì $k\in\mathbb{Z}$ nên $k=0$, suy ra $x=\dfrac{\pi}{2}$.\\
+Vậy phương trình chỉ có $1$ nghiệm trong khoảng $(-\pi;\pi)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang với đáy lớn là $AD$. Gọi $I$, $J$ lần lượt là trung điểm $SA$ và $SD$, $N$ là điểm trên đường chéo $AC$ sao cho $AN=2NC$, $G$ là trọng tâm của tam giác $SAD$. Khi đó, các mệnh đề sau đúng hay sai?
+\choiceTF
+{\True Giao tuyến của hai mặt phẳng $(SBD)$ và $(SAB)$ là $SB$}
+{$BJ$ không có điểm chung với mặt phẳng $(SAC)$}
+{\True $IJ$ song song với $BC$}
+{$GN$ cắt mặt phẳng $(SCD)$}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.8,font=\small,line join=round]
+\useasboundingbox (-0.5,-0.5) rectangle (6.1,5.4);
+\coordinate (A) at (0,0);
+\coordinate (D) at (5.6,0);
+\coordinate (B) at (1,1.1);
+\coordinate (C) at (2.6,1.1);
+\coordinate (S) at (1.6,5);
+\coordinate (I) at ($(S)!0.5!(A)$);
+\coordinate (J) at ($(S)!0.5!(D)$);
+\coordinate (N) at ($(A)!2/3!(C)$);
+\coordinate (G) at ($(A)!2/3!(J)$);
+\coordinate (O) at (intersection of A--C and B--D);
+\coordinate (K) at (intersection of B--J and S--O);
+\draw (S)--(A)--(D)--cycle (S)--(C)--(D) (I)--(J);
+\draw[dashed] (A)--(B)--(C) (S)--(B) (A)--(C) (B)--(D) (B)--(J) (S)--(O) (A)--(J) (G)--(N) (J)--(C);
+\foreach \p in {A,B,C,D,S,I,J,N,G,O,K} \fill (\p) circle (1pt);
+\node[above] at (S) {$S$};
+\node[below left] at (A) {$A$};
+\node[left] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[below right] at (D) {$D$};
+\node[left] at (I) {$I$};
+\node[right] at (J) {$J$};
+\node[below left] at (N) {$N$};
+\node[above] at (G) {$G$};
+\node[below right] at (O) {$O$};
+\node[above left] at (K) {$K$};
+\end{tikzpicture}
+\end{center}
+a) Đúng. Hai mặt phẳng $(SBD)$ và $(SAB)$ có hai điểm chung phân biệt là $S$ và $B$ nên giao tuyến của chúng là đường thẳng $SB$.\\
+b) Sai. Trong mặt phẳng đáy $(ABCD)$, gọi $O=AC\cap BD$. Trong tam giác $SBD$, $O$ thuộc cạnh $BD$ và $J$ là trung điểm $SD$ nên hai đoạn thẳng $BJ$ và $SO$ cắt nhau tại một điểm $K$. Vì $K\in SO\subset(SAC)$ nên $BJ$ có điểm chung với $(SAC)$.\\
+c) Đúng. Trong tam giác $SAD$, $IJ$ là đường trung bình nên $IJ\parallel AD$. Mà $ABCD$ là hình thang có đáy lớn $AD$ nên $BC\parallel AD$. Suy ra $IJ\parallel BC$.\\
+d) Sai. Vì $G$ là trọng tâm tam giác $SAD$ và $J$ là trung điểm của $SD$ nên $\dfrac{AG}{AJ}=\dfrac{2}{3}$. Mặt khác, $AN=2NC\Rightarrow\dfrac{AN}{AC}=\dfrac{2}{3}$.\\
+Trong tam giác $AJC$, ta có $\dfrac{AG}{AJ}=\dfrac{AN}{AC}=\dfrac{2}{3}\Rightarrow GN\parallel JC$.\\
+Vì $JC\subset(SCD)$ và $GN\not\subset(SCD)$ nên $GN\parallel(SCD)$, tức $GN$ không cắt mặt phẳng $(SCD)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $f(x)=\begin{cases}\dfrac{x^2+2x-3}{x-1} & \text{khi } x<1\\ x^3+x-5 & \text{khi } x\ge 1\end{cases}$. Khi đó, các mệnh đề sau đúng hay sai?
+\choiceTF
+{\True $\lim\limits_{x\to 0}f(x)=3$}
+{\True $\lim\limits_{x\to 1^-}f(x)=4$}
+{Hàm số $y=f(x)$ liên tục tại $x=1$}
+{\True Phương trình $f(x)=0$ có ít nhất $1$ nghiệm trên khoảng $(1;2)$}
+\loigiai{
+a) Đúng. Với $x<1$, thay trực tiếp $x=0$ ta có $\lim\limits_{x\to 0}f(x)=\dfrac{0^2+2\cdot 0-3}{0-1}=\dfrac{-3}{-1}=3$.\\
+b) Đúng. Với $x<1$, ta có $f(x)=\dfrac{x^2+2x-3}{x-1}=\dfrac{(x-1)(x+3)}{x-1}=x+3$.\\
+Suy ra $\lim\limits_{x\to 1^-}f(x)=\lim\limits_{x\to 1^-}(x+3)=1+3=4$.\\
+c) Sai. Ta có $\lim\limits_{x\to 1^-}f(x)=4$ và $\lim\limits_{x\to 1^+}f(x)=\lim\limits_{x\to 1^+}\left(x^3+x-5\right)=1^3+1-5=-3$.\\
+Do $\lim\limits_{x\to 1^-}f(x)\ne\lim\limits_{x\to 1^+}f(x)$ nên không tồn tại $\lim\limits_{x\to 1}f(x)$. Vậy hàm số gián đoạn tại $x=1$.\\
+d) Đúng. Trên đoạn $[1;2]$, ta có $f(x)=x^3+x-5$ là hàm đa thức nên liên tục trên $[1;2]$.\\
+Ta có $f(1)=-3$ và $f(2)=2^3+2-5=5$. Suy ra $f(1)\cdot f(2)=(-3)\cdot 5=-15<0$.\\
+Do đó phương trình $f(x)=0$ có ít nhất $1$ nghiệm trên khoảng $(1;2)$.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Cho cấp số nhân có số hạng đầu là $\dfrac{1}{2}$ và số hạng thứ hai là $1$. Tìm số hạng thứ mười của cấp số nhân.
+\shortans{256}
+\loigiai{
+Gọi $u_1$ là số hạng đầu và $q$ là công bội của cấp số nhân.\\
+Ta có $u_1=\dfrac{1}{2}$ và $u_2=1\Rightarrow q=\dfrac{u_2}{u_1}=\dfrac{1}{\frac{1}{2}}=2$.\\
+Số hạng thứ mười của cấp số nhân là $u_{10}=u_1\cdot q^9=\dfrac{1}{2}\cdot 2^9=2^8=256$.
+}
+\end{ex}
+
+\begin{ex}
+Công ty bất động sản Thăng Long Group khảo sát $500$ khách hàng về mức giá căn hộ phù hợp với nhu cầu mua để chuẩn bị cho dự án sắp tới. Kết quả được ghi lại ở bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Mức giá (triệu đồng/m$^2$) & $[10;14)$ & $[14;18)$ & $[18;22)$ & $[22;26)$ & $[26;30)$ \\
+\hline
+Số khách hàng & $75$ & $105$ & $179$ & $96$ & $45$ \\
+\hline
+\end{tabular}
+\end{center}
+Hãy ước lượng mức giá (đơn vị: triệu đồng/m$^2$) được nhiều khách hàng lựa chọn nhất \textit{(làm tròn kết quả đến hàng phần mười)}.
+\shortans{19,9}
+\loigiai{
+Mức giá được nhiều khách hàng lựa chọn nhất là mốt của mẫu số liệu ghép nhóm.\\
+Nhóm chứa mốt là nhóm $[18;22)$ vì có tần số lớn nhất là $179$.\\
+Ta có $L=18$, $h=22-18=4$, tần số nhóm chứa mốt $n_3=179$, tần số nhóm trước $n_2=105$, tần số nhóm sau $n_4=96$.\\
+Mốt của mẫu số liệu là
+$M_o=18+\dfrac{179-105}{(179-105)+(179-96)}\cdot 4=18+\dfrac{74}{74+83}\cdot 4=18+\dfrac{296}{157}\approx 19{,}9$.\\
+Vậy mức giá được nhiều khách hàng lựa chọn nhất là khoảng $19{,}9$ triệu đồng/m$^2$.
+}
+\end{ex}
+
+\PhanIV
+
+\begin{ex}
+Giải phương trình lượng giác sau: $\sin 2x=\dfrac{\sqrt{3}}{2}$.
+\loigiai{
+Ta có $\sin 2x=\dfrac{\sqrt{3}}{2}\Leftrightarrow\sin 2x=\sin\dfrac{\pi}{3}\Leftrightarrow\left[\begin{aligned}&2x=\dfrac{\pi}{3}+k2\pi\\&2x=\pi-\dfrac{\pi}{3}+k2\pi\end{aligned}\right.\Leftrightarrow\left[\begin{aligned}&x=\dfrac{\pi}{6}+k\pi\\&x=\dfrac{\pi}{3}+k\pi\end{aligned}\right.\quad(k\in\mathbb{Z})$.\\
+Vậy phương trình có các họ nghiệm là $x=\dfrac{\pi}{6}+k\pi$ và $x=\dfrac{\pi}{3}+k\pi$ $(k\in\mathbb{Z})$.
+}
+\end{ex}
+
+\begin{ex}
+Một rạp hát có $20$ hàng ghế. Hàng thứ nhất có $20$ ghế, số ghế ở các hàng sau đều hơn số ghế ngay trước đó $4$ ghế. Cho biết rạp hát đã bán hết vé với giá mỗi vé là $60$ nghìn đồng. Tính tổng số tiền vé thu được của rạp hát.
+\loigiai{
+Số ghế của mỗi hàng lập thành một cấp số cộng có $u_1=20$ và công sai $d=4$.\\
+Rạp hát có $20$ hàng ghế nên tổng số ghế của rạp hát là tổng $20$ số hạng đầu của cấp số cộng:
+$S_{20}=\dfrac{20}{2}\cdot\left[2u_1+(20-1)d\right]=10\cdot(2\cdot 20+19\cdot 4)=1\,160$ (ghế).\\
+Vì rạp hát bán hết vé với giá $60\,000$ đồng/vé nên tổng số tiền vé thu được là
+$1\,160\cdot 60\,000=69\,600\,000$ (đồng).
+}
+\end{ex}
+
+\begin{ex}
+Cho lăng trụ tam giác $ABC.A'B'C'$ có $I,K,G$ lần lượt là trọng tâm các tam giác $ABC$, $A'B'C'$, $ACC'$. Chứng minh $(IKG)\parallel(BCC'B')$.
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.8,font=\small,line join=round]
+\useasboundingbox (-0.6,-2.1) rectangle (5.6,4.3);
+\coordinate (A) at (0,0);
+\coordinate (B) at (1.67,-1.65);
+\coordinate (C) at (4.45,0);
+\coordinate (A') at (0.55,3.88);
+\coordinate (B') at (2.22,2.23);
+\coordinate (C') at (5,3.88);
+\coordinate (M) at ($(B)!0.5!(C)$);
+\coordinate (M') at ($(B')!0.5!(C')$);
+\coordinate (N) at ($(C)!0.5!(C')$);
+\coordinate (I) at ($(A)!2/3!(M)$);
+\coordinate (K) at ($(A')!2/3!(M')$);
+\coordinate (G) at ($(A)!2/3!(N)$);
+\draw (A)--(B)--(C)--(C')--(A')--cycle (A')--(B')--(C') (B)--(B') (A')--(M') (M)--(M') (M)--(N);
+\draw[dashed] (A)--(C) (A)--(M) (A)--(N) (I)--(K) (I)--(G) (K)--(G);
+\foreach \p in {A,B,C,A',B',C',M,M',N,I,K,G} \fill (\p) circle (1pt);
+\node[left] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[above left] at (A') {$A'$};
+\node[above left] at (B') {$B'$};
+\node[above right] at (C') {$C'$};
+\node[below right] at (M) {$M$};
+\node[above] at (M') {$M'$};
+\node[right] at (N) {$N$};
+\node[below] at (I) {$I$};
+\node[above] at (K) {$K$};
+\node[above right] at (G) {$G$};
+\end{tikzpicture}
+\end{center}
+Gọi $M,M',N$ lần lượt là trung điểm của $BC$, $B'C'$, $CC'$.\\
+Vì $I$, $G$ lần lượt là trọng tâm tam giác $ABC$ và $ACC'$ nên trong tam giác $AMN$ ta có $\dfrac{AI}{AM}=\dfrac{AG}{AN}=\dfrac{2}{3}\Rightarrow IG\parallel MN$ (định lí Thalès đảo).\\
+Mà $M\in BC$, $N\in CC'$ nên $MN\subset(BCC'B')$ và $IG\not\subset(BCC'B')$, do đó $IG\parallel(BCC'B')$.\\
+Lại có $ABC.A'B'C'$ là hình lăng trụ nên $AA'M'M$ là hình bình hành ($AM\parallel A'M'$ và $AM=A'M'$). Vì $I$, $K$ lần lượt là trọng tâm các tam giác $ABC$, $A'B'C'$ nên $IM=\dfrac{1}{3}AM=\dfrac{1}{3}A'M'=KM'$ và $IM\parallel KM'$. Suy ra $IKM'M$ là hình bình hành, do đó $IK\parallel MM'$. Mà $MM'\subset(BCC'B')$ và $IK\not\subset(BCC'B')$ nên $IK\parallel(BCC'B')$.\\
+Ta có $\begin{cases}IG\parallel(BCC'B')\\ IK\parallel(BCC'B')\\ IG\cap IK=I,\ IG,IK\subset(IKG)\end{cases}\Rightarrow(IKG)\parallel(BCC'B')$.
+}
+\end{ex}

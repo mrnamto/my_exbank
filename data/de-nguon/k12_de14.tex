@@ -1,0 +1,437 @@
+% Nguon: So GD&DT An Giang - Cum so 09 - De so 01 - De on hoc ki I, nam hoc 2026-2027, mon Toan lop 12, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+\immini[0.6]{
+Cho hàm số $y=ax^3+bx^2+cx+d\ (a,b,c,d\in\mathbb{R})$ có đồ thị như hình vẽ bên. Số điểm cực trị của hàm số này là
+\choice
+{$0$}
+{\True $2$}
+{$1$}
+{$3$}
+}{
+\begin{tikzpicture}[scale=1,line join=round,font=\scriptsize]
+\useasboundingbox (-1,-1.3) rectangle (2.4,1.4);
+\draw[->] (-0.8,0)--(2.3,0) node[below] {$x$};
+\draw[->] (0,-1.25)--(0,1.35) node[left] {$y$};
+\fill (0,0) circle (1pt);
+\node[below left] at (0,0) {$O$};
+\draw[red,thick,smooth,samples=100,domain=-0.75:2.05] plot (\x,{-\x*\x*\x+2.1*\x*\x-0.8});
+\end{tikzpicture}
+}
+\loigiai{
+Đồ thị có hai điểm cực trị (một điểm cực tiểu, một điểm cực đại) nên hàm số có $2$ điểm cực trị.
+}
+\end{ex}
+
+\begin{ex}
+Hàm số nào dưới đây đồng biến trên khoảng $(-\infty;+\infty)$?
+\choice
+{$y=\dfrac{x-1}{x-2}$}
+{$y=-x^3-3x$}
+{\True $y=x^3+x$}
+{$y=\dfrac{x+1}{x+3}$}
+\loigiai{
+Hàm số $y=x^3+x$ có $y'=3x^2+1>0,\ \forall x\in\mathbb{R}$ nên đồng biến trên $(-\infty;+\infty)$.\\
+Các hàm phân thức không xác định trên $\mathbb{R}$; hàm $y=-x^3-3x$ có $y'=-3x^2-3<0$ nên nghịch biến.
+}
+\end{ex}
+
+\begin{ex}
+Tìm giá trị lớn nhất $M$ của hàm số $y=\dfrac{3x-1}{x-3}$ trên đoạn $[0;2]$.
+\choice
+{$M=5$}
+{$M=-5$}
+{\True $M=\dfrac{1}{3}$}
+{$M=-\dfrac{1}{3}$}
+\loigiai{
+$y'=\dfrac{-8}{(x-3)^2}<0,\ \forall x\in[0;2]$ nên hàm số nghịch biến trên $[0;2]$.\\
+Do đó $M=y(0)=\dfrac{1}{3}$.
+}
+\end{ex}
+
+\begin{ex}
+Tiệm cận ngang của đồ thị hàm số $y=\dfrac{x-2}{x+1}$ là
+\choice
+{$y=-2$}
+{\True $y=1$}
+{$x=-1$}
+{$x=2$}
+\loigiai{
+$\lim\limits_{x\to\pm\infty}\dfrac{x-2}{x+1}=1$ nên tiệm cận ngang là $y=1$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Đồ thị của hàm số nào dưới đây có dạng như đường cong trong hình bên?
+\choice
+{\True $y=x^3-3x$}
+{$y=-x^3+3x$}
+{$y=x^3-3x^2+1$}
+{$y=-x^3+3x^2$}
+}{
+\begin{tikzpicture}[scale=0.7,line join=round,font=\scriptsize]
+\useasboundingbox (-2.4,-2.6) rectangle (2.6,2.6);
+\draw[->] (-2.3,0)--(2.5,0) node[below] {$x$};
+\draw[->] (0,-2.5)--(0,2.5) node[right] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[thick,smooth,samples=100,domain=-2.05:2.05] plot (\x,{\x*\x*\x-3*\x});
+\end{tikzpicture}
+}
+\loigiai{
+Đồ thị đi qua gốc $O$, nhánh bên phải đi lên nên hệ số $a>0$; có điểm cực đại bên trái trục tung và điểm cực tiểu bên phải trục tung.\\
+Loại B, D (vì $a<0$), loại C (vì đồ thị không qua $O$). Hàm số $y=x^3-3x$ có $y'=3x^2-3=0\Leftrightarrow x=\pm1$, cực đại tại $x=-1$, cực tiểu tại $x=1$, thỏa mãn.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình hộp $ABCD.A'B'C'D'$. Mệnh đề nào sau đây \textbf{\textit{đúng}}?
+\begin{center}
+\begin{tikzpicture}[scale=0.9,line join=round,font=\scriptsize]
+\useasboundingbox (-0.6,-0.1) rectangle (3.9,3.3);
+\coordinate (A) at (1,3);
+\coordinate (D) at (3.4,3);
+\coordinate (B) at (0.3,2.5);
+\coordinate (C) at (2.7,2.5);
+\coordinate (A') at (0.6,0.7);
+\coordinate (D') at (3,0.7);
+\coordinate (B') at (-0.1,0.2);
+\coordinate (C') at (2.3,0.2);
+\draw (A)--(B)--(C)--(D)--cycle;
+\draw (B)--(B')--(C')--(D')--(D) (C)--(C');
+\draw[dashed] (A)--(A') (B')--(A')--(D');
+\foreach \p/\v in {A/above,B/left,C/above,D/right,A'/above right,B'/below,C'/below,D'/right}
+\fill[blue] (\p) circle (1.2pt) node[\v] {$\p$};
+\end{tikzpicture}
+\end{center}
+\choice
+{\True $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}$}
+{$\overrightarrow{AB}+\overrightarrow{AC}+\overrightarrow{AA'}=\overrightarrow{AD}$}
+{$\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AC}=\overrightarrow{AC'}$}
+{$\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AC'}=\overrightarrow{AC}$}
+\loigiai{
+Theo quy tắc hình hộp: $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho hai vectơ $\vec{u}=(-1;5;0)$ và $\vec{v}=(1;-5;-3)$, tọa độ của vectơ $\vec{u}+\vec{v}$ là
+\choice
+{$(2;-10;3)$}
+{$(2;10;3)$}
+{\True $(0;0;-3)$}
+{$(2;0;3)$}
+\loigiai{
+$\vec{u}+\vec{v}=(-1+1;5-5;0-3)=(0;0;-3)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $M(2;-2;1)$ trên mặt phẳng $(Oxy)$ có tọa độ là
+\choice
+{$(2;0;1)$}
+{\True $(2;-2;0)$}
+{$(0;-2;1)$}
+{$(0;0;1)$}
+\loigiai{
+Hình chiếu vuông góc của $M(x;y;z)$ trên $(Oxy)$ là $(x;y;0)$, nên là $(2;-2;0)$.
+}
+\end{ex}
+
+\begin{ex}
+Giáo viên chủ nhiệm thống kê chiều cao (đơn vị cm) của các bạn học sinh nữ của lớp 12A ở bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Chiều cao & $[150;155)$ & $[155;160)$ & $[160;165)$ & $[165;170)$ & $[170;175)$ \\\hline
+Số học sinh & $2$ & $4$ & $10$ & $0$ & $1$ \\\hline
+\end{tabular}
+\end{center}
+Xác định khoảng biến thiên của chiều cao của các bạn học sinh nữ lớp 12A.
+\choice
+{$20$}
+{$10$}
+{$5$}
+{\True $25$}
+\loigiai{
+Nhóm đầu tiên có tần số khác $0$ là $[150;155)$, nhóm cuối cùng có tần số khác $0$ là $[170;175)$.\\
+Khoảng biến thiên $R=175-150=25$.
+}
+\end{ex}
+
+\begin{ex}
+Bảng sau thống kê cân nặng của $50$ quả xoài Thanh Ca được lựa chọn ngẫu nhiên sau khi thu hoạch ở một nông trường
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Cân nặng (g) & $[250;290)$ & $[290;330)$ & $[330;370)$ & $[370;410)$ & $[410;450)$ \\\hline
+Số quả xoài & $3$ & $13$ & $18$ & $11$ & $5$ \\\hline
+\end{tabular}
+\end{center}
+Nhóm chứa Mốt của mẫu số liệu ghép nhóm trên là
+\choice
+{\True $[330;370)$}
+{$[290;330)$}
+{$[370;410)$}
+{$[250;290)$}
+\loigiai{
+Nhóm $[330;370)$ có tần số lớn nhất ($18$) nên là nhóm chứa mốt.
+}
+\end{ex}
+
+\begin{ex}
+Khảo sát thời gian tự học bài ở nhà của học sinh khối 9 ở trường X, ta thu được bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Thời gian(phút) & $[0;30)$ & $[30;60)$ & $[60;90)$ & $[90;120)$ & $[120;150)$ \\\hline
+Số học sinh & $9$ & $10$ & $9$ & $15$ & $7$ \\\hline
+\end{tabular}
+\end{center}
+Phương sai của mẫu số liệu ghép nhóm là
+\choice
+{$1602$}
+{\True $1601{,}64$}
+{$1601{,}9$}
+{$1603$}
+\loigiai{
+Giá trị đại diện các nhóm: $15$; $45$; $75$; $105$; $135$. Cỡ mẫu $n=50$.\\
+$\overline{x}=\dfrac{9\cdot15+10\cdot45+9\cdot75+15\cdot105+7\cdot135}{50}=75{,}6$.\\
+$s^2=\dfrac{9\cdot15^2+10\cdot45^2+9\cdot75^2+15\cdot105^2+7\cdot135^2}{50}-75{,}6^2=7317-5715{,}36=1601{,}64$.
+}
+\end{ex}
+
+\begin{ex}
+Trong 30 ngày, một nhà đầu tư đã theo dõi giá cổ phiếu của hai công ty G và H vào phiên mở cửa mỗi ngày. Thông tin được ghi lại ở hai bảng dưới đây:
+\begin{center}
+\textit{Giá cổ phiếu của công ty G}\\[2pt]
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Giá (nghìn đồng)} & $[50;52)$ & $[52;54)$ & $[54;56)$ & $[56;58)$ & $[58;60)$ \\\hline
+\textbf{Tần số} & $3$ & $7$ & $9$ & $8$ & $3$ \\\hline
+\end{tabular}\\[6pt]
+\textit{Giá cổ phiếu của công ty H}\\[2pt]
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Giá (nghìn đồng)} & $[40;42)$ & $[42;44)$ & $[44;46)$ & $[46;48)$ & $[48;50)$ \\\hline
+\textbf{Tần số} & $6$ & $7$ & $5$ & $7$ & $5$ \\\hline
+\end{tabular}
+\end{center}
+Chọn câu trả lời đúng nhất biết độ lệch chuẩn càng cao thì tỷ lệ rủi ro càng lớn:
+\choice
+{Công ty G rủi ro hơn}
+{\True Công ty H rủi ro hơn}
+{Cả hai đều rủi ro như nhau}
+{Cả hai công ty đều không rủi ro}
+\loigiai{
+Công ty G: giá trị đại diện $51;53;55;57;59$, $\overline{x}_G=\dfrac{826}{15}$, $s_G^2=\dfrac{1169}{225}\approx5{,}20$, $s_G\approx2{,}28$.\\
+Công ty H: giá trị đại diện $41;43;45;47;49$, $\overline{x}_H=\dfrac{673}{15}$, $s_H^2=\dfrac{1736}{225}\approx7{,}72$, $s_H\approx2{,}78$.\\
+Vì $s_H>s_G$ nên công ty H rủi ro hơn.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Cho hàm số $y=f(x)$ liên tục trên đoạn $[-1;3]$ và có đồ thị như hình vẽ
+\begin{center}
+\begin{tikzpicture}[scale=0.6,line join=round,font=\scriptsize]
+\useasboundingbox (-1.8,-2.8) rectangle (4.2,3.9);
+\draw[->] (-1.7,0)--(4,0) node[below] {$x$};
+\draw[->] (0,-2.7)--(0,3.8) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[dashed] (-1,0)--(-1,1)--(0,1) (2,0)--(2,-2)--(0,-2) (0,3)--(3,3)--(3,0);
+\node[below left] at (-1,0) {$-1$};
+\node[above] at (2,0) {$2$};
+\node[below right] at (3,0) {$3$};
+\node[right] at (0,1) {$1$};
+\node[above left] at (0,2) {$2$};
+\node[left] at (0,3) {$3$};
+\node[left] at (0,-2) {$-2$};
+\draw[thick,smooth,samples=60,domain=-1:2] plot (\x,{2-\x*\x});
+\draw[thick] (2,-2)--(3,3);
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Hàm số $y=f(x)$ đạt cực đại tại điểm $x=0$}
+{Hàm số $y=f(x)$ đồng biến trên khoảng $(-1;2)$}
+{Giá trị lớn nhất của hàm số $y=f(x)$ trên đoạn $[-1;3]$ bằng $2$}
+{\True Tổng giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y=f(x)$ trên đoạn $[-1;3]$ bằng $1$}
+\loigiai{
+a) Đúng. Qua $x=0$, đồ thị đi lên rồi đi xuống nên hàm số đạt cực đại tại $x=0$.\\
+b) Sai. Hàm số nghịch biến trên khoảng $(0;2)$.\\
+c) Sai. Trên $[-1;3]$, giá trị lớn nhất là $f(3)=3$.\\
+d) Đúng. $\max\limits_{[-1;3]}f(x)=3$, $\min\limits_{[-1;3]}f(x)=f(2)=-2$; tổng bằng $3+(-2)=1$.
+}
+\end{ex}
+
+\begin{ex}
+Một xưởng sản xuất ước tính tổng chi phí (tính theo triệu đồng) để sản xuất $x$ tấn sản phẩm trong một ngày ($x>0$) được cho bởi công thức $C(x)=x^2+4x+36$. Khi đó, chi phí trung bình cho mỗi tấn sản phẩm được mô hình hóa bởi hàm số $f(x)=\dfrac{x^2+4x+36}{x}$ với $x\in(0;+\infty)$.
+\choiceTF
+{\True Đồ thị hàm số $y=f(x)$ có đường tiệm cận đứng là $x=0$}
+{Hàm số $y=f(x)$ đồng biến trên khoảng $(0;6)$}
+{\True Chi phí trung bình thấp nhất để sản xuất mỗi tấn sản phẩm là $16$ triệu đồng}
+{Giả sử giá bán mỗi tấn sản phẩm (tính theo triệu đồng) phụ thuộc vào sản lượng $x$ theo công thức $p(x)=34-2x$ ($0<x<17$). Khi bán hết sản phẩm, lợi nhuận lớn nhất mà xưởng thu được trong một ngày là $42$ triệu đồng}
+\loigiai{
+Ta có $f(x)=x+4+\dfrac{36}{x}$, $f'(x)=1-\dfrac{36}{x^2}=\dfrac{x^2-36}{x^2}$.\\
+a) Đúng. $\lim\limits_{x\to0^+}f(x)=+\infty$ nên $x=0$ là tiệm cận đứng.\\
+b) Sai. Với $0<x<6$ thì $f'(x)<0$ nên hàm số nghịch biến trên $(0;6)$.\\
+c) Đúng. $f'(x)=0\Leftrightarrow x=6$; $f$ nghịch biến trên $(0;6)$, đồng biến trên $(6;+\infty)$ nên $\min\limits_{(0;+\infty)}f(x)=f(6)=16$.\\
+d) Sai. Lợi nhuận $L(x)=x(34-2x)-(x^2+4x+36)=-3x^2+30x-36$ với $0<x<17$.\\
+$L'(x)=-6x+30=0\Leftrightarrow x=5$; lợi nhuận lớn nhất là $L(5)=39$ triệu đồng.
+}
+\end{ex}
+
+\begin{ex}
+Trong một căn phòng dạng hình hộp chữ nhật với chiều dài 10 m, rộng 6 m và cao 4 m có 2 cây quạt treo tường. Cây quạt $A$ treo chính giữa bức tường \textit{10 m} và cách trần \textit{1 m}, cây quạt $B$ treo chính giữa bức tường \textit{6 m} và cách trần \textit{2 m}. Chọn hệ trục tọa độ $Oxyz$ như hình vẽ minh họa (đơn vị: mét), trong đó gốc $O$ đặt ở góc giao của nền nhà với bức tường \textit{10 m} (dọc theo trục $Ox$) và bức tường \textit{6 m} (dọc theo trục $Oy$), trục $Oz$ hướng thẳng đứng lên trần nhà.
+\begin{center}
+\begin{tikzpicture}[scale=0.32,line join=round,font=\scriptsize]
+\useasboundingbox (-5,-4) rectangle (8.5,6);
+% Ox cheo xuong trai, Oy sang phai, Oz len tren; 1 don vi x = (-0.45,-0.35)
+\coordinate (O) at (0,0);
+\coordinate (X) at (-4.5,-3.5);   % (10;0;0)
+\coordinate (Y) at (6,0);         % (0;6;0)
+\coordinate (Z) at (0,4);         % (0;0;4)
+\coordinate (XZ) at (-4.5,0.5);   % (10;0;4)
+\coordinate (YZ) at (6,4);        % (0;6;4)
+\coordinate (XY) at (1.5,-3.5);   % (10;6;0)
+\fill[gray!10] (O)--(X)--(XZ)--(Z)--cycle;
+\fill[gray!20] (O)--(Y)--(YZ)--(Z)--cycle;
+\draw[gray] (X)--(XZ)--(Z)--(YZ)--(Y);
+\draw[gray,dashed] (X)--(XY)--(Y);
+\draw[->,thick] (O)--(-5,-3.9) node[left] {$x$};
+\draw[->,thick] (O)--(7.5,0) node[right] {$y$};
+\draw[->,thick] (O)--(0,5.5) node[left] {$z$};
+\node[below right] at (O) {$O$};
+\draw[red] (-0.4,-0.6)--node[below right] {10 m} (-4.9,-4.1);
+% A(5;0;3), B(0;3;2)
+\fill[orange] (-2.25,1.25) circle (5pt) node[left] {$A$};
+\fill[green!50!black] (3,2) circle (5pt) node[above] {$B$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Tọa độ cây quạt $A$ là $(5;0;3)$}
+{\True Tọa độ cây quạt $B$ là $(0;3;2)$}
+{\True Khoảng cách từ cây quạt $B$ đến gốc tọa độ $O$ bằng $\sqrt{13}\,(m)$}
+{Khoảng cách giữa hai cây quạt bằng \textit{5 m}}
+\loigiai{
+Bức tường \textit{10 m} nằm trong mặt phẳng $(Oxz)$, bức tường \textit{6 m} nằm trong mặt phẳng $(Oyz)$, trần nhà có cao độ $z=4$.\\
+a) Đúng. $A$ ở chính giữa tường 10 m nên $x=5$, $y=0$, cách trần 1 m nên $z=4-1=3$. Vậy $A(5;0;3)$.\\
+b) Đúng. $B$ ở chính giữa tường 6 m nên $x=0$, $y=3$, cách trần 2 m nên $z=4-2=2$. Vậy $B(0;3;2)$.\\
+c) Đúng. $OB=\sqrt{0^2+3^2+2^2}=\sqrt{13}$ (m).\\
+d) Sai. $AB=\sqrt{(0-5)^2+(3-0)^2+(2-3)^2}=\sqrt{35}\approx5{,}92$ (m).
+}
+\end{ex}
+
+\begin{ex}
+Thống kê tiền điện sinh hoạt hàng tháng (đơn vị: trăm nghìn đồng) của 40 hộ gia đình tại một khu dân cư trong tháng vừa qua, ta thu được bảng tần số ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+\textbf{Nhóm tiền điện (trăm nghìn đồng)} & $[4;6)$ & $[6;8)$ & $[8;10)$ & $[10;12)$ & $[12;14)$ \\\hline
+\textbf{Số hộ gia đình} & $5$ & $12$ & $13$ & $7$ & $3$ \\\hline
+\end{tabular}
+\end{center}
+\choiceTF
+{\True Khoảng biến thiên của mẫu số liệu ghép nhóm trên là R = 10 (tức 1000000 đồng)}
+{Nhóm chứa trung vị của mẫu số liệu ghép nhóm là $[6;8)$}
+{\True Trung vị của mẫu số liệu ghép nhóm trên bằng $\dfrac{110}{13}$ (trăm nghìn đồng)}
+{\True Phương sai của mẫu số liệu ghép nhóm trên là $s^2=4{,}8975$}
+\loigiai{
+Cỡ mẫu $n=40$. Tần số tích lũy: $5$; $17$; $30$; $37$; $40$.\\
+a) Đúng. $R=14-4=10$ (trăm nghìn đồng), tức $1\,000\,000$ đồng.\\
+b) Sai. $\dfrac{n}{2}=20$, mà $17<20\le30$ nên nhóm chứa trung vị là $[8;10)$.\\
+c) Đúng. $M_e=8+\dfrac{20-17}{13}\cdot2=\dfrac{110}{13}$.\\
+d) Đúng. Giá trị đại diện: $5$; $7$; $9$; $11$; $13$. $\overline{x}=\dfrac{5\cdot5+12\cdot7+13\cdot9+7\cdot11+3\cdot13}{40}=8{,}55$.\\
+$s^2=\dfrac{5\cdot5^2+12\cdot7^2+13\cdot9^2+7\cdot11^2+3\cdot13^2}{40}-8{,}55^2=78-73{,}1025=4{,}8975$.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Cô Hà thống kê đường kính thân gỗ của một số cây xoan đào 6 năm tuổi được trồng tại một lâm trường như bảng sau.
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Đường kính (cm) & $[40;45)$ & $[45;50)$ & $[50;55)$ & $[55;60)$ & $[60;65)$ \\\hline
+Tần số & $5$ & $20$ & $18$ & $7$ & $3$ \\\hline
+\end{tabular}
+\end{center}
+Hãy xác định khoảng tứ phân vị của mẫu số liệu ghép nhóm trên \textit{(kết quả làm tròn kết quả cuối cùng đến hàng phần trăm)}.
+\shortans{7,03}
+\loigiai{
+Cỡ mẫu $n=53$. Tần số tích lũy: $5$; $25$; $43$; $50$; $53$.\\
+$\dfrac{n}{4}=13{,}25$ nên $Q_1$ thuộc nhóm $[45;50)$: $Q_1=45+\dfrac{13{,}25-5}{20}\cdot5=\dfrac{753}{16}$.\\
+$\dfrac{3n}{4}=39{,}75$ nên $Q_3$ thuộc nhóm $[50;55)$: $Q_3=50+\dfrac{39{,}75-25}{18}\cdot5=\dfrac{3895}{72}$.\\
+$\Delta_Q=Q_3-Q_1=\dfrac{3895}{72}-\dfrac{753}{16}=\dfrac{1013}{144}\approx7{,}03$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian, chọn hệ trục tọa độ $Oxyz$ cho trước, đơn vị trên mỗi trục là kilômét. Radar phát hiện một máy bay di chuyển với vận tốc và hướng không đổi từ điểm $M(1000;600;14)$ đến điểm $N$ trong 30 phút. Nếu máy bay tiếp tục giữ nguyên vận tốc và hướng bay thì sau 10 phút tiếp theo máy bay ở vị trí điểm $Q(1400;800;16)$. Biết $N(a;b;c)$, hãy tính giá trị của biểu thức $P=a+b+2c$.
+\shortans{2081}
+\loigiai{
+Vận tốc và hướng không đổi nên $\overrightarrow{MN}=3\overrightarrow{NQ}$, suy ra $\overrightarrow{MQ}=4\overrightarrow{NQ}$, hay $N=\dfrac{M+3Q}{4}$.\\
+$a=\dfrac{1000+3\cdot1400}{4}=1300$, $b=\dfrac{600+3\cdot800}{4}=750$, $c=\dfrac{14+3\cdot16}{4}=15{,}5$.\\
+$P=1300+750+2\cdot15{,}5=2081$.
+}
+\end{ex}
+
+\begin{ex}
+Một tấm tôn hình chữ nhật có chiều dài $40cm$ và chiều rộng $25cm$. Người ta cắt bỏ ở bốn góc của tấm tôn bốn hình vuông bằng nhau rồi gấp các mép lên để tạo thành một chiếc hộp không nắp. Hỏi cạnh của hình vuông được cắt bỏ bằng bao nhiêu centimét để thể tích của chiếc hộp lớn nhất?
+\shortans{5}
+\loigiai{
+Gọi cạnh hình vuông cắt bỏ là $x$ (cm), $0<x<12{,}5$.\\
+Thể tích hộp $V(x)=x(40-2x)(25-2x)=4x^3-130x^2+1000x$.\\
+$V'(x)=12x^2-260x+1000=0\Leftrightarrow 3x^2-65x+250=0\Leftrightarrow x=5$ hoặc $x=\dfrac{50}{3}$ (loại).\\
+$V'(x)>0$ trên $(0;5)$, $V'(x)<0$ trên $(5;12{,}5)$ nên $V$ lớn nhất khi $x=5$ cm.
+}
+\end{ex}
+
+\begin{ex}
+Một cửa hàng điện máy trung bình bán được 60 chiếc máy giặt mỗi tháng với giá 8 triệu đồng một chiếc. Qua khảo sát thị trường, cửa hàng ước tính rằng nếu cứ giảm giá bán mỗi chiếc máy giặt 500 nghìn đồng thì số lượng máy giặt bán ra tăng thêm 5 chiếc mỗi tháng. Giả sử số lượng máy giặt bán ra phụ thuộc tuyến tính vào mức giảm giá. Hỏi cửa hàng nên giảm giá bán mỗi chiếc máy giặt bao nhiêu triệu đồng để doanh thu hằng tháng đạt giá trị lớn nhất?
+\shortans{1}
+\loigiai{
+Gọi mức giảm giá là $x$ (triệu đồng), $0\le x<8$. Mỗi lần giảm $0{,}5$ triệu thì bán thêm $5$ chiếc nên số máy bán ra là $60+10x$.\\
+Doanh thu $R(x)=(8-x)(60+10x)=-10x^2+20x+480$.\\
+$R'(x)=-20x+20=0\Leftrightarrow x=1$; $R$ đạt giá trị lớn nhất bằng $490$ triệu đồng khi $x=1$.\\
+Vậy cửa hàng nên giảm giá $1$ triệu đồng mỗi chiếc.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Ba lực $\overrightarrow{F_1}$, $\overrightarrow{F_2}$, $\overrightarrow{F_3}$ cùng tác động vào một chất điểm có phương đôi một vuông góc với nhau và có độ lớn lần lượt là $6$ N; $8$ N; $24$ N (tham khảo hình vẽ).\\
+Tính độ lớn hợp lực $\vec{F}$ của ba lực đã cho (đơn vị: Newton).
+}{
+\begin{tikzpicture}[scale=0.8,line join=round,font=\scriptsize]
+\useasboundingbox (-1.8,-1.5) rectangle (1.9,1.4);
+\draw[->,thick] (0,0)--(0,1.3);
+\draw[->,thick] (0,0)--(1.8,0);
+\draw[->,thick] (0,0)--(-1.6,-1.3);
+\draw (0,0.15)--(0.15,0.15)--(0.15,0)--(0.05,-0.08)--(-0.1,-0.08)--(-0.1,0.07)--(0,0.15);
+\node[left] at (0,0.7) {$\overrightarrow{F_1}$};
+\node[above] at (1.1,0) {$\overrightarrow{F_2}$};
+\node[above left] at (-0.8,-0.65) {$\overrightarrow{F_3}$};
+\end{tikzpicture}
+}
+\shortans{26}
+\loigiai{
+Ba lực có phương đôi một vuông góc nên hợp lực $\vec{F}=\overrightarrow{F_1}+\overrightarrow{F_2}+\overrightarrow{F_3}$ là đường chéo của hình hộp chữ nhật có ba cạnh $6$; $8$; $24$.\\
+$|\vec{F}|=\sqrt{6^2+8^2+24^2}=\sqrt{676}=26$ (N).
+}
+\end{ex}
+
+\begin{ex}
+Hai chiếc khinh khí cầu cùng bay lên tại một địa điểm. Sau một thời gian bay, chiếc khinh khí cầu thứ nhất cách điểm xuất phát về phía Đông $100\,(km)$ và về phía Nam $80\,(km)$, đồng thời cách mặt đất $1\,(km)$. Chiếc khinh khí cầu thứ hai cách điểm xuất phát về phía Bắc $70\,(km)$ và về phía Tây $60\,(km)$, đồng thời cách mặt đất $0{,}8\,(km)$. Xác định khoảng cách giữa chiếc khinh khí cầu thứ nhất và chiếc khinh khí cầu thứ hai (làm tròn đến hàng đơn vị).
+\shortans{219}
+\loigiai{
+Chọn hệ trục $Oxyz$ với $O$ là điểm xuất phát, tia $Ox$ hướng Đông, tia $Oy$ hướng Bắc, tia $Oz$ hướng lên trên (đơn vị km).\\
+Khinh khí cầu thứ nhất ở $A(100;-80;1)$, khinh khí cầu thứ hai ở $B(-60;70;0{,}8)$.\\
+$AB=\sqrt{(-160)^2+150^2+(-0{,}2)^2}=\sqrt{48100{,}04}\approx219$ (km).
+}
+\end{ex}

@@ -1,0 +1,422 @@
+% Nguon: So GD&DT An Giang - Cum so 09 - De so 01 - De on tap cuoi hoc ki 1 khoi 12, mon Toan, nam hoc 2026-2027, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Cho hàm số $f(x)$ có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.5,espcl=2.5]
+{$x$/0.8, $f'(x)$/0.8, $f(x)$/2}
+{$-\infty$, $1$, $3$, $+\infty$}
+\tkzTabLine{,+,z,-,z,+,}
+\tkzTabVar{-/$-\infty$, +/$3$, -/$-2$, +/$+\infty$}
+\end{tikzpicture}
+\end{center}
+Hàm số $f(x)$ đạt cực tiểu tại
+\choice
+{$x=2$}
+{$x=1$}
+{\True $x=3$}
+{$x=-2$}
+\loigiai{
+Đạo hàm $f'(x)$ đổi dấu từ âm sang dương khi đi qua $x=3$ nên hàm số đạt cực tiểu tại $x=3$.
+}
+\end{ex}
+
+\begin{ex}
+Hàm số nào sau đây nghịch biến trên $\mathbb{R}$?
+\choice
+{\True $y=-x^3+3x^2-9x$}
+{$y=-x^3+x+1$}
+{$y=\dfrac{x-1}{x-2}$}
+{$y=2x^2+3x+2$}
+\loigiai{
+Với $y=-x^3+3x^2-9x$: $y'=-3x^2+6x-9=-3\left[(x-1)^2+2\right]<0$ với mọi $x\in\mathbb{R}$ nên hàm số nghịch biến trên $\mathbb{R}$.\\
+Phương án B có $y'=-3x^2+1$ đổi dấu; phương án C có tập xác định $\mathbb{R}\setminus\{2\}$; phương án D là hàm bậc hai. Loại.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ xác định và liên tục trên đoạn $[-2;3]$ và có đồ thị là đường cong trong hình vẽ sau.
+\begin{center}
+\begin{tikzpicture}[scale=0.55,line join=round,font=\scriptsize]
+\useasboundingbox (-2.8,-3.8) rectangle (4.2,5);
+\draw[->] (-2.8,0)--(4,0) node[below] {$x$};
+\draw[->] (0,-3.7)--(0,4.8) node[left] {$y$};
+\node[below right] at (0,0) {$O$};
+\draw[dashed,thin] (-2,0)--(-2,-3)--(0,-3);
+\draw[dashed,thin] (-1,0)--(-1,4)--(0,4);
+\draw[dashed,thin] (1,0)--(1,-2)--(0,-2);
+\draw[dashed,thin] (3,0)--(3,3)--(0,3);
+\node[above] at (-2.2,0) {$-2$};
+\node[below] at (-1,0) {$-1$};
+\node[above] at (1,0) {$1$};
+\node[below] at (3,0) {$3$};
+\node[right] at (0,4) {$4$};
+\node[right] at (0,3.25) {$3$};
+\node[left] at (0,-2) {$-2$};
+\node[right] at (0,-3) {$-3$};
+\draw[blue,thick,smooth,samples=40,domain=-2:-1] plot (\x,{4-7*(\x+1)*(\x+1)});
+\draw[blue,thick,smooth,samples=40,domain=-1:1] plot (\x,{4-1.5*(\x+1)*(\x+1)});
+\draw[blue,thick] (1,-2)--(3,3);
+\end{tikzpicture}
+\end{center}
+Giá trị lớn nhất $M$ và giá trị nhỏ nhất $m$ của hàm số $f(x)$ trên $[-2;3]$ là
+\choice
+{\True $M=4;m=-3$}
+{$M=3;m=-3$}
+{$M=4;m=-1$}
+{$M=3;m=2$}
+\loigiai{
+Từ đồ thị: $f(-2)=-3$, $f(-1)=4$, $f(1)=-2$, $f(3)=3$.\\
+Vậy $M=\max\limits_{[-2;3]}f(x)=4$ và $m=\min\limits_{[-2;3]}f(x)=-3$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $f(x)$ có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.2,espcl=3.5]
+{$x$/0.8, $y'$/0.8, $y$/2}
+{$-\infty$, $1$, $+\infty$}
+\tkzTabLine{,+,d,+,}
+\tkzTabVar{-/$2$, +D-/$+\infty$/$-\infty$, +/$2$}
+\end{tikzpicture}
+\end{center}
+Hàm số $f(x)$ có đường tiệm cận đứng là
+\choice
+{\True $x=1$}
+{$y=1$}
+{$x=2$}
+{$y=2$}
+\loigiai{
+Từ bảng biến thiên: $\lim\limits_{x\to1^-}f(x)=+\infty$ (và $\lim\limits_{x\to1^+}f(x)=-\infty$) nên đường thẳng $x=1$ là tiệm cận đứng của đồ thị hàm số.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Đường cong trong hình vẽ bên là đồ thị của hàm số nào dưới đây?
+\choice
+{$y=x^4+3x^2+1$}
+{$y=\dfrac{2x-3}{x+1}$}
+{$y=\dfrac{x^2-3x+5}{x-1}$}
+{\True $y=x^3-3x^2+1$}
+}{
+\begin{tikzpicture}[scale=0.6,line join=round,font=\scriptsize]
+\useasboundingbox (-1.2,-4) rectangle (3.6,2.6);
+\draw[->] (-1.1,0)--(3.5,0) node[below] {$x$};
+\draw[->] (0,-3.9)--(0,2.5) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[dashed,thin] (2,0)--(2,-3)--(0,-3);
+\node[above] at (2,0) {$2$};
+\node[above right] at (0,1) {$1$};
+\node[left] at (0,-3) {$-3$};
+\draw[blue,thick,smooth,samples=80,domain=-0.75:3.1] plot (\x,{\x*\x*\x-3*\x*\x+1});
+\end{tikzpicture}
+}
+\loigiai{
+Đồ thị là đường cong bậc ba có hệ số $a>0$, đi qua điểm $(0;1)$, có hai điểm cực trị $(0;1)$ và $(2;-3)$.\\
+Hàm số $y=x^3-3x^2+1$ có $y'=3x^2-6x=0\Leftrightarrow x=0$ hoặc $x=2$; $y(0)=1$, $y(2)=-3$. Thỏa mãn.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình hộp $ABCD.A'B'C'D'$. Phát biểu nào sau đây đúng?
+\choice
+{\True $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}$}
+{$\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC}$}
+{$\overrightarrow{AB}+\overrightarrow{AC}+\overrightarrow{AA'}=\overrightarrow{AD'}$}
+{$\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{BB'}=\overrightarrow{BD'}$}
+\loigiai{
+Theo quy tắc hình hộp: $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho vectơ $\overrightarrow{u}=2\overrightarrow{i}-3\overrightarrow{k}+\overrightarrow{j}$. Tọa độ của vectơ $\overrightarrow{u}$ là
+\choice
+{$(2;-3;1)$}
+{\True $(2;1;-3)$}
+{$(-3;1;2)$}
+{$(2;1;3)$}
+\loigiai{
+$\overrightarrow{u}=2\overrightarrow{i}+1\cdot\overrightarrow{j}-3\overrightarrow{k}$ nên $\overrightarrow{u}=(2;1;-3)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho hai điểm $A(1;-2;3)$ và $B(3;0;-1)$. Tọa độ của vectơ $\overrightarrow{AB}$ là
+\choice
+{$(4;-2;2)$}
+{$(-2;-2;4)$}
+{\True $(2;2;-4)$}
+{$(2;-1;1)$}
+\loigiai{
+$\overrightarrow{AB}=(3-1;0+2;-1-3)=(2;2;-4)$.
+}
+\end{ex}
+
+\begin{ex}
+Khảo sát thời gian tập thể dục mỗi ngày (đơn vị: phút) của một nhóm học sinh lớp 12 thu được bảng mẫu số liệu ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Thời gian (Phút) & $[0;15)$ & $[15;30)$ & $[30;45)$ & $[45;60)$ & $[60;75)$ \\\hline
+Số học sinh & $4$ & $10$ & $16$ & $7$ & $3$ \\\hline
+\end{tabular}
+\end{center}
+Khoảng biến thiên của mẫu số liệu ghép nhóm trên là
+\choice
+{$15$}
+{$60$}
+{\True $75$}
+{$13$}
+\loigiai{
+Khoảng biến thiên $R=75-0=75$.
+}
+\end{ex}
+
+\begin{ex}
+Cân nặng (đơn vị kg) của $40$ quả bưởi thu hoạch tại một nhà vườn được thống kê như sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Cân nặng (kg) & $[1{,}0;1{,}2)$ & $[1{,}2;1{,}4)$ & $[1{,}4;1{,}6)$ & $[1{,}6;1{,}8)$ & $[1{,}8;2{,}0)$ \\\hline
+Số quả bưởi & $5$ & $8$ & $15$ & $8$ & $4$ \\\hline
+\end{tabular}
+\end{center}
+Nhóm chứa tứ phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm trên là
+\choice
+{$[1{,}0;1{,}2)$}
+{\True $[1{,}2;1{,}4)$}
+{$[1{,}4;1{,}6)$}
+{$[1{,}6;1{,}8)$}
+\loigiai{
+Cỡ mẫu $n=40$, $\dfrac{n}{4}=10$. Tần số tích lũy: $5$; $13$; \ldots{} Vì $5<10\le13$ nên $Q_1$ thuộc nhóm $[1{,}2;1{,}4)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho mẫu số liệu ghép nhóm có phương sai là $s^2=6{,}25$. Độ lệch chuẩn $s$ của mẫu số liệu ghép nhóm đó bằng
+\choice
+{\True $2{,}5$}
+{$39{,}0625$}
+{$3{,}125$}
+{$12{,}5$}
+\loigiai{
+$s=\sqrt{s^2}=\sqrt{6{,}25}=2{,}5$.
+}
+\end{ex}
+
+\begin{ex}
+Thống kê điểm kiểm tra môn Toán của $20$ học sinh tổ 1 và tổ 2 thu được bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Điểm & $[5;6)$ & $[6;7)$ & $[7;8)$ & $[8;9)$ & $[9;10)$ \\\hline
+Số học sinh & $2$ & $4$ & $8$ & $4$ & $2$ \\\hline
+\end{tabular}
+\end{center}
+Phương sai của mẫu số liệu ghép nhóm trên bằng
+\choice
+{$7{,}5$}
+{\True $1{,}2$}
+{$8{,}5$}
+{$6{,}5$}
+\loigiai{
+Giá trị đại diện: $5{,}5$; $6{,}5$; $7{,}5$; $8{,}5$; $9{,}5$. Số trung bình $\overline{x}=\dfrac{2\cdot5{,}5+4\cdot6{,}5+8\cdot7{,}5+4\cdot8{,}5+2\cdot9{,}5}{20}=7{,}5$.\\
+$s^2=\dfrac{2\cdot2^2+4\cdot1^2+8\cdot0^2+4\cdot1^2+2\cdot2^2}{20}=\dfrac{24}{20}=1{,}2$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+\immini[0.6]{
+Cho hàm số $y=f(x)$ có đạo hàm trên $\mathbb{R}$ và có đồ thị như vẽ.
+\choiceTF
+{\True Hàm số $y=f(x)$ đồng biến trên khoảng $(-1;1)$}
+{Tổng các giá trị cực trị của hàm số $y=f(x)$ là $0$}
+{Đạo hàm của hàm số nhận giá trị âm trên khoảng $(0;+\infty)$}
+{\True Gọi M là giá trị lớn nhất và m là giá trị nhỏ nhất của hàm số trên đoạn $[-1;1]$, Khi đó $5M-2m=17$}
+}{
+\begin{tikzpicture}[scale=0.55,line join=round,font=\scriptsize]
+\useasboundingbox (-2.3,-3) rectangle (2.8,4.3);
+\draw[->] (-2.2,0)--(2.7,0) node[above] {$x$};
+\draw[->] (0,-2.9)--(0,4.2) node[left] {$y$};
+\node[below right] at (0,0) {$O$};
+\draw[dashed,thin] (-1,0)--(-1,-1)--(0,-1);
+\draw[dashed,thin] (1,0)--(1,3)--(0,3);
+\node[above] at (-1,0) {$-1$};
+\node[below] at (1,0) {$1$};
+\node[right] at (0,-1) {$-1$};
+\node[left] at (0,3) {$3$};
+\draw[red,thick,smooth,samples=80,domain=-2.08:2.12] plot (\x,{-\x*\x*\x+3*\x+1});
+\end{tikzpicture}
+}
+\loigiai{
+Từ đồ thị: hàm số đạt cực tiểu tại $x=-1$, $y_{\text{CT}}=-1$; đạt cực đại tại $x=1$, $y_{\text{CĐ}}=3$.\\
+a) \textbf{Đúng}. Trên khoảng $(-1;1)$ đồ thị đi lên nên hàm số đồng biến.\\
+b) \textbf{Sai}. Tổng các giá trị cực trị là $3+(-1)=2\ne0$.\\
+c) \textbf{Sai}. Trên khoảng $(0;1)$ hàm số đồng biến nên $f'(x)>0$; do đó $f'(x)$ không âm trên cả khoảng $(0;+\infty)$.\\
+d) \textbf{Đúng}. Trên $[-1;1]$ hàm số đồng biến nên $M=f(1)=3$, $m=f(-1)=-1$. Vậy $5M-2m=15+2=17$.
+}
+\end{ex}
+
+\begin{ex}
+Một loại thuốc được dùng cho một bệnh nhân và nồng độ thuốc trong máu của bệnh nhân được giám sát bởi bác sĩ. Biết rằng nồng độ thuốc trong máu của bệnh nhân sau khi tiêm vào cơ thể trong $t$ giờ được cho bởi hàm số có công thức $c(t)=\dfrac{t}{t^2+1}$ $(mg/L)$.
+\choiceTF
+{Đồ thị hàm số $c(t)=\dfrac{t}{t^2+1}$ có đường tiệm cận ngang là $y=1$}
+{\True Nồng độ thuốc trong máu của bệnh nhân sau $2$ giờ là $c(2)=\dfrac{2}{5}(mg/L)$}
+{Nồng độ thuốc trong máu của bệnh nhân tăng trong khoảng $t\in\left(0;\dfrac{3}{2}\right)$}
+{\True Nồng độ thuốc trong máu của bệnh nhân cao nhất khi $t=1$}
+\loigiai{
+a) \textbf{Sai}. $\lim\limits_{t\to+\infty}\dfrac{t}{t^2+1}=0$ nên tiệm cận ngang là $y=0$.\\
+b) \textbf{Đúng}. $c(2)=\dfrac{2}{2^2+1}=\dfrac{2}{5}$ (mg/L).\\
+c) \textbf{Sai}. $c'(t)=\dfrac{1-t^2}{(t^2+1)^2}$; với $t>0$: $c'(t)>0\Leftrightarrow 0<t<1$, $c'(t)<0\Leftrightarrow t>1$. Nồng độ chỉ tăng trên $(0;1)$, giảm trên $\left(1;\dfrac{3}{2}\right)$.\\
+d) \textbf{Đúng}. $c'(t)$ đổi dấu từ dương sang âm tại $t=1$ nên nồng độ cao nhất khi $t=1$, $c(1)=\dfrac{1}{2}$ (mg/L).
+}
+\end{ex}
+
+\begin{ex}
+Một chiếc máy bay đang bay trên không trung. Xét hệ trục tọa độ $Oxyz$ được gắn như hình vẽ, trong đó mặt phẳng $(Oxy)$ trùng với mặt đất, trục $Oz$ hướng thẳng đứng lên trời và đơn vị trên mỗi trục là kilômét. Tại thời điểm $6$ giờ, máy bay đang ở vị trí $A(100;200;6)$ và chuyển động thẳng đều với vận tốc $\overrightarrow{v}=(300;400;2)$ km/h trong $3$ giờ liền.
+\begin{center}
+\begin{tikzpicture}[scale=0.85,line join=round,font=\footnotesize,>=stealth]
+\useasboundingbox (-2.9,-2.3) rectangle (5.4,3.4);
+\coordinate (O) at (0,0);
+\coordinate (X) at (-2.45,-1.92);
+\coordinate (Y) at (4.6,0);
+\coordinate (H) at (1.45,-0.83);
+\coordinate (A) at (1.45,1.9);
+\fill[gray!25] (O)--(Y)--(5.2,-1.65)--(-2.1,-1.65)--cycle;
+\fill[green!70!black,opacity=0.7] (O)--(-2.1,-1.65)--(-2.1,0)--cycle;
+\fill[green!70!black,opacity=0.7] (Y)--(5.2,-1.65)--(4.9,0)--cycle;
+\draw[dashed,gray] (-1.05,-0.83)--(H)--(2.5,0);
+\draw[dashed,gray] (O)--(H);
+\draw[dashed,gray] (H)--(A);
+\draw[thick,->] (O)--(X) node[left] {$x$};
+\draw[thick,->] (O)--(5.2,0) node[above] {$y$};
+\draw[thick,->] (O)--(0,3.2) node[left] {$z$};
+\draw[thick,->] (O)--(A);
+\draw[red,very thick,->] (O)--(-0.75,-0.59) node[above left] {$\overrightarrow{i}$};
+\draw[red,very thick,->] (O)--(1,0) node[above] {$\overrightarrow{j}$};
+\draw[red,very thick,->] (O)--(0,1) node[left] {$\overrightarrow{k}$};
+\node[above left] at (O) {$O$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{Hình chiếu vuông góc của điểm $A$ lên mặt phẳng $(Oxy)$ là $H(100;0;6)$}
+{\True Vectơ vận tốc $\overrightarrow{v}$ được biểu diễn theo ba vectơ đơn vị $\overrightarrow{i},\overrightarrow{j},\overrightarrow{k}$ là $\overrightarrow{v}=300\overrightarrow{i}+400\overrightarrow{j}+2\overrightarrow{k}$}
+{\True Tại thời điểm $7$ giờ, độ cao của máy bay so với mặt đất là $8$ km}
+{\True Tại thời điểm $8$ giờ, khoảng cách giữa máy bay và một tàu sân bay $B(150;490;0)$ là $750$ km \textit{(kết quả làm tròn đến hàng đơn vị)}}
+\loigiai{
+Sau $t$ giờ kể từ lúc $6$ giờ ($0\le t\le3$), máy bay ở vị trí $A_t(100+300t;200+400t;6+2t)$.\\
+a) \textbf{Sai}. Hình chiếu vuông góc của $A$ lên $(Oxy)$ là $H(100;200;0)$.\\
+b) \textbf{Đúng}. $\overrightarrow{v}=(300;400;2)\Leftrightarrow\overrightarrow{v}=300\overrightarrow{i}+400\overrightarrow{j}+2\overrightarrow{k}$.\\
+c) \textbf{Đúng}. Lúc $7$ giờ ($t=1$), cao độ là $6+2\cdot1=8$ km.\\
+d) \textbf{Đúng}. Lúc $8$ giờ ($t=2$), máy bay ở $A_2(700;1000;10)$.\\
+$A_2B=\sqrt{(150-700)^2+(490-1000)^2+(0-10)^2}=\sqrt{562700}\approx750$ km.
+}
+\end{ex}
+
+\begin{ex}
+Kết quả điểm kiểm tra môn Toán của học sinh lớp 12A được cho bởi mẫu số liệu ghép nhóm như sau.
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+Nhóm điểm & $[0;2)$ & $[2;4)$ & $[4;6)$ & $[6;8)$ & $[8;10]$ & \\\hline
+Tần số & $5$ & $5$ & $5$ & $25$ & $10$ & $n=50$ \\\hline
+\end{tabular}
+\end{center}
+\choiceTF
+{\True Khoảng biến thiên của mẫu số liệu là $10$}
+{\True Khoảng tứ phân vị của mẫu số liệu là $\Delta Q=2{,}8$}
+{Phương sai của mẫu số liệu là $4{,}84$}
+{Độ lệch chuẩn của mẫu số liệu là $2{,}2$}
+\loigiai{
+a) \textbf{Đúng}. $R=10-0=10$.\\
+b) \textbf{Đúng}. $\dfrac{n}{4}=12{,}5$: $Q_1$ thuộc nhóm $[4;6)$, $Q_1=4+\dfrac{12{,}5-10}{5}\cdot2=5$.\\
+$\dfrac{3n}{4}=37{,}5$: $Q_3$ thuộc nhóm $[6;8)$, $Q_3=6+\dfrac{37{,}5-15}{25}\cdot2=7{,}8$. Vậy $\Delta_Q=7{,}8-5=2{,}8$.\\
+c) \textbf{Sai}. Giá trị đại diện: $1$; $3$; $5$; $7$; $9$. $\overline{x}=\dfrac{5\cdot1+5\cdot3+5\cdot5+25\cdot7+10\cdot9}{50}=6{,}2$.\\
+$s^2=\dfrac{5\cdot1^2+5\cdot3^2+5\cdot5^2+25\cdot7^2+10\cdot9^2}{50}-6{,}2^2=44{,}2-38{,}44=5{,}76$.\\
+d) \textbf{Sai}. $s=\sqrt{5{,}76}=2{,}4$.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Một công viên có một khu vực giải trí dạng nửa hình tròn với đường kính $AB=20$ m. Ban quản lý dự định xây dựng một sàn gỗ hình chữ nhật $MNPQ$ bên trong khu vực này sao cho cạnh $MN$ nằm dọc theo đường kính $AB$ và hai đỉnh $P,Q$ chạm vào đường viền cung tròn. Diện tích lớn nhất của sàn gỗ có thể xây dựng là bao nhiêu mét vuông?
+\shortans{100}
+\loigiai{
+Nửa đường tròn tâm $O$ (trung điểm $AB$), bán kính $R=10$. Do tính đối xứng, đặt $ON=OM=x$, $NP=y$ với $x,y>0$ và $x^2+y^2=100$.\\
+Diện tích $S=MN\cdot NP=2xy\le x^2+y^2=100$.\\
+Dấu bằng xảy ra khi $x=y=5\sqrt{2}$. Vậy diện tích lớn nhất là $100$ m$^2$.
+}
+\end{ex}
+
+\begin{ex}
+Một nhân viên kiểm lâm đang làm nhiệm vụ tại vị trí $A$ trong rừng, cách một tuyến đường tuần tra thẳng một khoảng $AC=3$ km ($C$ là hình chiếu vuông góc của $A$ trên đường). Anh cần di chuyển gấp đến trạm gác $B$ nằm trên tuyến đường đó, biết khoảng cách $CB=6$ km. Nhân viên này chạy xuyên rừng với tốc độ không đổi $4$ km/h để đến một điểm $M$ thuộc đoạn $CB$, sau đó tiếp tục chạy dọc theo tuyến đường với tốc độ $5$ km/h để đến $B$. Thời gian ngắn nhất để nhân viên kiểm lâm đi từ $A$ đến $B$ là bao nhiêu giờ?
+\shortans{1,65}
+\loigiai{
+Đặt $CM=x$ $(0\le x\le6)$, $AM=\sqrt{9+x^2}$, $MB=6-x$.\\
+Thời gian: $t(x)=\dfrac{\sqrt{9+x^2}}{4}+\dfrac{6-x}{5}$.\\
+$t'(x)=\dfrac{x}{4\sqrt{9+x^2}}-\dfrac{1}{5}=0\Leftrightarrow5x=4\sqrt{9+x^2}\Leftrightarrow9x^2=144\Leftrightarrow x=4$.\\
+$t(0)=1{,}95$; $t(4)=\dfrac{5}{4}+\dfrac{2}{5}=1{,}65$; $t(6)=\dfrac{3\sqrt5}{4}\approx1{,}68$.\\
+Vậy thời gian ngắn nhất là $1{,}65$ giờ.
+}
+\end{ex}
+
+\begin{ex}
+Phần mái của một chòi nghỉ mát có dạng hình chóp tứ giác đều $S.ABCD$ với cạnh đáy $AB=8$ m và chiều cao $SO=3$ m. Để tăng độ vững chắc, kỹ sư thiết kế lắp đặt một thanh giằng thép thẳng nối từ trung điểm $M$ của cạnh bên $SA$ đến đỉnh đáy $C$. Tính chiều dài của thanh giằng thép này \textit{(đơn vị: mét, kết quả làm tròn đến hàng phần trăm)}.
+\shortans{8,62}
+\loigiai{
+$AC=8\sqrt2$, $OA=OC=4\sqrt2$. Gọi $H$ là hình chiếu của $M$ lên $(ABCD)$ thì $H$ là trung điểm $OA$, $MH=\dfrac{SO}{2}=\dfrac32$.\\
+$HC=HO+OC=2\sqrt2+4\sqrt2=6\sqrt2$.\\
+$MC=\sqrt{MH^2+HC^2}=\sqrt{\dfrac94+72}=\sqrt{74{,}25}\approx8{,}62$ (m).
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với hệ tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), mặt đất bằng phẳng được mô hình hóa bởi mặt phẳng $(Oxy)$. Hai thiết bị phát tín hiệu không dây được đặt trên các cột cao tại hai vị trí $A(2;4;6)$ và $B(6;10;4)$. Kỹ thuật viên cần lắp đặt một trạm thu phát trung gian $M(a;b;c)$ ngay trên mặt đất sao cho tổng bình phương khoảng cách từ $M$ đến hai thiết bị $A$ và $B$ đạt giá trị nhỏ nhất. Tính giá trị của biểu thức $T=a+b+c$.
+\shortans{11}
+\loigiai{
+$M\in(Oxy)$ nên $c=0$.\\
+$MA^2+MB^2=(a-2)^2+(b-4)^2+36+(a-6)^2+(b-10)^2+16=2(a-4)^2+2(b-7)^2+78\ge78$.\\
+Dấu bằng khi $a=4$, $b=7$. Vậy $M(4;7;0)$ và $T=4+7+0=11$.
+}
+\end{ex}
+
+\begin{ex}
+Trong một khu vực huấn luyện bay, người ta chọn hệ trục tọa độ $Oxyz$ với mặt phẳng $(Oxy)$ trùng với mặt đất (coi mặt đất là phẳng), trục $Oz$ hướng thẳng đứng lên trời và đơn vị trên mỗi trục là ki-lô-mét. Vào lúc $9$ giờ $00$ phút, một máy bay trinh sát ở vị trí $A(2;-3;4)$ bay thẳng đều cùng hướng với vectơ $\overrightarrow{u}=(12;4;3)$ với tốc độ không đổi $v_1=312$ km/h. Cùng thời điểm đó, một thiết bị bay không người lái (UAV) xuất phát từ vị trí $B(10;5;1)$ bay thẳng đều với tốc độ không đổi $v_2$ để thực hiện nhiệm vụ thu thập tín hiệu từ máy bay trinh sát. Biết UAV tiếp cận đúng vị trí trên đường bay của máy bay trinh sát vào thời điểm máy bay vừa đi qua vị trí đó sau $5$ phút kể từ lúc xuất phát. Tính tốc độ bay $v_2$ của UAV \textit{(đơn vị: km/h, kết quả làm tròn đến hàng đơn vị)}.
+\shortans{220}
+\loigiai{
+$|\overrightarrow{u}|=\sqrt{144+16+9}=13$. Sau $5$ phút $=\dfrac{1}{12}$ giờ, máy bay đi được $312\cdot\dfrac{1}{12}=26$ km $=2|\overrightarrow{u}|$.\\
+Vị trí máy bay lúc đó: $\overrightarrow{OP}=\overrightarrow{OA}+2\overrightarrow{u}$ nên $P(26;5;10)$.\\
+UAV bay từ $B$ đến $P$ trong $\dfrac{1}{12}$ giờ: $BP=\sqrt{16^2+0^2+9^2}=\sqrt{337}$ km.\\
+$v_2=\dfrac{\sqrt{337}}{1/12}=12\sqrt{337}\approx220$ km/h.
+}
+\end{ex}
+
+\begin{ex}
+Thống kê chiều cao (đơn vị: cm) của $50$ cây bạch đàn $1$ năm tuổi tại một vườn ươm, người ta thu được bảng số liệu ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Chiều cao (cm) & $[100;110)$ & $[110;120)$ & $[120;130)$ & $[130;140)$ & $[140;150)$ \\\hline
+Số cây & $6$ & $12$ & $18$ & $9$ & $5$ \\\hline
+\end{tabular}
+\end{center}
+Tính khoảng tứ phân vị của mẫu số liệu ghép nhóm trên \textit{(kết quả làm tròn đến hàng phần trăm)}.
+\shortans{16,25}
+\loigiai{
+Cỡ mẫu $n=50$. Tần số tích lũy: $6$; $18$; $36$; $45$; $50$.\\
+$\dfrac{n}{4}=12{,}5$: $Q_1$ thuộc nhóm $[110;120)$, $Q_1=110+\dfrac{12{,}5-6}{12}\cdot10=\dfrac{2785}{24}$.\\
+$\dfrac{3n}{4}=37{,}5$: $Q_3$ thuộc nhóm $[130;140)$, $Q_3=130+\dfrac{37{,}5-36}{9}\cdot10=\dfrac{395}{3}$.\\
+$\Delta_Q=Q_3-Q_1=\dfrac{395}{3}-\dfrac{2785}{24}=\dfrac{390}{24}=16{,}25$.
+}
+\end{ex}

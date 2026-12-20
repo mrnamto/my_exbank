@@ -1,0 +1,469 @@
+% Nguon: So GD&DT An Giang - Cum so 06 - De so 01 - De on tap cuoi hoc ki 1 khoi 12, mon Toan, nam hoc 2026-2027, thoi gian 90 phut (Ma de 101)
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.2,espcl=2.5]
+{$x$/0.8, $f'(x)$/0.8, $f(x)$/2}
+{$-\infty$, $-1$, $3$, $+\infty$}
+\tkzTabLine{,+,z,-,z,+,}
+\tkzTabVar{-/$-\infty$, +/$4$, -/$-2$, +/$+\infty$}
+\end{tikzpicture}
+\end{center}
+Hàm số đã cho nghịch biến trên khoảng nào dưới đây?
+\choice
+{$(-2;4)$}
+{$(3;+\infty)$}
+{\True $(-1;3)$}
+{$(-\infty;-1)$}
+\loigiai{
+Từ bảng biến thiên, $f'(x)<0$ trên khoảng $(-1;3)$ nên hàm số nghịch biến trên $(-1;3)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ có đạo hàm $f'(x)=x(x-1)^2(x+2)$ với mọi $x\in R$. Số điểm cực trị của hàm số đã cho là
+\choice
+{$3$}
+{\True $2$}
+{$1$}
+{$0$}
+\loigiai{
+$f'(x)=0\Leftrightarrow x=0$, $x=1$ (nghiệm kép) hoặc $x=-2$.\\
+$f'(x)$ chỉ đổi dấu khi qua $x=0$ và $x=-2$ (không đổi dấu khi qua $x=1$) nên hàm số có $2$ điểm cực trị.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ liên tục trên đoạn $[-1;2]$ và có đồ thị như hình bên. Giá trị lớn nhất của hàm số đã cho trên đoạn $[-1;2]$ bằng
+\begin{center}
+\begin{tikzpicture}[scale=0.75,line join=round,font=\footnotesize]
+\useasboundingbox (-1.9,-2.9) rectangle (3.2,3);
+\draw[->] (-1.8,0)--(3,0) node[below] {$x$};
+\draw[->] (0,-2.8)--(0,2.9) node[right] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[dashed] (-1,0)--(-1,-2)--(2,-2)--(2,0);
+\node[above left] at (-1,0) {$-1$};
+\node[above] at (2,0) {$2$};
+\node[below] at (1.1,0) {$1$};
+\node[above left] at (0,2) {$2$};
+\node[above left] at (0,-2) {$-2$};
+\draw[thick,blue,smooth,samples=100,domain=-1:2] plot (\x,{(\x)^3-3*(\x)^2+2});
+\fill (-1,-2) circle (1.5pt) (0,2) circle (1.5pt) (1,0) circle (1.5pt) (2,-2) circle (1.5pt);
+\end{tikzpicture}
+\end{center}
+\choice
+{$-2$}
+{$0$}
+{$1$}
+{\True $2$}
+\loigiai{
+Trên đoạn $[-1;2]$, điểm cao nhất của đồ thị là $(0;2)$ nên $\max\limits_{[-1;2]} f(x)=f(0)=2$.
+}
+\end{ex}
+
+\begin{ex}
+Đường tiệm cận ngang của đồ thị hàm số $y=\dfrac{2x-1}{x+1}$ là
+\choice
+{\True $y=2$}
+{$x=-1$}
+{$y=-1$}
+{$x=2$}
+\loigiai{
+Ta có $\lim\limits_{x\to\pm\infty}\dfrac{2x-1}{x+1}=2$ nên đường tiệm cận ngang là $y=2$.
+}
+\end{ex}
+
+\begin{ex}
+Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?
+\begin{center}
+\begin{tikzpicture}[scale=0.75,line join=round,font=\footnotesize]
+\useasboundingbox (-2.4,-1.9) rectangle (2.8,4);
+\draw[->] (-2.3,0)--(2.6,0) node[below] {$x$};
+\draw[->] (0,-1.8)--(0,3.9) node[right] {$y$};
+\node[below right] at (0,0) {$O$};
+\draw[dashed] (-1,0)--(-1,-1)--(0,-1);
+\draw[dashed] (0,3)--(1,3)--(1,0);
+\node[above] at (-1,0) {$-1$};
+\node[below] at (1,0) {$1$};
+\node[left] at (0,3) {$3$};
+\node[above left] at (0,1) {$1$};
+\node[right] at (0,-1) {$-1$};
+\draw[thick,blue,smooth,samples=100,domain=-1.95:2.05] plot (\x,{-(\x)^3+3*\x+1});
+\end{tikzpicture}
+\end{center}
+\choice
+{$y=x^3-3x+1$}
+{\True $y=-x^3+3x+1$}
+{$y=\dfrac{x+1}{x-1}$}
+{$y=-x^3+3x-1$}
+\loigiai{
+Đồ thị là của hàm bậc ba có hệ số $a<0$ (nhánh phải đi xuống), đi qua điểm $(0;1)$ và có các điểm cực trị $(-1;-1)$, $(1;3)$.\\
+Hàm số $y=-x^3+3x+1$ có $y'=-3x^2+3=0\Leftrightarrow x=\pm1$, $y(-1)=-1$, $y(1)=3$, $y(0)=1$: thỏa mãn.
+}
+\end{ex}
+
+\begin{ex}
+Cho hình hộp $ABCD.A'B'C'D'$ (tham khảo hình bên). Vectơ $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}$ bằng
+\begin{center}
+\begin{tikzpicture}[scale=0.9,line join=round,font=\footnotesize]
+\useasboundingbox (-0.4,-0.4) rectangle (4.1,2.9);
+\coordinate (A) at (0,0);
+\coordinate (B) at (2.4,0);
+\coordinate (D) at (1,0.8);
+\coordinate (C) at (3.4,0.8);
+\coordinate (A') at (0.35,1.75);
+\coordinate (B') at (2.75,1.75);
+\coordinate (D') at (1.35,2.55);
+\coordinate (C') at (3.75,2.55);
+\draw (A)--(B)--(C)--(C')--(D')--(A')--cycle (A')--(B')--(C') (B)--(B');
+\draw[dashed] (A)--(D)--(C) (D)--(D');
+\node[below left] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[left] at (D) {$D$};
+\node[left] at (A') {$A'$};
+\node[below right] at (B') {$B'$};
+\node[above right] at (C') {$C'$};
+\node[above left] at (D') {$D'$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$\overrightarrow{AC}$}
+{$\overrightarrow{AD'}$}
+{$\overrightarrow{AB'}$}
+{\True $\overrightarrow{AC'}$}
+\loigiai{
+Theo quy tắc hình hộp: $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho vectơ $\vec{a}=2\vec{i}-3\vec{k}$. Tọa độ của vectơ $\vec{a}$ là
+\choice
+{\True $(2;0;-3)$}
+{$(2;-3;0)$}
+{$(0;2;-3)$}
+{$(-3;0;2)$}
+\loigiai{
+$\vec{a}=2\vec{i}+0\vec{j}-3\vec{k}$ nên $\vec{a}=(2;0;-3)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho hai vectơ $\vec{a}=(1;-2;3)$ và $\vec{b}=(2;1;0)$. Tích vô hướng $\vec{a}\cdot\vec{b}$ bằng
+\choice
+{$4$}
+{$(2;-2;0)$}
+{\True $0$}
+{$2$}
+\loigiai{
+$\vec{a}\cdot\vec{b}=1\cdot2+(-2)\cdot1+3\cdot0=0$.
+}
+\end{ex}
+
+\begin{ex}
+Thời gian (phút) đi từ nhà đến trường của $40$ học sinh lớp 12A được thống kê như sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Thời gian (phút)} & $[5;10)$ & $[10;15)$ & $[15;20)$ & $[20;25)$ & $[25;30)$\\
+\hline
+\textbf{Số học sinh} & $6$ & $14$ & $10$ & $6$ & $4$\\
+\hline
+\end{tabular}
+\end{center}
+Khoảng biến thiên của mẫu số liệu ghép nhóm trên là
+\choice
+{$20$ phút}
+{\True $25$ phút}
+{$30$ phút}
+{$5$ phút}
+\loigiai{
+Khoảng biến thiên: $R=30-5=25$ (phút).
+}
+\end{ex}
+
+\begin{ex}
+Thời gian sử dụng mạng xã hội mỗi ngày (phút) của $40$ học sinh được ghi lại ở bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Thời gian (phút)} & $[0;20)$ & $[20;40)$ & $[40;60)$ & $[60;80)$ & $[80;100)$\\
+\hline
+\textbf{Số học sinh} & $4$ & $12$ & $14$ & $8$ & $2$\\
+\hline
+\end{tabular}
+\end{center}
+Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng
+\choice
+{$100$ phút}
+{$20$ phút}
+{$60$ phút}
+{\True $30$ phút}
+\loigiai{
+Cỡ mẫu $n=40$.\\
+$Q_1$ thuộc nhóm $[20;40)$: $Q_1=20+\dfrac{10-4}{12}\cdot20=30$.\\
+$Q_3$ thuộc nhóm $[40;60)$: $Q_3=40+\dfrac{30-16}{14}\cdot20=60$.\\
+Khoảng tứ phân vị: $\Delta_Q=60-30=30$ (phút).
+}
+\end{ex}
+
+\begin{ex}
+Một mẫu số liệu ghép nhóm có phương sai bằng $16$. Độ lệch chuẩn của mẫu số liệu đó bằng
+\choice
+{\True $4$}
+{$8$}
+{$256$}
+{$16$}
+\loigiai{
+Độ lệch chuẩn $s=\sqrt{16}=4$.
+}
+\end{ex}
+
+\begin{ex}
+Thời gian tập thể dục trong một tuần (giờ) của $10$ người được thống kê như sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Thời gian (giờ)} & $[2;4)$ & $[4;6)$ & $[6;8)$\\
+\hline
+\textbf{Số người} & $3$ & $4$ & $3$\\
+\hline
+\end{tabular}
+\end{center}
+Phương sai của mẫu số liệu ghép nhóm trên bằng
+\choice
+{$5$}
+{$1{,}55$}
+{\True $2{,}4$}
+{$24$}
+\loigiai{
+Giá trị đại diện các nhóm: $3$, $5$, $7$.\\
+Số trung bình: $\overline{x}=\dfrac{3\cdot3+4\cdot5+3\cdot7}{10}=5$.\\
+Phương sai: $s^2=\dfrac{3\cdot(3-5)^2+4\cdot0^2+3\cdot(7-5)^2}{10}=2{,}4$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Cho hàm số $f(x)=x^3-3x^2-9x+2$.
+\choiceTF
+{Hàm số đã cho đồng biến trên khoảng $(-1;3)$}
+{\True Giá trị cực đại của hàm số đã cho bằng $7$}
+{\True Trên đoạn $[-1;3]$, hàm số đã cho đạt giá trị nhỏ nhất tại $x=3$}
+{Gọi $M$, $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số đã cho trên đoạn $[-2;4]$. Khi đó $M+m=-11$}
+\loigiai{
+$f'(x)=3x^2-6x-9=3(x+1)(x-3)$; $f'(x)=0\Leftrightarrow x=-1$ hoặc $x=3$.\\
+a) Sai. Trên $(-1;3)$ có $f'(x)<0$ nên hàm số nghịch biến trên $(-1;3)$.\\
+b) Đúng. $f'(x)$ đổi dấu từ dương sang âm tại $x=-1$ nên giá trị cực đại là $f(-1)=-1-3+9+2=7$.\\
+c) Đúng. $f(-1)=7$, $f(3)=27-27-27+2=-25$; hàm số nghịch biến trên $[-1;3]$ nên đạt giá trị nhỏ nhất tại $x=3$.\\
+d) Sai. $f(-2)=0$, $f(-1)=7$, $f(3)=-25$, $f(4)=-18$. Suy ra $M=7$, $m=-25$, $M+m=-18$.
+}
+\end{ex}
+
+\begin{ex}
+Một xưởng gốm thủ công mỗi ngày làm ra $x$ chiếc bình $(1\leq x\leq 60)$. Tổng chi phí sản xuất trong ngày (gồm chi phí cố định, nguyên liệu, nhân công và tiền làm thêm giờ) là $C(x)=x^2+30x+400$ (nghìn đồng). Chi phí trung bình cho mỗi chiếc bình là $f(x)=\dfrac{C(x)}{x}$ (nghìn đồng). Giả sử bình làm ra đều bán hết.
+\choiceTF
+{\True Chi phí trung bình cho mỗi chiếc bình được tính theo công thức $f(x)=x+30+\dfrac{400}{x}$ (nghìn đồng)}
+{\True Xét trên khoảng $(0;+\infty)$, đồ thị hàm số $y=f(x)$ có đường tiệm cận xiên là $y=x+30$}
+{Xưởng làm $20$ chiếc bình mỗi ngày thì chi phí trung bình cho mỗi chiếc là thấp nhất và bằng $50$ nghìn đồng}
+{\True Nếu mỗi chiếc bình bán với giá $110$ nghìn đồng thì làm $20$ chiếc mỗi ngày (mức có chi phí trung bình thấp nhất) chưa phải là phương án có lợi nhuận lớn nhất; lợi nhuận lớn nhất mỗi ngày của xưởng là $1{,}2$ triệu đồng}
+\loigiai{
+a) Đúng. $f(x)=\dfrac{x^2+30x+400}{x}=x+30+\dfrac{400}{x}$.\\
+b) Đúng. $\lim\limits_{x\to+\infty}\left[f(x)-(x+30)\right]=\lim\limits_{x\to+\infty}\dfrac{400}{x}=0$ nên $y=x+30$ là tiệm cận xiên.\\
+c) Sai. $f'(x)=1-\dfrac{400}{x^2}=0\Leftrightarrow x=20$ (vì $x>0$); $f'(x)$ đổi dấu từ âm sang dương tại $x=20$ nên chi phí trung bình thấp nhất là $f(20)=20+30+20=70$ nghìn đồng.\\
+d) Đúng. Lợi nhuận mỗi ngày: $P(x)=110x-C(x)=-x^2+80x-400$, $1\leq x\leq 60$.\\
+$P'(x)=-2x+80=0\Leftrightarrow x=40$. $P(1)=-321$, $P(40)=1200$, $P(60)=800$.\\
+Lợi nhuận lớn nhất là $1200$ nghìn đồng $=1{,}2$ triệu đồng khi $x=40$; còn $P(20)=800<1200$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Trong không gian $Oxyz$ (đơn vị trên mỗi trục là mét), mặt đất là mặt phẳng $(Oxy)$, trục $Oz$ hướng thẳng đứng lên trên. Một flycam quay phim lễ hội bay theo một đường thẳng với vận tốc không đổi, luôn giữ độ cao $15$ m. Tại thời điểm $t=0$ flycam ở vị trí $A(10;0;15)$, sau $2$ giây nó ở vị trí $B(16;8;15)$. Gần đó có một cột đèn chiếu sáng thẳng đứng cao $15$ m, chân cột tại $H(30;0;0)$, đỉnh cột là $C$.
+}{
+\begin{tikzpicture}[scale=0.75,line join=round,font=\footnotesize]
+\useasboundingbox (-2.9,-2.9) rectangle (3.3,2.9);
+\draw[->] (0,0)--(-2.5,-2.5) node[below left] {$x$};
+\draw[->] (0,0)--(3,0) node[below] {$y$};
+\draw[->] (0,0)--(0,2.7) node[right] {$z$};
+\node[above left] at (0,0) {$O$};
+\draw[dotted] (-0.7,1.1)--(-0.7,-0.7);
+\draw[line width=1.5pt,gray] (-2.1,-2.1)--(-2.1,-0.3);
+\fill[orange] (-2.1,-0.3) circle (2.5pt);
+\node[left] at (-2.1,-0.3) {$C$};
+\node[right] at (-2.1,-2.1) {$H$};
+\draw[thick,blue,->] (-0.7,1.1)--(0.08,0.68);
+\draw[blue,dashed] (0.08,0.68)--(1.3,0.03);
+\fill (-0.7,1.1) circle (1.5pt) (0.08,0.68) circle (1.5pt);
+\node[above left] at (-0.7,1.1) {$A$};
+\node[above right] at (0.08,0.68) {$B$};
+\end{tikzpicture}
+}
+\choiceTF
+{\True Tọa độ của vectơ $\overrightarrow{AB}$ là $(6;8;0)$}
+{Flycam bay với tốc độ $10$ m/s}
+{Tại thời điểm $t$ giây $(t\geq0)$, flycam ở vị trí $M(10+6t;8t;15)$}
+{\True Theo quy định an toàn, flycam phải luôn cách đỉnh cột đèn ít nhất $15$ m. Nếu giữ nguyên hướng bay và vận tốc thì flycam vẫn bảo đảm quy định này}
+\loigiai{
+a) Đúng. $\overrightarrow{AB}=(16-10;8-0;15-15)=(6;8;0)$.\\
+b) Sai. $AB=\sqrt{6^2+8^2}=10$ (m) đi trong $2$ giây nên tốc độ là $5$ m/s.\\
+c) Sai. Vận tốc $\vec{v}=\dfrac{1}{2}\overrightarrow{AB}=(3;4;0)$ nên $M(10+3t;4t;15)$.\\
+d) Đúng. $C(30;0;15)$, $\overrightarrow{CM}=(3t-20;4t;0)$.\\
+$CM^2=(3t-20)^2+16t^2=25t^2-120t+400=25(t-2{,}4)^2+256\geq256$.\\
+Suy ra $CM\geq16>15$ với mọi $t\geq0$ nên flycam luôn bảo đảm quy định.
+}
+\end{ex}
+
+\begin{ex}
+Thời gian (phút) hoàn thành bài chạy $2$ km của $40$ học sinh khối 12 được ghi lại ở bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Thời gian (phút)} & $[8;10)$ & $[10;12)$ & $[12;14)$ & $[14;16)$ & $[16;18)$\\
+\hline
+\textbf{Số học sinh} & $4$ & $10$ & $14$ & $8$ & $4$\\
+\hline
+\end{tabular}
+\end{center}
+\choiceTF
+{Khoảng biến thiên của mẫu số liệu ghép nhóm trên là $8$ phút}
+{\True Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên là $3{,}3$ phút}
+{Thời gian trung bình hoàn thành bài chạy của $40$ học sinh là $13$ phút}
+{\True Độ lệch chuẩn của mẫu số liệu ghép nhóm trên xấp xỉ $2{,}23$ phút (làm tròn đến hàng phần trăm)}
+\loigiai{
+a) Sai. $R=18-8=10$ (phút).\\
+b) Đúng. $Q_1$ thuộc nhóm $[10;12)$: $Q_1=10+\dfrac{10-4}{10}\cdot2=11{,}2$.\\
+$Q_3$ thuộc nhóm $[14;16)$: $Q_3=14+\dfrac{30-28}{8}\cdot2=14{,}5$. Vậy $\Delta_Q=14{,}5-11{,}2=3{,}3$ (phút).\\
+c) Sai. $\overline{x}=\dfrac{4\cdot9+10\cdot11+14\cdot13+8\cdot15+4\cdot17}{40}=\dfrac{516}{40}=12{,}9$ (phút).\\
+d) Đúng. $s^2=\dfrac{4\cdot9^2+10\cdot11^2+14\cdot13^2+8\cdot15^2+4\cdot17^2}{40}-12{,}9^2=4{,}99$.\\
+$s=\sqrt{4{,}99}\approx2{,}23$ (phút).
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Tìm giá trị lớn nhất của hàm số $y=x+\sqrt{4-x^2}$ (kết quả làm tròn đến hàng phần trăm).
+\shortans{2,83}
+\loigiai{
+Tập xác định $D=[-2;2]$. $y'=1-\dfrac{x}{\sqrt{4-x^2}}$, $x\in(-2;2)$.\\
+$y'=0\Leftrightarrow\sqrt{4-x^2}=x\Leftrightarrow\begin{cases}x\geq0\\4-x^2=x^2\end{cases}\Leftrightarrow x=\sqrt{2}$.\\
+$y(-2)=-2$, $y(\sqrt2)=2\sqrt2$, $y(2)=2$. Vậy $\max y=2\sqrt2\approx2{,}83$.
+}
+\end{ex}
+
+\begin{ex}
+Một nhân viên cứu hộ đứng tại điểm $A$ trên mép nước của một bãi biển thẳng. Người cần cứu ở vị trí $B$ ngoài biển, cách mép nước $30$ m; hình chiếu $H$ của $B$ trên mép nước cách $A$ một khoảng $80$ m. Nhân viên cứu hộ chạy dọc mép nước với tốc độ $5$ m/s đến một điểm $M$ trên đoạn $AH$ rồi bơi thẳng đến $B$ với tốc độ $1{,}5$ m/s (bỏ qua ảnh hưởng của sóng và dòng chảy). Thời gian ngắn nhất để nhân viên cứu hộ đến được chỗ người cần cứu là bao nhiêu giây (làm tròn kết quả đến hàng phần mười)?
+\begin{center}
+\begin{tikzpicture}[scale=0.8,line join=round,font=\footnotesize]
+\useasboundingbox (0,-1) rectangle (7.4,3.6);
+\fill[blue!12] (0,0) rectangle (7.4,3.6);
+\fill[yellow!15] (0,-1) rectangle (7.4,0);
+\draw (0,0)--(7.4,0);
+\draw[red,line width=1.5pt] (0.55,0)--(4.3,0);
+\draw[blue,thick,dashed] (4.3,0)--(6,2.05);
+\draw[dotted] (6,0)--(6,2.05);
+\fill (0.55,0) circle (1.5pt) (4.3,0) circle (1.5pt) (6,0) circle (1.5pt) (6,2.05) circle (1.5pt);
+\node[below] at (0.55,0) {$A$};
+\node[below] at (4.3,0) {$M$};
+\node[below] at (6.1,0) {$H$};
+\node[above right] at (6,2.05) {$B$};
+\node[right] at (6,1) {$30$ m};
+\node[red,above] at (2.4,0) {chạy $5$ m/s};
+\node[blue] at (4,1.2) {bơi $1{,}5$ m/s};
+\node at (0.6,3.2) {Biển};
+\node at (6.2,-0.75) {Bờ cát};
+\draw[<->] (0.55,-0.45)--(6,-0.45);
+\node[below] at (3.2,-0.45) {$80$ m};
+\end{tikzpicture}
+\end{center}
+\shortans{35,1}
+\loigiai{
+Đặt $HM=x$ (m), $0\leq x\leq80$. Khi đó $AM=80-x$, $MB=\sqrt{x^2+900}$.\\
+Thời gian: $T(x)=\dfrac{80-x}{5}+\dfrac{\sqrt{x^2+900}}{1{,}5}$.\\
+$T'(x)=-\dfrac15+\dfrac{x}{1{,}5\sqrt{x^2+900}}=0\Leftrightarrow\sqrt{x^2+900}=\dfrac{10x}{3}\Leftrightarrow 91x^2=8100\Leftrightarrow x=\dfrac{90}{\sqrt{91}}\approx9{,}43$.\\
+$T(0)=36$, $T\left(\dfrac{90}{\sqrt{91}}\right)\approx35{,}08$, $T(80)\approx56{,}96$.\\
+Vậy thời gian ngắn nhất khoảng $35{,}1$ giây.
+}
+\end{ex}
+
+\begin{ex}
+Một khay trồng cây hình vuông $ABCD$ cạnh $60$ cm được treo nằm ngang bằng bốn sợi dây buộc vào bốn góc $A$, $B$, $C$, $D$ và chụm lại tại móc treo $O$; điểm $O$ nằm thẳng phía trên tâm $I$ của khay với $OI=40$ cm (hình bên). Khối lượng của khay cùng cây và đất là $8$ kg. Biết lực căng trên bốn sợi dây có độ lớn bằng nhau, bỏ qua khối lượng các sợi dây và lấy $g=10$ m/s². Tính độ lớn lực căng của mỗi sợi dây (đơn vị: newton, làm tròn kết quả đến hàng phần mười).
+\begin{center}
+\begin{tikzpicture}[scale=0.8,line join=round,font=\footnotesize]
+\useasboundingbox (-0.4,-0.5) rectangle (5,4.5);
+\coordinate (A) at (0,0);
+\coordinate (B) at (3.2,0);
+\coordinate (C) at (4.6,1.2);
+\coordinate (D) at (1.4,1.2);
+\coordinate (I) at (2.3,0.6);
+\coordinate (O) at (2.3,3.9);
+\fill[green!10] (A)--(B)--(C)--(D)--cycle;
+\draw[thick] (O)--(2.3,4.3);
+\draw (O)--(A) (O)--(B) (O)--(C) (A)--(B)--(C);
+\draw[dashed] (A)--(D)--(C) (O)--(D) (O)--(I) (A)--(C) (B)--(D);
+\fill (O) circle (1.2pt) (I) circle (1.2pt);
+\node[left] at (O) {$O$};
+\node[below] at (I) {$I$};
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[above left] at (D) {$D$};
+\end{tikzpicture}
+\end{center}
+\shortans{29,2}
+\loigiai{
+$IA=\dfrac{60\sqrt2}{2}=30\sqrt2$ (cm), $OA=\sqrt{OI^2+IA^2}=\sqrt{1600+1800}=10\sqrt{34}$ (cm).\\
+Trọng lượng $P=8\cdot10=80$ (N). Do tính đối xứng, tổng các thành phần nằm ngang của bốn lực căng bằng $0$; thành phần thẳng đứng cân bằng trọng lực:\\
+$4T\cos\widehat{AOI}=P\Leftrightarrow4T\cdot\dfrac{40}{10\sqrt{34}}=80\Leftrightarrow T=5\sqrt{34}\approx29{,}2$ (N).
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho hình hộp $ABCD.A'B'C'D'$ có $A(1;0;1)$, $B(2;1;2)$, $D(1;-1;1)$ và $C'(4;5;-5)$. Biết $A'(a;b;c)$, tính $a+b+c$.
+\shortans{2}
+\loigiai{
+$ABCD$ là hình bình hành nên $\overrightarrow{AC}=\overrightarrow{AB}+\overrightarrow{AD}=(1;1;1)+(0;-1;0)=(1;0;1)$, suy ra $C(2;0;2)$.\\
+$\overrightarrow{AA'}=\overrightarrow{CC'}=(2;5;-7)$ nên $A'(3;5;-6)$.\\
+Vậy $a+b+c=3+5-6=2$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho hai điểm $A(1;2;3)$ và $B(4;5;6)$. Điểm $M$ thay đổi trên mặt phẳng $(Oxy)$. Tìm giá trị nhỏ nhất của $MA+MB$ (kết quả làm tròn đến hàng phần trăm).
+\shortans{9,95}
+\loigiai{
+$A$, $B$ cùng phía đối với mặt phẳng $(Oxy)$ (cùng có cao độ dương).\\
+Gọi $A'(1;2;-3)$ là điểm đối xứng của $A$ qua $(Oxy)$. Khi đó $MA+MB=MA'+MB\geq A'B$.\\
+$A'B=\sqrt{3^2+3^2+9^2}=\sqrt{99}\approx9{,}95$. Dấu bằng xảy ra khi $M$ là giao điểm của $A'B$ với $(Oxy)$.\\
+Vậy giá trị nhỏ nhất của $MA+MB$ là $\sqrt{99}\approx9{,}95$.
+}
+\end{ex}
+
+\begin{ex}
+Số tiền (nghìn đồng) mà mỗi học sinh trong một nhóm $40$ học sinh chi cho bữa sáng trong $5$ ngày đi học của một tuần được thống kê như sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Số tiền (nghìn đồng)} & $[40;60)$ & $[60;80)$ & $[80;100)$ & $[100;120)$ & $[120;140)$\\
+\hline
+\textbf{Số học sinh} & $5$ & $9$ & $12$ & $10$ & $4$\\
+\hline
+\end{tabular}
+\end{center}
+Tính khoảng tứ phân vị của mẫu số liệu ghép nhóm trên (đơn vị: nghìn đồng, làm tròn kết quả đến hàng phần mười).
+\shortans{36,9}
+\loigiai{
+Cỡ mẫu $n=40$.\\
+$Q_1$ thuộc nhóm $[60;80)$: $Q_1=60+\dfrac{10-5}{9}\cdot20=\dfrac{640}{9}\approx71{,}11$.\\
+$Q_3$ thuộc nhóm $[100;120)$: $Q_3=100+\dfrac{30-26}{10}\cdot20=108$.\\
+$\Delta_Q=108-\dfrac{640}{9}=\dfrac{332}{9}\approx36{,}9$ (nghìn đồng).
+}
+\end{ex}

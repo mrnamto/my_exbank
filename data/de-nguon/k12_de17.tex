@@ -1,0 +1,428 @@
+% Nguon: So GD&DT An Giang - Cum so 07 - De so 02 - De on tap cuoi hoc ki 1 khoi 12, mon Toan, nam hoc 2026-2027, thoi gian 90 phut
+
+\PhanI
+\setcounter{ex}{0}
+
+\begin{ex}
+Cho hàm số bậc bốn $y=f(x)$ có đồ thị là đường cong trong hình dưới đây:
+\begin{center}
+\begin{tikzpicture}[scale=0.5,line join=round,font=\scriptsize]
+\useasboundingbox (-3.6,-3.4) rectangle (3.6,4.3);
+\draw[gray!35] (-3.4,-3) grid (3.4,4);
+\draw[->] (-3.5,0)--(3.5,0) node[below] {$x$};
+\draw[->] (0,-3.2)--(0,4.2) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\foreach \i in {-3,-2,-1,1,2} \node[below] at (\i,0) {$\i$};
+\foreach \j in {1,2,3} \node[left] at (0,\j) {$\j$};
+\foreach \j in {-1,-2,-3} \node[right] at (0,\j) {$\j$};
+\clip (-3.4,-3.05) rectangle (3.4,4);
+\draw[thick,smooth,samples=100,domain=-3.05:3.05] plot (\x,{-0.25*\x*\x*\x*\x+2*\x*\x-1});
+\end{tikzpicture}
+\end{center}
+Hàm số đã cho đồng biến trên khoảng nào dưới đây?
+\choice
+{$(7;+\infty)$}
+{$(-2;3)$}
+{\True $(-\infty;-2)$}
+{$(-2;0)$}
+\loigiai{
+Từ đồ thị, hàm số đồng biến trên các khoảng $(-\infty;-2)$ và $(0;2)$, nghịch biến trên các khoảng $(-2;0)$ và $(2;+\infty)$.\\
+Vậy hàm số đồng biến trên khoảng $(-\infty;-2)$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ có bảng biến thiên như hình bên
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.5,espcl=2.2]
+{$x$/0.8, $f'(x)$/0.8, $y$/2}
+{$-\infty$, $3$, $4$, $8$, $+\infty$}
+\tkzTabLine{,+,z,-,d,-,z,+,}
+\tkzTabVar{-/$-\infty$, +/$4$, -D+/$-\infty$/$+\infty$, -/$-4$, +/$+\infty$}
+\end{tikzpicture}
+\end{center}
+Hàm số $y=f(x)$ có giá trị cực đại bằng?
+\choice
+{$-4$}
+{\True $4$}
+{$3$}
+{$8$}
+\loigiai{
+Đạo hàm đổi dấu từ dương sang âm khi qua $x=3$ nên hàm số đạt cực đại tại $x=3$, giá trị cực đại $y_{\text{CĐ}}=4$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=f(x)$ liên tục và có bảng biến thiên trên đoạn $[-1;3]$ như hình vẽ bên. Khẳng định nào sau đây đúng?
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=1.2,espcl=2.5]
+{$x$/0.8, $y'$/0.8, $y$/2}
+{$-1$, $0$, $2$, $3$}
+\tkzTabLine{,+,z,-,z,+,}
+\tkzTabVar{-/$0$, +/$5$, -/$1$, +/$4$}
+\end{tikzpicture}
+\end{center}
+\choice
+{\True $\max\limits_{[-1;3]}f(x)=f(0)$}
+{$\max\limits_{[-1;3]}f(x)=f(3)$}
+{$\max\limits_{[-1;3]}f(x)=f(2)$}
+{$\max\limits_{[-1;3]}f(x)=f(-1)$}
+\loigiai{
+Từ bảng biến thiên: $f(-1)=0$, $f(0)=5$, $f(2)=1$, $f(3)=4$.\\
+Vậy $\max\limits_{[-1;3]}f(x)=5=f(0)$.
+}
+\end{ex}
+
+\begin{ex}
+\immini[0.6]{
+Cho hàm số $y=f(x)$ liên tục trên đoạn $[-1;3]$ và có đồ thị như hình vẽ bên. Giá trị lớn nhất của hàm số đã cho trên đoạn $[-1;3]$ bằng
+\choice
+{\True $3$}
+{$-2$}
+{$1$}
+{$2$}
+}{
+\begin{tikzpicture}[scale=0.6,line join=round,font=\scriptsize]
+\useasboundingbox (-1.7,-2.9) rectangle (4,3.9);
+\draw[->] (-1.6,0)--(3.9,0) node[below] {$x$};
+\draw[->] (0,-2.8)--(0,3.8) node[left] {$y$};
+\node[below left] at (0,0) {$O$};
+\draw[dashed,thin] (-1,0)--(-1,1)--(0,1);
+\draw[dashed,thin] (2,0)--(2,-2)--(0,-2);
+\draw[dashed,thin] (3,0)--(3,3)--(0,3);
+\node[below] at (-1.15,0) {$-1$};
+\node[above] at (2,0) {$2$};
+\node[below] at (3.15,0) {$3$};
+\node[right] at (0,1.15) {$1$};
+\node[above left] at (0,2) {$2$};
+\node[left] at (0,3) {$3$};
+\node[left] at (0,-2) {$-2$};
+\draw[thick,smooth,samples=50,domain=-1:2] plot (\x,{2-\x*\x});
+\draw[thick] (2,-2)--(3,3);
+\end{tikzpicture}
+}
+\loigiai{
+Từ đồ thị: $f(-1)=1$, $f(0)=2$, $f(2)=-2$, $f(3)=3$.\\
+Vậy giá trị lớn nhất của hàm số trên đoạn $[-1;3]$ bằng $3$, đạt tại $x=3$.
+}
+\end{ex}
+
+\begin{ex}
+Tiệm cận đứng của đồ thị hàm số $y=\dfrac{x+3}{2x-2}$
+\choice
+{$x=\dfrac{1}{2}$}
+{\True $x=1$}
+{$x=-3$}
+{$x=2$}
+\loigiai{
+Tập xác định $D=\mathbb{R}\setminus\{1\}$.\\
+$\lim\limits_{x\to1^+}\dfrac{x+3}{2x-2}=+\infty$ nên $x=1$ là tiệm cận đứng của đồ thị hàm số.
+}
+\end{ex}
+
+\begin{ex}
+Đường cong trong hình bên là đồ thị của hàm số nào dưới đây?
+\begin{center}
+\begin{tikzpicture}[scale=0.3,line join=round,font=\scriptsize]
+\useasboundingbox (-5.2,-8.2) rectangle (5.6,8.2);
+\draw[->] (-5,0)--(5.4,0) node[below] {$x$};
+\draw[->] (0,-8)--(0,8) node[left] {$y$};
+\node[below right] at (0,0) {$O$};
+\draw[dashed,thin] (2,0)--(2,4)--(0,4);
+\draw[dashed,thin] (-2,0)--(-2,-4)--(0,-4);
+\node[below] at (2,0) {$2$};
+\node[above] at (-2,0) {$-2$};
+\node[left] at (0,4) {$4$};
+\node[right] at (0,-4) {$-4$};
+\draw[thin] (-5,-5)--(5.4,5.4);
+\draw[thick,smooth,samples=80,domain=0.52:5.2] plot (\x,{\x+4/\x});
+\draw[thick,smooth,samples=80,domain=-5:-0.52] plot (\x,{\x+4/\x});
+\end{tikzpicture}
+\end{center}
+\choice
+{$y=\dfrac{x-1}{x+1}$}
+{$y=x^4-2x^2$}
+{\True $y=\dfrac{x^2+4}{x}$}
+{$y=x^3-3x^2$}
+\loigiai{
+Đồ thị có tiệm cận đứng $x=0$ và tiệm cận xiên nên loại các phương án A, B, D.\\
+Với $y=\dfrac{x^2+4}{x}=x+\dfrac4x$: tiệm cận đứng $x=0$, tiệm cận xiên $y=x$; $y'=1-\dfrac{4}{x^2}=0\Leftrightarrow x=\pm2$; $y(2)=4$, $y(-2)=-4$, khớp với đồ thị.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=\dfrac{2x-4}{x-1}$. Tọa độ giao điểm của đồ thị và trục $Oy$ là
+\choice
+{$(2;0)$}
+{$(0;2)$}
+{$(4;0)$}
+{\True $(0;4)$}
+\loigiai{
+Cho $x=0\Rightarrow y=\dfrac{-4}{-1}=4$. Vậy giao điểm của đồ thị với trục $Oy$ là $(0;4)$.
+}
+\end{ex}
+
+\begin{ex}
+Kết quả thu thập điểm số môn Toán của 25 học sinh khi tham gia kì thi học sinh giỏi toán 12 (thang điểm 20) cho ta bảng tần số ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+Nhóm & $[4;8)$ & $[8;12)$ & $[12;16)$ & $[16;20)$ \\
+\hline
+Số học sinh & $8$ & $12$ & $3$ & $2$ \\
+\hline
+\end{tabular}
+\end{center}
+Khoảng biến thiên của mẫu số liệu ghép nhóm trên là
+\choice
+{$R=4$}
+{$R=20$}
+{\True $R=16$}
+{$R=12$}
+\loigiai{
+Khoảng biến thiên của mẫu số liệu ghép nhóm: $R=20-4=16$.
+}
+\end{ex}
+
+\begin{ex}
+Một mẫu số liệu ghép nhóm có phương sai bằng 25 thì có độ lệch chuẩn bằng
+\choice
+{$4$}
+{\True $5$}
+{$256$}
+{$50$}
+\loigiai{
+Độ lệch chuẩn $s=\sqrt{s^2}=\sqrt{25}=5$.
+}
+\end{ex}
+
+\begin{ex}
+Cho tứ diện $ABCD$. Hỏi có bao nhiêu vectơ khác vectơ $\overrightarrow{0}$ mà mỗi vectơ có điểm đầu, điểm cuối là hai đỉnh của tứ diện $ABCD$?
+\choice
+{\True $12$}
+{$4$}
+{$10$}
+{$8$}
+\loigiai{
+Mỗi vectơ ứng với một cặp có thứ tự gồm hai đỉnh phân biệt nên có $4\cdot3=12$ vectơ.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho đoạn thẳng $AB$ có $A(3;1;-1)$ và $B(-1;5;7)$. Tọa độ trung điểm $M$ của $AB$ là
+\choice
+{$M(2;6;6)$}
+{\True $M(1;3;3)$}
+{$M(-1;3;-3)$}
+{$\overrightarrow{a}(-2;-6;-6)$}
+\loigiai{
+$M\left(\dfrac{3+(-1)}{2};\dfrac{1+5}{2};\dfrac{-1+7}{2}\right)=(1;3;3)$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$ cho hai vectơ $\overrightarrow{u}=(1;2;-2)$ và $\overrightarrow{v}=(2;-2;3)$. Tọa độ của vectơ $\overrightarrow{u}+\overrightarrow{v}$ là
+\choice
+{$(-1;4;-5)$}
+{$(1;-4;5)$}
+{\True $(3;0;1)$}
+{$(3;0;-1)$}
+\loigiai{
+$\overrightarrow{u}+\overrightarrow{v}=(1+2;2-2;-2+3)=(3;0;1)$.
+}
+\end{ex}
+
+\PhanII
+
+\begin{ex}
+Cho hàm số $y=x^3-3x+2$. Khi đó
+\choiceTF
+{Tập xác định của hàm số đã cho là $(0;+\infty)$}
+{\True Đồ thị của hàm số đã cho đi qua điểm $(0;2)$}
+{Hàm số đạt cực trị tại $x=0$}
+{\True Giá trị lớn nhất của hàm số đã cho trên đoạn $[0;2]$ bằng $4$}
+\loigiai{
+a) Sai. Tập xác định $D=\mathbb{R}$.\\
+b) Đúng. $y(0)=2$ nên đồ thị đi qua điểm $(0;2)$.\\
+c) Sai. $y'=3x^2-3=0\Leftrightarrow x=\pm1$; $y'(0)=-3\neq0$ nên hàm số không đạt cực trị tại $x=0$ (hàm số đạt cực trị tại $x=\pm1$).\\
+d) Đúng. Trên $[0;2]$: $y(0)=2$, $y(1)=0$, $y(2)=4$. Vậy $\max\limits_{[0;2]}y=4$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian $Oxyz$, cho vectơ $\overrightarrow{a}=(2;-2;-4)$, $\overrightarrow{b}=(1;-1;1)$. Xét tính đúng sai của các mệnh đề sau:
+\choiceTF
+{\True $\overrightarrow{a}+\overrightarrow{b}=(3;-3;-3)$}
+{$\overrightarrow{a}$ và $\overrightarrow{b}$ cùng phương}
+{\True $\left|\overrightarrow{b}\right|=\sqrt{3}$}
+{$\cos\left(\overrightarrow{a},\overrightarrow{b}\right)=1$}
+\loigiai{
+a) Đúng. $\overrightarrow{a}+\overrightarrow{b}=(2+1;-2-1;-4+1)=(3;-3;-3)$.\\
+b) Sai. $\dfrac21=\dfrac{-2}{-1}=2\neq\dfrac{-4}{1}$ nên hai vectơ không cùng phương.\\
+c) Đúng. $\left|\overrightarrow{b}\right|=\sqrt{1^2+(-1)^2+1^2}=\sqrt3$.\\
+d) Sai. $\overrightarrow{a}\cdot\overrightarrow{b}=2+2-4=0$ nên $\cos\left(\overrightarrow{a},\overrightarrow{b}\right)=0$.
+}
+\end{ex}
+
+\begin{ex}
+Tìm hiểu thời gian xem ti vi trong tuần trước (đơn vị: giờ) của một số học sinh thu được kết quả sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Thời gian(giờ) & $[0;5)$ & $[5;10)$ & $[10;15)$ & $[15;20)$ & $[20;25)$ \\
+\hline
+Số học sinh & $8$ & $16$ & $4$ & $2$ & $2$ \\
+\hline
+\end{tabular}
+\end{center}
+Các mệnh đề sau đúng hay sai?
+\choiceTF
+{Giá trị đại diện nhóm $[5;10)$ là $5$}
+{\True Thời gian xem tivi trung bình của học sinh là $\overline{x}=8{,}4375$ (giờ)}
+{\True Phương sai của mẫu số liệu đã cho bằng $28{,}81$ (làm tròn đến hàng phần trăm)}
+{\True Độ lệch chuẩn của mẫu số liệu lớn hơn $5$}
+\loigiai{
+Cỡ mẫu $n=8+16+4+2+2=32$. Giá trị đại diện các nhóm: $2{,}5$; $7{,}5$; $12{,}5$; $17{,}5$; $22{,}5$.\\
+a) Sai. Giá trị đại diện nhóm $[5;10)$ là $\dfrac{5+10}{2}=7{,}5$.\\
+b) Đúng. $\overline{x}=\dfrac{8\cdot2{,}5+16\cdot7{,}5+4\cdot12{,}5+2\cdot17{,}5+2\cdot22{,}5}{32}=\dfrac{270}{32}=8{,}4375$.\\
+c) Đúng. $s^2=\dfrac{8\cdot2{,}5^2+16\cdot7{,}5^2+4\cdot12{,}5^2+2\cdot17{,}5^2+2\cdot22{,}5^2}{32}-8{,}4375^2=100-71{,}19140625\approx28{,}81$.\\
+d) Đúng. $s=\sqrt{28{,}80859375}\approx5{,}37>5$.
+}
+\end{ex}
+
+\begin{ex}
+Một cơ sở sản xuất khăn mặt đang bán mỗi chiếc khăn với giá $30000$ đồng một chiếc và mỗi tháng cơ sở bán được trung bình $3000$ chiếc khăn. Cơ sở sản xuất đang có kế hoạch tăng giá bán để có lợi nhận tốt hơn. Sau khi tham khảo thị trường, người quản lý thấy rằng nếu từ mức giá $30000$ đồng mà cứ tăng giá thêm $1000$ đồng thì mỗi tháng sẽ bán ít hơn $100$ chiếc. Biết vốn sản xuất một chiếc khăn không thay đổi là $18000$
+\choiceTF
+{Để đạt lợi nhuận lớn nhất thì mỗi chiếc khăn cần tăng thêm $10000$ đồng}
+{\True Để đạt lợi nhuận lớn nhất thì mỗi chiếc khăn cần bán với giá $39000$ đồng}
+{\True Để đạt lợi nhuận lớn nhất thì sau khi tăng giá mỗi chiếc khăn lãi $21000$ đồng}
+{Để đạt lợi nhuận lớn nhất thì số khăn bán ra giảm $800$ chiếc}
+\loigiai{
+Gọi $x$ (nghìn đồng, $0\le x\le30$) là số tiền tăng thêm mỗi chiếc. Giá bán $30+x$ (nghìn đồng), số khăn bán được $3000-100x$, lãi mỗi chiếc $12+x$ (nghìn đồng).\\
+Lợi nhuận $L(x)=(12+x)(3000-100x)=100(12+x)(30-x)$ (nghìn đồng).\\
+$L'(x)=100(18-2x)=0\Leftrightarrow x=9$; $L'$ đổi dấu từ dương sang âm qua $x=9$ nên $L$ lớn nhất khi $x=9$.\\
+a) Sai. Cần tăng thêm $9000$ đồng.\\
+b) Đúng. Giá bán $30000+9000=39000$ đồng.\\
+c) Đúng. Lãi mỗi chiếc $39000-18000=21000$ đồng.\\
+d) Sai. Số khăn bán ra giảm $100\cdot9=900$ chiếc.
+}
+\end{ex}
+
+\PhanIII
+
+\begin{ex}
+Biết đường thẳng đi qua hai điểm cực trị của đồ thị của hàm số $y=-x^3+3x^2+9x+1$ là $ax+by+4=0$. Tính $a+2b$.
+\shortans{6}
+\loigiai{
+$y'=-3x^2+6x+9=0\Leftrightarrow x=-1$ hoặc $x=3$.\\
+Hai điểm cực trị $A(-1;-4)$, $B(3;28)$. Đường thẳng $AB$: $y=8x+4\Leftrightarrow8x-y+4=0$.\\
+Suy ra $a=8$, $b=-1$. Vậy $a+2b=6$.
+}
+\end{ex}
+
+\begin{ex}
+Cho hàm số $y=\dfrac{5x-3}{2x+6}$. Đồ thị hàm số có đường tiệm cận đứng và ngang lần lượt là các đường thẳng $x=a$ và $y=b$. Tính $a+4b$?
+\shortans{7}
+\loigiai{
+Tiệm cận đứng $x=-3$, tiệm cận ngang $y=\dfrac52$. Suy ra $a=-3$, $b=\dfrac52$.\\
+Vậy $a+4b=-3+10=7$.
+}
+\end{ex}
+
+\begin{ex}
+Bác nông dân có ba tấm lưới thép B40, mỗi tấm dài $\sqrt{\dfrac{700}{\sqrt{3}}}\,(m)$ và muốn rào một khu vườn có dạng hình thang cân $ABCD$ như trong hình vẽ. Khu vườn có 3 mặt rào, mặt còn lại tiếp giáp với bờ sông nên không cần rào. Hỏi diện tích lớn nhất mà bác nông dân có thể rào được là bao nhiêu mét vuông?
+\begin{center}
+\begin{tikzpicture}[scale=0.75,line join=round,font=\footnotesize]
+\useasboundingbox (-1.2,-0.7) rectangle (7.2,3.6);
+\draw[blue!70!black,thick] (0,0)--(1.5,2.6)--(4.5,2.6)--(6,0);
+\draw[blue!70!black,thick] (0,0)--(6,0);
+\draw[blue!70!black] (0,-0.3)--(6,-0.3) (0,0)--(0,-0.3) (6,0)--(6,-0.3);
+\draw[blue!70!black,dashed] (0,-0.15)--(6,-0.15);
+\node[above left] at (1.5,2.6) {$A$};
+\node[above right] at (4.5,2.6) {$B$};
+\node[right] at (6,0) {$C$};
+\node[left] at (0,0) {$D$};
+\node[above] at (3,2.6) {$\sqrt{\frac{700}{\sqrt3}}$};
+\node[left] at (0.65,1.5) {$\sqrt{\frac{700}{\sqrt3}}$};
+\node[right] at (5.35,1.5) {$\sqrt{\frac{700}{\sqrt3}}$};
+\end{tikzpicture}
+\end{center}
+\shortans{525}
+\loigiai{
+Đặt $a=\sqrt{\dfrac{700}{\sqrt3}}$, ta có $AD=AB=BC=a$. Gọi $\alpha=\widehat{ADC}$ với $0<\alpha<\dfrac{\pi}{2}$.\\
+Chiều cao $h=a\sin\alpha$, đáy lớn $DC=a+2a\cos\alpha$.\\
+Diện tích $S(\alpha)=\dfrac{(AB+DC)h}{2}=a^2\sin\alpha(1+\cos\alpha)$.\\
+$S'(\alpha)=a^2(\cos\alpha+\cos2\alpha)=a^2(2\cos\alpha-1)(\cos\alpha+1)=0\Leftrightarrow\cos\alpha=\dfrac12\Leftrightarrow\alpha=\dfrac{\pi}{3}$.\\
+$S'$ đổi dấu từ dương sang âm qua $\alpha=\dfrac\pi3$ nên $S_{\max}=a^2\cdot\dfrac{\sqrt3}{2}\cdot\dfrac32=\dfrac{3\sqrt3}{4}\cdot\dfrac{700}{\sqrt3}=525$ (m$^2$).
+}
+\end{ex}
+
+\begin{ex}
+Một công ty bất động sản Đất Vàng thực hiện cuộc khảo sát khách hàng xem họ có nhu cầu mua nhà ở mức giá nào để tiến hành dự án xây nhà ở Thăng Long group sắp tới. Kết quả khảo sát 500 khách hàng được ghi lại ở bảng sau:
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Mức giá (triệu đồng) & $[10;14)$ & $[14;18)$ & $[18;22)$ & $[22;26)$ & $[26;30)$ \\
+\hline
+Số khách hàng & $75$ & $105$ & $179$ & $96$ & $45$ \\
+\hline
+\end{tabular}
+\end{center}
+Độ lệch chuẩn (làm tròn đến hàng phần trăm) của mức giá đất là bao nhiêu?
+\shortans{4,64}
+\loigiai{
+Giá trị đại diện các nhóm: $12$; $16$; $20$; $24$; $28$; cỡ mẫu $n=500$.\\
+$\overline{x}=\dfrac{75\cdot12+105\cdot16+179\cdot20+96\cdot24+45\cdot28}{500}=\dfrac{9724}{500}=19{,}448$.\\
+$s^2=\dfrac{75\cdot12^2+105\cdot16^2+179\cdot20^2+96\cdot24^2+45\cdot28^2}{500}-19{,}448^2=\dfrac{199856}{500}-19{,}448^2=21{,}487296$.\\
+$s=\sqrt{21{,}487296}\approx4{,}64$.
+}
+\end{ex}
+
+\begin{ex}
+Trong không gian với một hệ trục toạ độ cho trước (đơn vị đo lấy theo kilômét), ra đa phát hiện một chiếc máy bay di chuyển với vận tốc và hướng không đổi từ điểm $A(800;500;7)$ đến điểm $B(940;550;9)$ trong 10 phút. Nếu máy bay tiếp tục giữ nguyên vận tốc và hướng bay thì toạ độ của máy bay sau 5 phút tiếp theo là $C(x;y;z)$. Tính $x+y+z$.
+\shortans{1595}
+\loigiai{
+Máy bay chuyển động thẳng đều nên $\overrightarrow{BC}=\dfrac{5}{10}\overrightarrow{AB}=\dfrac12(140;50;2)=(70;25;1)$.\\
+Suy ra $C(1010;575;10)$. Vậy $x+y+z=1010+575+10=1595$.
+}
+\end{ex}
+
+\begin{ex}
+Một chậu cây được đặt trên một giá đỡ có bốn chân với điểm đặt $S(0;0;30)$ và các điểm chạm mặt đất của bốn chân lần lượt là $A(30;0;0)$, $B(0;30;0)$, $C(-30;0;0)$, $D(0;-30;0)$ (đơn vị cm). Cho biết trọng lực tác dụng lên chậu cây có độ lớn $60N$ và được phân bố thành bốn lực $\overrightarrow{F_1},\overrightarrow{F_2},\overrightarrow{F_3},\overrightarrow{F_4}$ có độ lớn bằng nhau như hình vẽ. Tính $\left|\overrightarrow{F_1}+2\overrightarrow{F_2}+3\overrightarrow{F_3}+4\overrightarrow{F_4}\right|$ (kết quả làm tròn đến hàng đơn vị)
+\begin{center}
+\begin{tikzpicture}[scale=1.4,line join=round,font=\footnotesize,>=stealth]
+\useasboundingbox (-2.2,-1.3) rectangle (2.5,2.9);
+\coordinate (O) at (0,0);
+\coordinate (A) at (-0.8,-0.7);
+\coordinate (C) at (0.8,0.7);
+\coordinate (B) at (1.6,0);
+\coordinate (D) at (-1.6,0);
+\coordinate (S) at (0,2.2);
+\draw[->] (-1.9,0)--(2.3,0) node[below right] {$y$};
+\draw[->] (0,-1.1)--(0,2.8) node[left] {$z$};
+\draw[->] (1.6,1.4)--(-1.1,-0.96) node[left] {$x$};
+\draw (S)--(A) (S)--(B) (S)--(C) (S)--(D);
+\draw[red,thick,->] (S)--($(S)!0.5!(A)$) node[left=1pt] {$\overrightarrow{F_1}$};
+\draw[red,thick,->] (S)--($(S)!0.4!(B)$) node[right=1pt] {$\overrightarrow{F_2}$};
+\draw[red,thick,->] (S)--($(S)!0.6!(C)$) node[below left=-2pt] {$\overrightarrow{F_3}$};
+\draw[red,thick,->] (S)--($(S)!0.4!(D)$) node[above left=-1pt] {$\overrightarrow{F_4}$};
+\fill (S) circle (1pt) (A) circle (0.8pt) (B) circle (0.8pt) (C) circle (0.8pt) (D) circle (0.8pt);
+\node[above left] at (S) {$S$};
+\node[below right] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node[below right] at (O) {$O$};
+\end{tikzpicture}
+\end{center}
+\shortans{156}
+\loigiai{
+Ta có $\overrightarrow{SA}=(30;0;-30)$, $\overrightarrow{SB}=(0;30;-30)$, $\overrightarrow{SC}=(-30;0;-30)$, $\overrightarrow{SD}=(0;-30;-30)$, cùng độ dài $30\sqrt2$.\\
+Bốn lực có cùng độ lớn và cùng hướng với $\overrightarrow{SA},\overrightarrow{SB},\overrightarrow{SC},\overrightarrow{SD}$ nên $\overrightarrow{F_1}=k\overrightarrow{SA}$, $\overrightarrow{F_2}=k\overrightarrow{SB}$, $\overrightarrow{F_3}=k\overrightarrow{SC}$, $\overrightarrow{F_4}=k\overrightarrow{SD}$ với $k>0$.\\
+Tổng bốn lực bằng trọng lực: $k(0;0;-120)=(0;0;-60)\Rightarrow k=\dfrac12$.\\
+Suy ra $\overrightarrow{F_1}+2\overrightarrow{F_2}+3\overrightarrow{F_3}+4\overrightarrow{F_4}=\dfrac12(30-90;\,60-120;\,-30-60-90-120)=(-30;-30;-150)$.\\
+Vậy $\left|\overrightarrow{F_1}+2\overrightarrow{F_2}+3\overrightarrow{F_3}+4\overrightarrow{F_4}\right|=\sqrt{900+900+22500}=90\sqrt3\approx156$ (N).
+}
+\end{ex}
