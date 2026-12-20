@@ -1,0 +1,66 @@
+# Tuỳ chọn: biên dịch PDF miễn phí từ gói .zip mà web xuất ra (nút "Gói in PDF").
+# Cách dùng: tải file .zip vào thư mục bien-dich/ của kho (Add file → Upload files → Commit changes).
+# Xong (3–5 phút), mở lượt chạy trong tab Actions, tải mục "pdf" ở phần Artifacts.
+# Chạy tay (Actions → Biên dịch PDF → Run workflow) thì dịch lại mọi gói trong bien-dich/.
+name: Biên dịch PDF
+
+on:
+  push:
+    paths: ['bien-dich/**.zip']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Giải nén các gói .zip
+        env:
+          BEFORE: ${{ github.event.before }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          shopt -s nullglob
+          # Lần đẩy file: chỉ dịch các gói mới/đổi; chạy tay: dịch tất cả.
+          files=()
+          if [ "$EVENT" = "push" ] && [ -n "$BEFORE" ] && git cat-file -e "$BEFORE" 2>/dev/null; then
+            while IFS= read -r f; do [ -f "$f" ] && files+=("$f"); done < <(git diff --name-only "$BEFORE" "$GITHUB_SHA" -- 'bien-dich/*.zip')
+          fi
+          [ ${#files[@]} -eq 0 ] && files=(bien-dich/*.zip)
+          [ ${#files[@]} -eq 0 ] && { echo "Không có file .zip nào trong bien-dich/"; exit 1; }
+          mkdir -p build
+          for z in "${files[@]}"; do
+            n=$(basename "$z" .zip | tr -c 'A-Za-z0-9_.\n-' '_')
+            mkdir -p "build/$n"
+            unzip -o -q "$z" -d "build/$n"
+            [ -f "build/$n/main.tex" ] || { echo "::warning::$z không có main.tex, bỏ qua"; rm -rf "build/$n"; }
+            echo "Sẽ dịch: $z"
+          done
+
+      - uses: xu-cheng/latex-action@v4
+        with:
+          root_file: build/*/main.tex
+          work_in_root_file_dir: true
+          continue_on_error: true
+
+      - name: Gom PDF
+        if: always()
+        run: |
+          mkdir -p pdf
+          for d in build/*/; do
+            n=$(basename "$d")
+            if [ -f "$d/main.pdf" ]; then cp "$d/main.pdf" "pdf/$n.pdf"; else cp "$d/main.log" "pdf/$n.LOI.log" 2>/dev/null || true; fi
+          done
+          ls -la pdf
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: pdf
+          path: pdf/
+          if-no-files-found: warn
