@@ -85,7 +85,8 @@ select { padding-right: 26px; }
 .alert .x { position: absolute; right: 8px; top: 6px; }
 .toasts { position: fixed; right: 20px; bottom: 20px; display: flex; flex-direction: column; gap: 8px; z-index: 100; }
 .toast { background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.2); max-width: 420px; white-space: pre-wrap; animation: pop .2s ease-out; }
-.toast.err { background: var(--red); } @keyframes pop { from { transform: translateY(8px); opacity: 0; } }
+.toast.err { background: var(--red); } .toast.warn { background: #9a5b00; }
+.tx-tikz { max-width: 100%; height: auto; display: inline-block; } @keyframes pop { from { transform: translateY(8px); opacity: 0; } }
 .spinner { display: flex; align-items: center; gap: 10px; color: var(--mute); padding: 10px 0; }
 .spinner span { width: 18px; height: 18px; border: 2px solid var(--sky-2); border-top-color: var(--blue); border-radius: 50%; animation: spin .8s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }

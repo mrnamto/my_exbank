@@ -4,7 +4,8 @@ import { zipSync, strToU8 } from 'fflate';
 import { parseExamFile, permuteChoices, answerOf } from '../../../server/src/tex/parse.mjs';
 import { prepareCatalog, autoTag, mainLevelOfItems } from '../../../server/src/tex/autotag.mjs';
 import { importMatrixFile, matrixToCsv, matrixToXlsx, fileSlug } from '../../../server/src/matrixio.mjs';
-import { db, ready, save, rebuild, fail, nextId, now, fetchText, fetchBytes, AppError } from './store.js';
+import { db, ready, save, rebuild, fail, nextId, now, fetchText, fetchBytes, fetchJson, AppError } from './store.js';
+import { buildExamDocx } from '../word/export.js';
 
 export { AppError };
 export const GRADES = [10, 11, 12];
@@ -15,7 +16,7 @@ const LEVEL_NAMES = { B: 'Biết', H: 'Hiểu', V: 'Vận dụng' };
 const TYPES = ['TN', 'DS', 'TLN', 'TL'];
 
 export class FileResult {
-  constructor(name, type, data) { this.name = name; this.type = type; this.data = data; }
+  constructor(name, type, data, note) { this.name = name; this.type = type; this.data = data; this.note = note; }
 }
 
 // ======================= Danh mục =======================
@@ -718,6 +719,56 @@ on('GET', '/sets/:id/bundle', async ({ params, query }) => {
   const suffix = `${which === 'all' ? '' : '_' + set.versions[which].maDe}${solutions ? '_co_loi_giai' : ''}.zip`;
   return new FileResult(fileName(set, suffix), 'application/zip', zipSync(files, { level: 6 }));
 });
+// ======================= Xuất Word (.docx, công thức OMML) =======================
+let tikzIndex = null;
+async function loadFigure(key) {
+  tikzIndex ||= await fetchJson('data/hinh-tikz/index.json').then((j) => j.hinh).catch(() => ({}));
+  const f = tikzIndex[key];
+  if (!f?.ok) return null;
+  const [png, svg] = await Promise.all([fetchBytes(`data/hinh-tikz/${key}.png`), fetchBytes(`data/hinh-tikz/${key}.svg`)]);
+  return png ? { png, svg, w: f.w, h: f.h } : null;
+}
+async function loadImage(img) {
+  const known = db.manifest.hinh.find((x) => x === img || x.replace(/\.[a-z]+$/i, '') === img);
+  const bytes = known ? await fetchBytes('data/' + known) : null;
+  return bytes ? { bytes } : null;
+}
+const DOCX_MIME = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
+const DOCX_SUFFIX = { de: '', full: '_co_dap_an_loi_giai', dapan: '_dap_an_loi_giai' };
+
+async function versionDocx(set, version, mode) {
+  const questions = expandVersion(version).filter((it) => !it.missing)
+    .map((it) => ({ type: it.q.type, tex: questionTex(it), correct: it.q.correctShown }));
+  return buildExamDocx({ ten: set.ten, lop: set.lop, tieuDe: set.options.tieuDe, maDe: version.maDe, questions, mode, loadFigure, loadImage });
+}
+function docxNote(ws) {
+  const parts = [];
+  if (ws.missing.length) parts.push(`${ws.missing.length} hình chưa có ảnh dịch sẵn (để ô chữ đỏ trong file)`);
+  const cmds = [...new Set([...ws.unknownMath, ...ws.unknownText])];
+  if (cmds.length) parts.push(`lệnh chưa đổi được: ${cmds.slice(0, 8).join(' ')}`);
+  return parts.length ? 'Lưu ý: ' + parts.join('; ') : null;
+}
+on('GET', '/sets/:id/docx', async ({ params, query }) => {
+  const set = loadSet(params.id);
+  const mode = ['de', 'full', 'dapan'].includes(query.mode) ? query.mode : 'de';
+  if (query.v != null && query.v !== 'all') {
+    const v = set.versions[Number(query.v)] ?? fail('Không có mã đề này');
+    const r = await versionDocx(set, v, mode);
+    return new FileResult(fileName(set, `_${v.maDe}${DOCX_SUFFIX[mode]}.docx`), DOCX_MIME, r.bytes, docxNote(r.warnings));
+  }
+  // Tất cả mã: mỗi mã một file đề và một file đáp án + lời giải
+  const files = {}; const ws = { missing: [], unknownMath: [], unknownText: [] };
+  for (const v of set.versions) {
+    for (const m of mode === 'de' ? ['de', 'dapan'] : [mode]) {
+      const r = await versionDocx(set, v, m);
+      files[fileName(set, `_${v.maDe}${DOCX_SUFFIX[m]}.docx`)] = [r.bytes, { level: 0 }];
+      for (const k of Object.keys(ws)) ws[k].push(...r.warnings[k]);
+    }
+  }
+  for (const k of Object.keys(ws)) ws[k] = [...new Set(ws[k])];
+  return new FileResult(fileName(set, '_word.zip'), 'application/zip', zipSync(files), docxNote(ws));
+});
+
 on('GET', '/sets/:id/answers', ({ params, query }) => {
   const set = loadSet(params.id);
   if (query.format === 'csv') return new FileResult(fileName(set, '_dap_an.csv'), 'text/csv;charset=utf-8', answerCsv(set));

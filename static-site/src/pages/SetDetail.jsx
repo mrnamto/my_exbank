@@ -16,6 +16,7 @@ export default function SetDetail({ id }) {
   const [showSol, setShowSol] = useState(false);
   const [pick, setPick] = useState(null);
   const [help, setHelp] = useState(false);
+  const [wordHelp, setWordHelp] = useState(false);
   const [regen, setRegen] = useState(false);
   const [title, setTitle] = useState(false);
 
@@ -50,6 +51,13 @@ export default function SetDetail({ id }) {
           <Btn kind="secondary" small onClick={() => download(`/sets/${id}/bundle?loigiai=1`)}>Có lời giải + đáp án</Btn>
           <Btn small onClick={() => download(`/sets/${id}/bundle?loigiai=0&v=${vi}`)}>Chỉ mã {v.maDe}</Btn>
           <Btn small onClick={() => setHelp(true)}>Cách ra PDF?</Btn>
+        </div>
+        <div className="export-group"><small>Word (.docx, công thức sửa được trong Word)</small>
+          <Btn kind="primary" small onClick={() => download(`/sets/${id}/docx?v=${vi}&mode=de`)}>Đề mã {v.maDe}</Btn>
+          <Btn kind="secondary" small onClick={() => download(`/sets/${id}/docx?v=${vi}&mode=full`)}>Đề + đáp án + lời giải</Btn>
+          <Btn small onClick={() => download(`/sets/${id}/docx?v=${vi}&mode=dapan`)}>Đáp án + lời giải riêng</Btn>
+          <Btn small onClick={() => download(`/sets/${id}/docx?v=all&mode=de`)}>Tất cả mã (.zip: đề + đáp án)</Btn>
+          <Btn small onClick={() => setWordHelp(true)}>Về file Word?</Btn>
         </div>
         <div className="export-group"><small>Thân đề TeX (exlite)</small>
           <Btn small onClick={() => download(`/sets/${id}/tex?v=${vi}`)}>Mã {v.maDe} (.tex)</Btn>
@@ -118,6 +126,7 @@ export default function SetDetail({ id }) {
 
       {pick && <PickDialog id={id} vi={vi} item={pick} catalog={catalog.data} onClose={() => setPick(null)} onPick={(rid) => { swap(pick, rid); setPick(null); }} />}
       {help && <PdfHelp onClose={() => setHelp(false)} />}
+      {wordHelp && <WordHelp onClose={() => setWordHelp(false)} />}
       {regen && <RegenDialog s={s} onClose={() => setRegen(false)} onDone={(r) => { set.setData(r); setRegen(false); toast('Đã tạo lại các câu chưa khoá'); }} />}
       {title && <TitleDialog s={s} onClose={() => setTitle(false)} onDone={(r) => { set.setData(r); setTitle(false); toast('Đã lưu tiêu đề'); }} />}
     </>
@@ -250,6 +259,22 @@ function PdfHelp({ onClose }) {
       </ol>
       <h4>Cách 3 · Máy có TeX Live/MiKTeX</h4>
       <p>Giải nén rồi chạy <code>pdflatex main.tex</code> hai lần.</p>
+    </Modal>
+  );
+}
+
+function WordHelp({ onClose }) {
+  return (
+    <Modal wide title="Xuất file Word" onClose={onClose} footer={<Btn kind="primary" onClick={onClose}>Đã hiểu</Btn>}>
+      <p>File Word được tạo ngay trên trình duyệt, không cần máy chủ, không cần Overleaf.</p>
+      <ul className="help-steps">
+        <li><b>Công thức</b> là công thức gốc của Word (Equation): bấm vào là sửa được. Có MathType thì dùng <b>MathType → Convert Equations</b> để đổi sang MathType.</li>
+        <li><b>Hình vẽ, bảng biến thiên</b> là ảnh đã dịch sẵn từ TikZ (nét SVG trên Word 2016 trở lên, ảnh PNG trên bản cũ). Muốn sửa hình thì sửa mã TikZ trong file đề.</li>
+        <li><b>Đề</b>: không đánh dấu đáp án. <b>Đề + đáp án + lời giải</b>: phương án đúng tô đỏ, gạch chân; có lời giải dưới mỗi câu và bảng đáp án cuối file. <b>Đáp án + lời giải riêng</b>: bảng đáp án và lời giải, không chép lại đề.</li>
+        <li><b>Tất cả mã</b>: file .zip, mỗi mã đề có một file đề và một file đáp án + lời giải.</li>
+        <li>Phông chữ Times New Roman 12, khổ A4. Tiêu đề lấy từ nút <b>Tiêu đề in</b>.</li>
+        <li>Câu tải lên sau này có hình TikZ mới thì hình đó chưa có ảnh: file Word để ô chữ đỏ ở chỗ hình. Chạy lại <code>node tools/render-figures.mjs</code> rồi đưa lên GitHub để có ảnh.</li>
+      </ul>
     </Modal>
   );
 }

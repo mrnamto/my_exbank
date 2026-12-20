@@ -40,6 +40,7 @@ export async function download(url) {
     const r = await req('GET', url);
     if (!(r instanceof FileResult)) throw new ApiError('Lệnh này không tạo file');
     saveFile(r.name, r.data, r.type);
+    if (r.note) window.dispatchEvent(new CustomEvent('emb:toast', { detail: { text: r.note, kind: 'warn' } }));
   } catch (e) { report(e); }
 }
 

@@ -9,7 +9,7 @@ export function ToastProvider({ children }) {
   const push = useCallback((text, kind = 'ok') => {
     const id = Math.random();
     setItems((x) => [...x, { id, text, kind }]);
-    setTimeout(() => setItems((x) => x.filter((t) => t.id !== id)), kind === 'err' ? 9000 : 3500);
+    setTimeout(() => setItems((x) => x.filter((t) => t.id !== id)), kind === 'err' || kind === 'warn' ? 9000 : 3500);
   }, []);
   useEffect(() => {
     const h = (e) => push(e.detail.text, e.detail.kind);

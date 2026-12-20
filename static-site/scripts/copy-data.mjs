@@ -24,6 +24,10 @@ for (const f of jsonFiles(path.join(root, 'data/danh-muc'))) { copy(path.join(ro
 for (const f of jsonFiles(path.join(root, 'data/ma-tran-mau'))) { copy(path.join(root, 'data/ma-tran-mau', f), path.join(out, 'ma-tran-mau', f)); manifest.maTranMau.push(f); }
 const hinh = path.join(root, 'data/hinh');
 if (fs.existsSync(hinh)) for (const f of fs.readdirSync(hinh)) { copy(path.join(hinh, f), path.join(out, 'hinh', f)); manifest.hinh.push('hinh/' + f); }
+// Hình TikZ / bảng biến thiên đã dịch sẵn (node tools/render-figures.mjs): SVG để xem, PNG + SVG để chèn vào Word
+const tikz = path.join(root, 'data/hinh-tikz');
+let soHinhTikz = 0;
+if (fs.existsSync(tikz)) for (const f of fs.readdirSync(tikz)) if (/\.(svg|png)$|^index\.json$/.test(f)) { copy(path.join(tikz, f), path.join(out, 'hinh-tikz', f)); if (f.endsWith('.svg')) soHinhTikz++; }
 for (const f of ['exlite.sty', 'gotat.sty', 'templates/main.tex']) copy(path.join(root, 'tex', f), path.join(out, 'tex', f));
 fs.writeFileSync(path.join(out, 'manifest.json'), JSON.stringify(manifest, null, 1));
 
@@ -34,4 +38,4 @@ fs.rmSync(vendor, { recursive: true, force: true });
 for (const p of ['tex-svg.js', 'input', 'output', 'ui', 'a11y', 'adaptors', 'sre']) copy(path.join(nm, 'mathjax', p), path.join(vendor, 'mathjax', p));
 for (const p of ['svg', 'svg.js', 'package.json']) copy(path.join(nm, '@mathjax/mathjax-newcm-font', p), path.join(vendor, '@mathjax/mathjax-newcm-font', p));
 
-console.log(`Đã chép dữ liệu: ${bank.cauHoi.length} câu, ${bank.de.length} đề, ${manifest.danhMuc.length} danh mục, ${manifest.maTranMau.length} ma trận mẫu, ${manifest.hinh.length} ảnh.`);
+console.log(`Đã chép dữ liệu: ${bank.cauHoi.length} câu, ${bank.de.length} đề, ${manifest.danhMuc.length} danh mục, ${manifest.maTranMau.length} ma trận mẫu, ${manifest.hinh.length} ảnh, ${soHinhTikz} hình TikZ dịch sẵn.`);

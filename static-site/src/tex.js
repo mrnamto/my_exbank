@@ -1,6 +1,8 @@
 // Chuyển câu hỏi exlite sang HTML để xem nhanh (công thức do MathJax hiển thị).
 // Hình TikZ/bảng biến thiên hiện ô giữ chỗ; bản in thật lấy từ dịch vụ biên dịch.
 import { maskComments, findCommand, readGroup } from '../../server/src/tex/parse.mjs';
+import { figureKey } from '../../server/src/tex/figkey.mjs';
+import { BASE } from './local/store.js';
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -123,8 +125,10 @@ function findEnd(s, from, env) {
 
 function envToHtml(env, inner, ctx) {
   if (env === 'tikzpicture') {
+    // Ảnh SVG dịch sẵn (tools/render-figures.mjs); chưa có thì hiện ô giữ chỗ
     const kind = /\\tkzTab/.test(inner) ? 'Bảng biến thiên / xét dấu' : 'Hình vẽ TikZ';
-    return `<span class="tx-fig" title="Bấm 'Bản in' để xem hình thật">${kind}</span>`;
+    const key = figureKey(`\\begin{tikzpicture}${inner}\\end{tikzpicture}`);
+    return `<img class="tx-tikz" src="${BASE}data/hinh-tikz/${key}.svg" alt="${kind}" onerror="this.outerHTML='<span class=&quot;tx-fig&quot;>${kind} (chưa dịch sẵn)</span>'">`;
   }
   if (env === 'center') return `<div class="tx-center">${convert(inner, ctx)}</div>`;
   if (env === 'itemize' || env === 'enumerate') {
