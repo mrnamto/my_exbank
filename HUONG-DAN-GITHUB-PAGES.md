@@ -65,3 +65,10 @@ npm install
 npm run build        # tạo thư mục dist/
 npm run preview      # mở http://localhost:4173
 ```
+
+## Web tự luyện cho học sinh (`tu-luyen/`)
+
+Đăng cùng lượt với app, ở địa chỉ `<địa chỉ trang>/tu-luyen/`. Chỉ có đề 08 đến 18 của khối 12; đề trộn cũng chỉ lấy câu từ các đề này.
+
+- Thêm ma trận hiện ở trang chủ: mở web, vào **Tự chỉnh ma trận**, bấm **Sao chép mã ma trận**, rồi thêm một dòng vào `tu-luyen/ma-tran.js`.
+- Thư mục này là trang đã dựng sẵn, không tự đổi khi sửa ngân hàng câu trong `data/`.
